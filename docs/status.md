@@ -2,11 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Text extraction is next. Phase 3 passed on the original Japanese disc.
+- **Phase:** 5. Engine spike and marker build are next. Phase 4 passed on the original Japanese disc.
 - **Done:**
   - Phase 0: repo wired, tools fetched, emulator self-check passed, `tools/routes/boot.txt` boots to Game Select.
   - Phase 1: full verified recon in `docs/re/` (`overview.md`, `exe-cd.md`, `text.md`, `graphics.md`). Prior work: none.
-    No compression anywhere. Text lives in two formats: (1) 114 self-contained string tables at EOF of 24 `DAT/SC*.DAT`
+    Initial inventory (extended in phase 4): (1) 114 self-contained string tables at EOF of 24 `DAT/SC*.DAT`
     and 9 `TRA/TRA*.DAT` files (1,819 strings total, 8-byte native-VWF `(u,v,w,h,tpage,clut)` records, 4 control codes
     `00/01/02/03`, 5 table-ref opcodes `02:00/04/05/0e/17`); (2) 87 `EVE/RANK00–04/EVE*.DAT` files (87 dock names + 222
     unit names in 1-byte `SC14.DAT` encoding). Hardcoded 927-entry CD LBA/size table (`0x80180958`–`0x801844B8`) in EXE;
@@ -30,9 +30,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
     in a temporary directory and produced the same image. Cold boot reached Game Select (`work/qa/smoke/final.png`).
     `tools/check.py` passes 10 tests including identity and a one-sector expansion of SC00. The builder updates
     927 CD records from the ISO directory, preserving the movie frame count, and repacks if the table changed.
-- **Next (phase 4):** Extract the SC/TRA string tables and EVE dock/unit names into the script format. Use
-  `docs/re/text.md` and `tools/debug/strview.py` as starting points. Test full text-range coverage and
-  byte-exact decode/encode roundtrips, including control codes and pointers.
+  - Phase 4: `python -X utf8 tools/extract.py --check` passed against the original disc. The 53 script JSON
+    files have 2,245 text IDs (1,786 scene/training rows, 150 unit descriptions, 309 opponent names) plus
+    33 font records marked as data. All 264 tables, 561 VM references and 1,827 name slots checked.
+    The full scan found 150 embedded tables under `MDL/U*/ANM*.DAT` missed in phase 1. The viewer now handles
+    these too (proof `work/qa/extract_unit/s0000.png`). See `docs/re/extraction.md`. All 21 tests pass.
+- **Next (phase 5):** Use the native VWF, address Pool 3's limit and build a cold-boot marker disc. Preserve
+  the code after ANM tables. Measure every text group's actual window including unit descriptions and EVE
+  names, update the box assignments and prove the width gate with the skill's `boxes.py`.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the emulator's GUI window (unattended run).
 - **Waiting on the user:** nothing.

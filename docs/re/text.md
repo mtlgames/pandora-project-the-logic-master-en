@@ -13,7 +13,10 @@ The game executes custom bytecode from `DAT/SC*.DAT` and `TRA/TRA*.DAT`, dynamic
 
 ## Format 1: Script string tables (`DAT/SC*.DAT` and `TRA/TRA*.DAT`)
 
-### Container layout (verified: 0 trailing bytes across all 33 text-bearing files)
+The same table format also appears **inside** the 150 unit display scripts in `MDL/U*/ANM*.DAT`.
+See [extraction.md](extraction.md) for the embedded pointers and continuation code.
+
+### Container layout (verified: 0 trailing bytes across all 33 text-bearing SC/TRA files)
 Every text-bearing `SC*.DAT` (24 of 27; `SC01`, `SC02`, `SC05` have 0 strings) and `TRA*.DAT` (all 9) places **1 to 32 consecutive string tables at the very end of the file**, immediately after the bytecode:
 - **Offset table:** `(N + 1)` little-endian `uint16_t` offsets relative to the start of that table.
   - `offs[0] == (N + 1) * 2`
@@ -77,7 +80,7 @@ All 114 string tables either match one of these 5 opcodes or are one of 6 unrefe
   - `y = 192..207`: 12×16 7-segment digits `0`–`9`.
   - `y = 208..255`: **Unused free area (256×48 px)** (grid placeholder tiles).
 - `B01[3]` (`tpage_idx = 0x0F`, 256×256 4bpp):
-  - `y = 0..251` (21×21 = 441 cells of 12×12): Custom kanji set (363 distinct cells used across all `SC`/`TRA` scripts; every used cell cross-checked in script context with zero look-alike swaps).
+  - `y = 0..251` (21×21 = 441 cells of 12×12): Custom kanji set (363 distinct cells used in `SC`/`TRA`, another 46 in `ANM*.DAT`, mapped in `tbl/b01-3.txt`).
 
 ## Complete script file inventory (`DAT/SC*.DAT` & `TRA/TRA*.DAT`)
 | File | Size (B) | Tables | Strings | Contents / Role |

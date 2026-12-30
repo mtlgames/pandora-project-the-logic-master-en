@@ -1,0 +1,3589 @@
+{
+ "tables": [
+  {
+   "file": "DAT/SC07.DAT",
+   "index": 0,
+   "start": 32514,
+   "refs": [
+    {
+     "op": "02:00",
+     "ptr": 14631,
+     "pool": 2
+    }
+   ],
+   "count": 34
+  },
+  {
+   "file": "DAT/SC07.DAT",
+   "index": 1,
+   "start": 33869,
+   "refs": [
+    {
+     "op": "02:00",
+     "ptr": 14646,
+     "pool": 2
+    }
+   ],
+   "count": 8
+  },
+  {
+   "file": "DAT/SC07.DAT",
+   "index": 2,
+   "start": 34913,
+   "refs": [
+    {
+     "op": "02:00",
+     "ptr": 14661,
+     "pool": 2
+    }
+   ],
+   "count": 12
+  },
+  {
+   "file": "DAT/SC07.DAT",
+   "index": 3,
+   "start": 36189,
+   "refs": [
+    {
+     "op": "02:00",
+     "ptr": 14676,
+     "pool": 2
+    }
+   ],
+   "count": 8
+  },
+  {
+   "file": "DAT/SC07.DAT",
+   "index": 4,
+   "start": 36574,
+   "refs": [
+    {
+     "op": "02:00",
+     "ptr": 14744,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 14874,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 15014,
+     "pool": 2
+    }
+   ],
+   "count": 16
+  },
+  {
+   "file": "DAT/SC07.DAT",
+   "index": 5,
+   "start": 37024,
+   "refs": [
+    {
+     "op": "02:00",
+     "ptr": 14759,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 14889,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 15029,
+     "pool": 2
+    }
+   ],
+   "count": 16
+  },
+  {
+   "file": "DAT/SC07.DAT",
+   "index": 6,
+   "start": 37474,
+   "refs": [
+    {
+     "op": "02:00",
+     "ptr": 14774,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 14904,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 15044,
+     "pool": 2
+    }
+   ],
+   "count": 16
+  },
+  {
+   "file": "DAT/SC07.DAT",
+   "index": 7,
+   "start": 37924,
+   "refs": [
+    {
+     "op": "02:00",
+     "ptr": 14789,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 14919,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 15059,
+     "pool": 2
+    }
+   ],
+   "count": 16
+  },
+  {
+   "file": "DAT/SC07.DAT",
+   "index": 8,
+   "start": 38374,
+   "refs": [
+    {
+     "op": "02:00",
+     "ptr": 11420,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 11490,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 12034,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 12100,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 12124,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 12672,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 12714,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 13243,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 29648,
+     "pool": 2
+    }
+   ],
+   "count": 48
+  },
+  {
+   "file": "DAT/SC07.DAT",
+   "index": 9,
+   "start": 39690,
+   "refs": [
+    {
+     "op": "02:17",
+     "ptr": 13577
+    },
+    {
+     "op": "02:17",
+     "ptr": 13683
+    },
+    {
+     "op": "02:17",
+     "ptr": 13799
+    },
+    {
+     "op": "02:17",
+     "ptr": 13915
+    }
+   ],
+   "count": 1,
+   "lookup": {
+    "status": "data",
+    "jp": "                0123456789       ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "runs": [
+     [
+      0,
+      8,
+      8,
+      16
+     ]
+    ]
+   }
+  },
+  {
+   "file": "DAT/SC07.DAT",
+   "index": 10,
+   "start": 40168,
+   "refs": [
+    {
+     "op": "02:17",
+     "ptr": 14358
+    },
+    {
+     "op": "02:17",
+     "ptr": 14426
+    },
+    {
+     "op": "02:17",
+     "ptr": 14485
+    },
+    {
+     "op": "02:17",
+     "ptr": 14729
+    },
+    {
+     "op": "02:17",
+     "ptr": 14859
+    },
+    {
+     "op": "02:17",
+     "ptr": 14999
+    }
+   ],
+   "count": 1,
+   "lookup": {
+    "status": "data",
+    "jp": "　　　　　　　　　　　　　　　　0123456789　",
+    "runs": [
+     [
+      0,
+      12,
+      12,
+      16
+     ]
+    ]
+   }
+  }
+ ],
+ "entries": [
+  {
+   "id": "SC07:t0:s0",
+   "jp": "(   )を(   )へセット",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32514,
+   "offset": 32584
+  },
+  {
+   "id": "SC07:t0:s1",
+   "jp": "(   )と(   )は、\\n同じか?",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32516,
+   "offset": 32664
+  },
+  {
+   "id": "SC07:t0:s2",
+   "jp": "(   )と(   )は、\\n違うか?",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32518,
+   "offset": 32761
+  },
+  {
+   "id": "SC07:t0:s3",
+   "jp": "(   )は(   )より\\n大きい?",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32520,
+   "offset": 32858
+  },
+  {
+   "id": "SC07:t0:s4",
+   "jp": "(   )は(   )より\\n小さい?",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32522,
+   "offset": 32955
+  },
+  {
+   "id": "SC07:t0:s5",
+   "jp": "(   )は(   )より\\n同じか大きい?",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32524,
+   "offset": 33052
+  },
+  {
+   "id": "SC07:t0:s6",
+   "jp": "(   )は(   )より\\n同じか小さい?",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32526,
+   "offset": 33173
+  },
+  {
+   "id": "SC07:t0:s7",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32528,
+   "offset": 33294
+  },
+  {
+   "id": "SC07:t0:s8",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32530,
+   "offset": 33304
+  },
+  {
+   "id": "SC07:t0:s9",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32532,
+   "offset": 33314
+  },
+  {
+   "id": "SC07:t0:s10",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32534,
+   "offset": 33324
+  },
+  {
+   "id": "SC07:t0:s11",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32536,
+   "offset": 33334
+  },
+  {
+   "id": "SC07:t0:s12",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32538,
+   "offset": 33344
+  },
+  {
+   "id": "SC07:t0:s13",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32540,
+   "offset": 33354
+  },
+  {
+   "id": "SC07:t0:s14",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32542,
+   "offset": 33364
+  },
+  {
+   "id": "SC07:t0:s15",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32544,
+   "offset": 33374
+  },
+  {
+   "id": "SC07:t0:s16",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32546,
+   "offset": 33384
+  },
+  {
+   "id": "SC07:t0:s17",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32548,
+   "offset": 33394
+  },
+  {
+   "id": "SC07:t0:s18",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32550,
+   "offset": 33404
+  },
+  {
+   "id": "SC07:t0:s19",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32552,
+   "offset": 33414
+  },
+  {
+   "id": "SC07:t0:s20",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32554,
+   "offset": 33424
+  },
+  {
+   "id": "SC07:t0:s21",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32556,
+   "offset": 33434
+  },
+  {
+   "id": "SC07:t0:s22",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32558,
+   "offset": 33444
+  },
+  {
+   "id": "SC07:t0:s23",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32560,
+   "offset": 33454
+  },
+  {
+   "id": "SC07:t0:s24",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32562,
+   "offset": 33464
+  },
+  {
+   "id": "SC07:t0:s25",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32564,
+   "offset": 33474
+  },
+  {
+   "id": "SC07:t0:s26",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32566,
+   "offset": 33484
+  },
+  {
+   "id": "SC07:t0:s27",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32568,
+   "offset": 33494
+  },
+  {
+   "id": "SC07:t0:s28",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32570,
+   "offset": 33504
+  },
+  {
+   "id": "SC07:t0:s29",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32572,
+   "offset": 33514
+  },
+  {
+   "id": "SC07:t0:s30",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32574,
+   "offset": 33524
+  },
+  {
+   "id": "SC07:t0:s31",
+   "jp": "(   )のラベルへジャンプ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32576,
+   "offset": 33534
+  },
+  {
+   "id": "SC07:t0:s32",
+   "jp": "(   )が、(   )に\\nなるまでまつ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32578,
+   "offset": 33627
+  },
+  {
+   "id": "SC07:t0:s33",
+   "jp": "(   )が、(   )で\\nなくなるまでまつ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 32580,
+   "offset": 33740
+  },
+  {
+   "id": "SC07:t1:s0",
+   "jp": "(   )に(   )を、足して\\n(   )へセット",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t1",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 33869,
+   "offset": 33887
+  },
+  {
+   "id": "SC07:t1:s1",
+   "jp": "(   )から(   )を、引いて\\n(   )へセット",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t1",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 33871,
+   "offset": 34027
+  },
+  {
+   "id": "SC07:t1:s2",
+   "jp": "(   )に(   )を、掛けて\\n(   )へセット",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t1",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 33873,
+   "offset": 34175
+  },
+  {
+   "id": "SC07:t1:s3",
+   "jp": "(   )を(   )で、割って\\n(   )へセット",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t1",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 33875,
+   "offset": 34315
+  },
+  {
+   "id": "SC07:t1:s4",
+   "jp": "(   )を(   )で、割った\\n余りを(   )へセット",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t1",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 33877,
+   "offset": 34455
+  },
+  {
+   "id": "SC07:t1:s5",
+   "jp": "(   )に、1を足す",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t1",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 33879,
+   "offset": 34619
+  },
+  {
+   "id": "SC07:t1:s6",
+   "jp": "(   )から、1を引く",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t1",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 33881,
+   "offset": 34688
+  },
+  {
+   "id": "SC07:t1:s7",
+   "jp": "(   )の(   )パーセントを\\n(   )へセット",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t1",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 33883,
+   "offset": 34765
+  },
+  {
+   "id": "SC07:t2:s0",
+   "jp": "(   )番めに近い、敵をサーチ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t2",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 34913,
+   "offset": 34939
+  },
+  {
+   "id": "SC07:t2:s1",
+   "jp": "(   )番めに遠い、敵をサーチ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t2",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 34915,
+   "offset": 35048
+  },
+  {
+   "id": "SC07:t2:s2",
+   "jp": "(   )番めにHPの多い、敵を\\nサーチ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t2",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 34917,
+   "offset": 35157
+  },
+  {
+   "id": "SC07:t2:s3",
+   "jp": "(   )番めにHPの少ない、敵\\nをサーチ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t2",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 34919,
+   "offset": 35291
+  },
+  {
+   "id": "SC07:t2:s4",
+   "jp": "(   )セクタの敵を、サーチ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t2",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 34921,
+   "offset": 35433
+  },
+  {
+   "id": "SC07:t2:s5",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t2",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 34923,
+   "offset": 35534
+  },
+  {
+   "id": "SC07:t2:s6",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t2",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 34925,
+   "offset": 35544
+  },
+  {
+   "id": "SC07:t2:s7",
+   "jp": "(   )番めに近い、味方をサーチ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t2",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 34927,
+   "offset": 35554
+  },
+  {
+   "id": "SC07:t2:s8",
+   "jp": "(   )番めに遠い、味方をサーチ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t2",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 34929,
+   "offset": 35671
+  },
+  {
+   "id": "SC07:t2:s9",
+   "jp": "(   )番めにHPの多い、味方を\\nサーチ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t2",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 34931,
+   "offset": 35788
+  },
+  {
+   "id": "SC07:t2:s10",
+   "jp": "(   )番めにHPの少ない、味方\\nをサーチ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t2",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 34933,
+   "offset": 35930
+  },
+  {
+   "id": "SC07:t2:s11",
+   "jp": "(   )セクタの味方を、サーチ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t2",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 34935,
+   "offset": 36080
+  },
+  {
+   "id": "SC07:t3:s0",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t3",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36189,
+   "offset": 36207
+  },
+  {
+   "id": "SC07:t3:s1",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t3",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36191,
+   "offset": 36217
+  },
+  {
+   "id": "SC07:t3:s2",
+   "jp": "　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t3",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36193,
+   "offset": 36227
+  },
+  {
+   "id": "SC07:t3:s3",
+   "jp": "(   )セクタ移動",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t3",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36195,
+   "offset": 36237
+  },
+  {
+   "id": "SC07:t3:s4",
+   "jp": "(   )セクタ回転",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t3",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36197,
+   "offset": 36298
+  },
+  {
+   "id": "SC07:t3:s5",
+   "jp": "(   )セクタ前旋回",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t3",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36199,
+   "offset": 36359
+  },
+  {
+   "id": "SC07:t3:s6",
+   "jp": "(   )セクタ後旋回",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t3",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36201,
+   "offset": 36428
+  },
+  {
+   "id": "SC07:t3:s7",
+   "jp": "ギアを(   )に入れる",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t3",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36203,
+   "offset": 36497
+  },
+  {
+   "id": "SC07:t4:s0",
+   "jp": "S00",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36574,
+   "offset": 36608
+  },
+  {
+   "id": "SC07:t4:s1",
+   "jp": "S01",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36576,
+   "offset": 36634
+  },
+  {
+   "id": "SC07:t4:s2",
+   "jp": "S02",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36578,
+   "offset": 36660
+  },
+  {
+   "id": "SC07:t4:s3",
+   "jp": "S03",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36580,
+   "offset": 36686
+  },
+  {
+   "id": "SC07:t4:s4",
+   "jp": "S04",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36582,
+   "offset": 36712
+  },
+  {
+   "id": "SC07:t4:s5",
+   "jp": "S05",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36584,
+   "offset": 36738
+  },
+  {
+   "id": "SC07:t4:s6",
+   "jp": "S06",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36586,
+   "offset": 36764
+  },
+  {
+   "id": "SC07:t4:s7",
+   "jp": "S07",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36588,
+   "offset": 36790
+  },
+  {
+   "id": "SC07:t4:s8",
+   "jp": "S08",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36590,
+   "offset": 36816
+  },
+  {
+   "id": "SC07:t4:s9",
+   "jp": "S09",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36592,
+   "offset": 36842
+  },
+  {
+   "id": "SC07:t4:s10",
+   "jp": "S10",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36594,
+   "offset": 36868
+  },
+  {
+   "id": "SC07:t4:s11",
+   "jp": "S11",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36596,
+   "offset": 36894
+  },
+  {
+   "id": "SC07:t4:s12",
+   "jp": "S12",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36598,
+   "offset": 36920
+  },
+  {
+   "id": "SC07:t4:s13",
+   "jp": "S13",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36600,
+   "offset": 36946
+  },
+  {
+   "id": "SC07:t4:s14",
+   "jp": "S14",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36602,
+   "offset": 36972
+  },
+  {
+   "id": "SC07:t4:s15",
+   "jp": "S15",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t4",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 36604,
+   "offset": 36998
+  },
+  {
+   "id": "SC07:t5:s0",
+   "jp": "P00",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37024,
+   "offset": 37058
+  },
+  {
+   "id": "SC07:t5:s1",
+   "jp": "P01",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37026,
+   "offset": 37084
+  },
+  {
+   "id": "SC07:t5:s2",
+   "jp": "P02",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37028,
+   "offset": 37110
+  },
+  {
+   "id": "SC07:t5:s3",
+   "jp": "P03",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37030,
+   "offset": 37136
+  },
+  {
+   "id": "SC07:t5:s4",
+   "jp": "P04",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37032,
+   "offset": 37162
+  },
+  {
+   "id": "SC07:t5:s5",
+   "jp": "P05",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37034,
+   "offset": 37188
+  },
+  {
+   "id": "SC07:t5:s6",
+   "jp": "P06",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37036,
+   "offset": 37214
+  },
+  {
+   "id": "SC07:t5:s7",
+   "jp": "P07",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37038,
+   "offset": 37240
+  },
+  {
+   "id": "SC07:t5:s8",
+   "jp": "P08",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37040,
+   "offset": 37266
+  },
+  {
+   "id": "SC07:t5:s9",
+   "jp": "P09",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37042,
+   "offset": 37292
+  },
+  {
+   "id": "SC07:t5:s10",
+   "jp": "P10",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37044,
+   "offset": 37318
+  },
+  {
+   "id": "SC07:t5:s11",
+   "jp": "P11",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37046,
+   "offset": 37344
+  },
+  {
+   "id": "SC07:t5:s12",
+   "jp": "P12",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37048,
+   "offset": 37370
+  },
+  {
+   "id": "SC07:t5:s13",
+   "jp": "P13",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37050,
+   "offset": 37396
+  },
+  {
+   "id": "SC07:t5:s14",
+   "jp": "P14",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37052,
+   "offset": 37422
+  },
+  {
+   "id": "SC07:t5:s15",
+   "jp": "P15",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     17
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t5",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37054,
+   "offset": 37448
+  },
+  {
+   "id": "SC07:t6:s0",
+   "jp": "U00",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37474,
+   "offset": 37508
+  },
+  {
+   "id": "SC07:t6:s1",
+   "jp": "U01",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37476,
+   "offset": 37534
+  },
+  {
+   "id": "SC07:t6:s2",
+   "jp": "U02",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37478,
+   "offset": 37560
+  },
+  {
+   "id": "SC07:t6:s3",
+   "jp": "U03",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37480,
+   "offset": 37586
+  },
+  {
+   "id": "SC07:t6:s4",
+   "jp": "U04",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37482,
+   "offset": 37612
+  },
+  {
+   "id": "SC07:t6:s5",
+   "jp": "U05",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37484,
+   "offset": 37638
+  },
+  {
+   "id": "SC07:t6:s6",
+   "jp": "U06",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37486,
+   "offset": 37664
+  },
+  {
+   "id": "SC07:t6:s7",
+   "jp": "U07",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37488,
+   "offset": 37690
+  },
+  {
+   "id": "SC07:t6:s8",
+   "jp": "U08",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37490,
+   "offset": 37716
+  },
+  {
+   "id": "SC07:t6:s9",
+   "jp": "U09",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37492,
+   "offset": 37742
+  },
+  {
+   "id": "SC07:t6:s10",
+   "jp": "U10",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37494,
+   "offset": 37768
+  },
+  {
+   "id": "SC07:t6:s11",
+   "jp": "U11",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37496,
+   "offset": 37794
+  },
+  {
+   "id": "SC07:t6:s12",
+   "jp": "U12",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37498,
+   "offset": 37820
+  },
+  {
+   "id": "SC07:t6:s13",
+   "jp": "U13",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37500,
+   "offset": 37846
+  },
+  {
+   "id": "SC07:t6:s14",
+   "jp": "U14",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37502,
+   "offset": 37872
+  },
+  {
+   "id": "SC07:t6:s15",
+   "jp": "U15",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t6",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37504,
+   "offset": 37898
+  },
+  {
+   "id": "SC07:t7:s0",
+   "jp": "T00",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37924,
+   "offset": 37958
+  },
+  {
+   "id": "SC07:t7:s1",
+   "jp": "T01",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37926,
+   "offset": 37984
+  },
+  {
+   "id": "SC07:t7:s2",
+   "jp": "T02",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37928,
+   "offset": 38010
+  },
+  {
+   "id": "SC07:t7:s3",
+   "jp": "T03",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37930,
+   "offset": 38036
+  },
+  {
+   "id": "SC07:t7:s4",
+   "jp": "T04",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37932,
+   "offset": 38062
+  },
+  {
+   "id": "SC07:t7:s5",
+   "jp": "T05",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37934,
+   "offset": 38088
+  },
+  {
+   "id": "SC07:t7:s6",
+   "jp": "T06",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37936,
+   "offset": 38114
+  },
+  {
+   "id": "SC07:t7:s7",
+   "jp": "T07",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37938,
+   "offset": 38140
+  },
+  {
+   "id": "SC07:t7:s8",
+   "jp": "T08",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37940,
+   "offset": 38166
+  },
+  {
+   "id": "SC07:t7:s9",
+   "jp": "T09",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37942,
+   "offset": 38192
+  },
+  {
+   "id": "SC07:t7:s10",
+   "jp": "T10",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37944,
+   "offset": 38218
+  },
+  {
+   "id": "SC07:t7:s11",
+   "jp": "T11",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37946,
+   "offset": 38244
+  },
+  {
+   "id": "SC07:t7:s12",
+   "jp": "T12",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37948,
+   "offset": 38270
+  },
+  {
+   "id": "SC07:t7:s13",
+   "jp": "T13",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37950,
+   "offset": 38296
+  },
+  {
+   "id": "SC07:t7:s14",
+   "jp": "T14",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37952,
+   "offset": 38322
+  },
+  {
+   "id": "SC07:t7:s15",
+   "jp": "T15",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t7",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 37954,
+   "offset": 38348
+  },
+  {
+   "id": "SC07:t8:s0",
+   "jp": "状態",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38374,
+   "offset": 38472
+  },
+  {
+   "id": "SC07:t8:s1",
+   "jp": "部隊番号",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38376,
+   "offset": 38490
+  },
+  {
+   "id": "SC07:t8:s2",
+   "jp": "ユニット番号",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38378,
+   "offset": 38524
+  },
+  {
+   "id": "SC07:t8:s3",
+   "jp": "HP残量",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38380,
+   "offset": 38574
+  },
+  {
+   "id": "SC07:t8:s4",
+   "jp": "弾残量",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38382,
+   "offset": 38608
+  },
+  {
+   "id": "SC07:t8:s5",
+   "jp": "存在方向",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38384,
+   "offset": 38634
+  },
+  {
+   "id": "SC07:t8:s6",
+   "jp": "向き",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38386,
+   "offset": 38668
+  },
+  {
+   "id": "SC07:t8:s7",
+   "jp": "距離",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38388,
+   "offset": 38686
+  },
+  {
+   "id": "SC07:t8:s8",
+   "jp": "攻撃力",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38390,
+   "offset": 38704
+  },
+  {
+   "id": "SC07:t8:s9",
+   "jp": "射程距離",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38392,
+   "offset": 38730
+  },
+  {
+   "id": "SC07:t8:s10",
+   "jp": "前進機動力",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38394,
+   "offset": 38764
+  },
+  {
+   "id": "SC07:t8:s11",
+   "jp": "平行移動機動力",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38396,
+   "offset": 38806
+  },
+  {
+   "id": "SC07:t8:s12",
+   "jp": "後進移動機動力",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38398,
+   "offset": 38864
+  },
+  {
+   "id": "SC07:t8:s13",
+   "jp": "回転速度",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38400,
+   "offset": 38922
+  },
+  {
+   "id": "SC07:t8:s14",
+   "jp": "　　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38402,
+   "offset": 38956
+  },
+  {
+   "id": "SC07:t8:s15",
+   "jp": "　　",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38404,
+   "offset": 38974
+  },
+  {
+   "id": "SC07:t8:s16",
+   "jp": "F( 0)",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38406,
+   "offset": 38992
+  },
+  {
+   "id": "SC07:t8:s17",
+   "jp": "B(12)",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38408,
+   "offset": 39027
+  },
+  {
+   "id": "SC07:t8:s18",
+   "jp": "L(18)",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38410,
+   "offset": 39069
+  },
+  {
+   "id": "SC07:t8:s19",
+   "jp": "R( 6)",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38412,
+   "offset": 39111
+  },
+  {
+   "id": "SC07:t8:s20",
+   "jp": "　セクタ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38414,
+   "offset": 39146
+  },
+  {
+   "id": "SC07:t8:s21",
+   "jp": "18",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38416,
+   "offset": 39180
+  },
+  {
+   "id": "SC07:t8:s22",
+   "jp": "19",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38418,
+   "offset": 39198
+  },
+  {
+   "id": "SC07:t8:s23",
+   "jp": "20",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38420,
+   "offset": 39216
+  },
+  {
+   "id": "SC07:t8:s24",
+   "jp": "21",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38422,
+   "offset": 39234
+  },
+  {
+   "id": "SC07:t8:s25",
+   "jp": "22",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38424,
+   "offset": 39252
+  },
+  {
+   "id": "SC07:t8:s26",
+   "jp": "23",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38426,
+   "offset": 39270
+  },
+  {
+   "id": "SC07:t8:s27",
+   "jp": "01",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38428,
+   "offset": 39288
+  },
+  {
+   "id": "SC07:t8:s28",
+   "jp": "02",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38430,
+   "offset": 39306
+  },
+  {
+   "id": "SC07:t8:s29",
+   "jp": "03",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38432,
+   "offset": 39324
+  },
+  {
+   "id": "SC07:t8:s30",
+   "jp": "04",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38434,
+   "offset": 39342
+  },
+  {
+   "id": "SC07:t8:s31",
+   "jp": "05",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38436,
+   "offset": 39360
+  },
+  {
+   "id": "SC07:t8:s32",
+   "jp": "06",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38438,
+   "offset": 39378
+  },
+  {
+   "id": "SC07:t8:s33",
+   "jp": "セクタ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38440,
+   "offset": 39396
+  },
+  {
+   "id": "SC07:t8:s34",
+   "jp": "セクタ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38442,
+   "offset": 39422
+  },
+  {
+   "id": "SC07:t8:s35",
+   "jp": "18",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38444,
+   "offset": 39448
+  },
+  {
+   "id": "SC07:t8:s36",
+   "jp": "17",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38446,
+   "offset": 39466
+  },
+  {
+   "id": "SC07:t8:s37",
+   "jp": "16",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38448,
+   "offset": 39484
+  },
+  {
+   "id": "SC07:t8:s38",
+   "jp": "15",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38450,
+   "offset": 39502
+  },
+  {
+   "id": "SC07:t8:s39",
+   "jp": "14",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38452,
+   "offset": 39520
+  },
+  {
+   "id": "SC07:t8:s40",
+   "jp": "13",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38454,
+   "offset": 39538
+  },
+  {
+   "id": "SC07:t8:s41",
+   "jp": "11",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38456,
+   "offset": 39556
+  },
+  {
+   "id": "SC07:t8:s42",
+   "jp": "10",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38458,
+   "offset": 39574
+  },
+  {
+   "id": "SC07:t8:s43",
+   "jp": "09",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38460,
+   "offset": 39592
+  },
+  {
+   "id": "SC07:t8:s44",
+   "jp": "08",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38462,
+   "offset": 39610
+  },
+  {
+   "id": "SC07:t8:s45",
+   "jp": "07",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38464,
+   "offset": 39628
+  },
+  {
+   "id": "SC07:t8:s46",
+   "jp": "06",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38466,
+   "offset": 39646
+  },
+  {
+   "id": "SC07:t8:s47",
+   "jp": "セクタ",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC07:t8",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 38468,
+   "offset": 39664
+  }
+ ]
+}

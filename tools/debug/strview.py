@@ -1,6 +1,6 @@
 """String viewer runner for Pandora Project: The Logic Master (SLPS-00347).
 
-Extracts raw binary string records from any DAT/SC*.DAT or TRA/TRA*.DAT string table, packs them for
+Extracts raw binary string records from SC, TRA or unit ANM*.DAT string tables, packs them for
 tools/debug/strview.lua, and renders every requested string inside TRA00's in-game dialogue box via
 PCSX-Redux (--debugger), logging `TEXT <id>` lines for textcover.py and saving a contact sheet.
 
@@ -19,10 +19,19 @@ DEFAULT_ROM = ROOT / "rom/Pandora Project - The Logic Master (Japan).cue"
 
 
 def parse_string_tables(data: bytes) -> list[tuple[int, list[bytes]]]:
-    """Parse consecutive EOF string tables from a SC*.DAT or TRA*.DAT file (docs/re/text.md).
+    """Parse consecutive EOF tables, or the embedded unit description in ANM*.DAT.
 
     Returns list of (table_offset, [raw_string_entry_bytes, ...]) in file order.
     """
+    # The ANM unit display script continues *after* its single table. The 02:00
+    # instruction at 0x17d points to it. Check the full signature before following it.
+    if (data[0x17D:0x185] == bytes.fromhex("02 00 00 00 00 00 00 04")
+            and data[0x187:0x18B] == bytes.fromhex("3f 01 02 14")):
+        start = struct.unpack_from("<H", data, 0x185)[0]
+        first, size = struct.unpack_from("<HH", data, start)
+        if first != 4 or size < 6 or start + size > len(data):
+            raise ValueError("invalid ANM description table")
+        return [(start, [data[start + first:start + size]])]
     end = len(data)
     tables = []
     # Walk backwards from EOF: each table starts at `pos` where offs[0] == (N+1)*2 and offs[N] == end - pos.
@@ -102,10 +111,10 @@ def pack_strings(items: list[tuple[str, bytes]], out_dir: Path) -> tuple[Path, P
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("dat", type=Path, help="Script file (DAT/SC*.DAT or TRA/TRA*.DAT)")
+    ap.add_argument("dat", type=Path, help="Script file (SC*.DAT, TRA*.DAT or ANM*.DAT)")
     ap.add_argument("--table", type=int, default=0, help="String table index within file (0-based)")
     ap.add_argument("--ids", help="Comma-separated string indices (e.g. 0,1,2) or ranges (e.g. 0-15)")
-    ap.add_argument("--all", action="store_true", help="View all strings in the selected table (or all tables if --table omitted)")
+    ap.add_argument("--all", action="store_true", help="View all strings in the selected table (default table 0)")
     ap.add_argument("--rom", type=Path, default=DEFAULT_ROM)
     ap.add_argument("--state", type=Path, help="Optional train_00 savestate (default: cold boot)")
     ap.add_argument("--out", type=Path)

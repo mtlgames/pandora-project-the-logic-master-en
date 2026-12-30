@@ -1,0 +1,948 @@
+{
+ "tables": [],
+ "entries": [
+  {
+   "id": "RANK00:EVE00:dock",
+   "jp": "ラビットハンター",
+   "aliases": [
+    [
+     7,
+     137
+    ]
+   ],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE00.DAT",
+   "offset": 26,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE00:unit0",
+   "jp": "ハンター",
+   "aliases": [
+    [
+     3,
+     137
+    ]
+   ],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE00.DAT",
+   "offset": 712,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE00:unit1",
+   "jp": "ホーム",
+   "aliases": [
+    [
+     1,
+     137
+    ]
+   ],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE00.DAT",
+   "offset": 732,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE00:unit2",
+   "jp": "デコイ(おとり)",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE00.DAT",
+   "offset": 752,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE01:dock",
+   "jp": "ハイウェイローパーズ",
+   "aliases": [
+    [
+     6,
+     137
+    ],
+    [
+     8,
+     137
+    ]
+   ],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE01.DAT",
+   "offset": 22,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE01:unit0",
+   "jp": "ソロス",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE01.DAT",
+   "offset": 708,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE01:unit1",
+   "jp": "ソロス",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE01.DAT",
+   "offset": 728,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE01:unit2",
+   "jp": "ヤクトベア",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE01.DAT",
+   "offset": 748,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE02:dock",
+   "jp": "エナジーサプライ",
+   "aliases": [
+    [
+     3,
+     137
+    ]
+   ],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE02.DAT",
+   "offset": 18,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE02:unit0",
+   "jp": "キュービクル",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE02.DAT",
+   "offset": 704,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE02:unit1",
+   "jp": "スコルダー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE02.DAT",
+   "offset": 724,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE03:dock",
+   "jp": "ストロングB",
+   "aliases": [],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE03.DAT",
+   "offset": 30,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE03:unit0",
+   "jp": "スマイリー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE03.DAT",
+   "offset": 716,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE03:unit1",
+   "jp": "ザッパー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE03.DAT",
+   "offset": 736,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE04:dock",
+   "jp": "フレームアタックⅡ",
+   "aliases": [
+    [
+     2,
+     137
+    ]
+   ],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE04.DAT",
+   "offset": 22,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE04:unit0",
+   "jp": "カシュタンティ",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE04.DAT",
+   "offset": 708,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE04:unit1",
+   "jp": "ランチボックス",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE04.DAT",
+   "offset": 728,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE04:unit2",
+   "jp": "スレインポット",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE04.DAT",
+   "offset": 748,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE05:dock",
+   "jp": "BattleLiner",
+   "aliases": [],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE05.DAT",
+   "offset": 14,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE05:unit0",
+   "jp": "ウォーラス　リーダー",
+   "aliases": [
+    [
+     5,
+     254
+    ],
+    [
+     7,
+     137
+    ],
+    [
+     9,
+     137
+    ]
+   ],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE05.DAT",
+   "offset": 700,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE05:unit1",
+   "jp": "ウォーラス",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE05.DAT",
+   "offset": 720,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE05:unit2",
+   "jp": "ウォーラス",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE05.DAT",
+   "offset": 740,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE06:dock",
+   "jp": "ヒングー",
+   "aliases": [
+    [
+     3,
+     137
+    ]
+   ],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE06.DAT",
+   "offset": 18,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE06:unit0",
+   "jp": "ブルータス",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE06.DAT",
+   "offset": 704,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE06:unit1",
+   "jp": "オークニー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE06.DAT",
+   "offset": 724,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE07:dock",
+   "jp": "プルーインセクトZZ",
+   "aliases": [
+    [
+     2,
+     137
+    ]
+   ],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE07.DAT",
+   "offset": 10,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE07:unit0",
+   "jp": "コーンウォール",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE07.DAT",
+   "offset": 696,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE07:unit1",
+   "jp": "ペンザンス",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE07.DAT",
+   "offset": 716,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE07:unit2",
+   "jp": "ペンザンス",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE07.DAT",
+   "offset": 736,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE08:dock",
+   "jp": "イエローニードルス",
+   "aliases": [
+    [
+     3,
+     137
+    ],
+    [
+     5,
+     137
+    ]
+   ],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE08.DAT",
+   "offset": 14,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE08:unit0",
+   "jp": "ビーハイブ",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE08.DAT",
+   "offset": 700,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE08:unit1",
+   "jp": "ビーハイブ",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE08.DAT",
+   "offset": 720,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE09:dock",
+   "jp": "YAWATTY",
+   "aliases": [],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE09.DAT",
+   "offset": 14,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE09:unit0",
+   "jp": "スコルダー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE09.DAT",
+   "offset": 700,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE09:unit1",
+   "jp": "スコルダー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE09.DAT",
+   "offset": 720,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE10:dock",
+   "jp": "エナミ",
+   "aliases": [],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE10.DAT",
+   "offset": 14,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE10:unit0",
+   "jp": "ストライダー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE10.DAT",
+   "offset": 700,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE10:unit1",
+   "jp": "ストライダー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE10.DAT",
+   "offset": 720,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE11:dock",
+   "jp": "エメラルドナイプス",
+   "aliases": [],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE11.DAT",
+   "offset": 14,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE11:unit0",
+   "jp": "スティンガー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE11.DAT",
+   "offset": 700,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE11:unit1",
+   "jp": "スティンガー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE11.DAT",
+   "offset": 720,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE12:dock",
+   "jp": "ダブルブル",
+   "aliases": [],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE12.DAT",
+   "offset": 10,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE12:unit0",
+   "jp": "ブルータス",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE12.DAT",
+   "offset": 696,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE12:unit1",
+   "jp": "ブルータス",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE12.DAT",
+   "offset": 716,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE13:dock",
+   "jp": "NC　CREW",
+   "aliases": [
+    [
+     2,
+     254
+    ]
+   ],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE13.DAT",
+   "offset": 26,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE13:unit0",
+   "jp": "パンヘッドⅠ",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE13.DAT",
+   "offset": 712,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE13:unit1",
+   "jp": "パンヘッドⅡ",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE13.DAT",
+   "offset": 732,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE13:unit2",
+   "jp": "ランチボックスⅠ",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE13.DAT",
+   "offset": 752,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE14:dock",
+   "jp": "チーム・ドライアード",
+   "aliases": [
+    [
+     1,
+     137
+    ],
+    [
+     8,
+     137
+    ]
+   ],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE14.DAT",
+   "offset": 14,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE14:unit0",
+   "jp": "ドラムウォーカー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE14.DAT",
+   "offset": 700,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE14:unit1",
+   "jp": "ドラムウォーカー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE14.DAT",
+   "offset": 720,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE15:dock",
+   "jp": "TWINS",
+   "aliases": [],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE15.DAT",
+   "offset": 18,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE15:unit0",
+   "jp": "パンヘッド01",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE15.DAT",
+   "offset": 704,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE15:unit1",
+   "jp": "パンヘッド02",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE15.DAT",
+   "offset": 724,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE16:dock",
+   "jp": "むらかみすいぐん!",
+   "aliases": [],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE16.DAT",
+   "offset": 26,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE16:unit0",
+   "jp": "キャットフィッシュ1",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE16.DAT",
+   "offset": 712,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE16:unit1",
+   "jp": "キャットフィッシュ2",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE16.DAT",
+   "offset": 732,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE16:unit2",
+   "jp": "クロウフィッシャー",
+   "aliases": [
+    [
+     8,
+     137
+    ]
+   ],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE16.DAT",
+   "offset": 752,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE17:dock",
+   "jp": "おのころ",
+   "aliases": [],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE17.DAT",
+   "offset": 30,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE17:unit0",
+   "jp": "アーバンイエティ",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE17.DAT",
+   "offset": 716,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE17:unit1",
+   "jp": "エイラ",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE17.DAT",
+   "offset": 736,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE18:dock",
+   "jp": "ドラムダック",
+   "aliases": [],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE18.DAT",
+   "offset": 18,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE18:unit0",
+   "jp": "ドラムウォーカー",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE18.DAT",
+   "offset": 704,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE18:unit1",
+   "jp": "ダックマン",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE18.DAT",
+   "offset": 724,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE19:dock",
+   "jp": "らんにゅう",
+   "aliases": [],
+   "en": "",
+   "box": "eve_dock",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE19.DAT",
+   "offset": 10,
+   "size": 20
+  },
+  {
+   "id": "RANK00:EVE19:unit0",
+   "jp": "テラーオーガF",
+   "aliases": [],
+   "en": "",
+   "box": "eve_unit",
+   "max": 19,
+   "status": "source",
+   "notes": "",
+   "file": "EVE/RANK00/EVE19.DAT",
+   "offset": 696,
+   "size": 20
+  }
+ ]
+}

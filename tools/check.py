@@ -3,6 +3,7 @@
 Parts run side by side because none depends on another; each part's output is printed whole when it ends:
 - rom:   the dump matches rom.sha1 (skipped, and said so, on a clone without rom/)
 - tests: pytest over tests/
+- extract: original disc coverage and script source roundtrips
 - text:  tools/batches.py check + lint, once that file exists (phase 6)
 """
 import subprocess
@@ -17,6 +18,7 @@ PY = [sys.executable, "-X", "utf8"]
 def parts():
     if any((ROOT / "rom").glob("*.bin")):
         yield "rom", PY + ["tools/check_rom.py"]
+        yield "extract", PY + ["tools/extract.py", "--check"]
     else:
         print("SKIP rom: no dump in rom/")
     if any((ROOT / "tests").glob("test_*.py")):

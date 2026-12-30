@@ -1,0 +1,859 @@
+{
+ "tables": [
+  {
+   "file": "DAT/SC29.DAT",
+   "index": 0,
+   "start": 9379,
+   "refs": [
+    {
+     "op": "02:00",
+     "ptr": 3189,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3215,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3241,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3267,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3293,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3319,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3345,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3371,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3397,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3419,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3449,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3483,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3509,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3535,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3561,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3587,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 3836,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 6513,
+     "pool": 2
+    }
+   ],
+   "count": 37
+  },
+  {
+   "file": "DAT/SC29.DAT",
+   "index": 1,
+   "start": 16872,
+   "refs": [
+    {
+     "op": "02:17",
+     "ptr": 3609
+    },
+    {
+     "op": "02:17",
+     "ptr": 3637
+    },
+    {
+     "op": "02:17",
+     "ptr": 3665
+    },
+    {
+     "op": "02:17",
+     "ptr": 3693
+    },
+    {
+     "op": "02:17",
+     "ptr": 3721
+    },
+    {
+     "op": "02:17",
+     "ptr": 3749
+    },
+    {
+     "op": "02:17",
+     "ptr": 3777
+    },
+    {
+     "op": "02:17",
+     "ptr": 3805
+    }
+   ],
+   "count": 1,
+   "lookup": {
+    "status": "data",
+    "jp": "　　　　　　　　　　　　　　　　0123456789　",
+    "runs": [
+     [
+      0,
+      12,
+      12,
+      16
+     ]
+    ]
+   }
+  }
+ ],
+ "entries": [
+  {
+   "id": "SC29:t0:s0",
+   "jp": "♥",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9379,
+   "offset": 9455
+  },
+  {
+   "id": "SC29:t0:s1",
+   "jp": "　DEBUG FRENDS\\n\\n1P DOCK UTILITY\\n2P DOCK UTILITY\\nSYSTEM COLOR\\nMAP CONTROLE\\nSEQ CONTROLE\\nDA  CONTROLE\\nCRT CONTROLE",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9381,
+   "offset": 9465
+  },
+  {
+   "id": "SC29:t0:s2",
+   "jp": "DOCK UTILITY\\n\\nDOCK READ\\nDOCK SAVE\\nDOCK MAKE\\nDOCK DELETE\\nEASY DOCK CONTROLE",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9383,
+   "offset": 10222
+  },
+  {
+   "id": "SC29:t0:s3",
+   "jp": "EASY DOCK CONTROLE\\n\\nUNIT NO =\\nSEQ  NO =\\nOK\\nSAVE",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9385,
+   "offset": 10725
+  },
+  {
+   "id": "SC29:t0:s4",
+   "jp": "メモリカードに、アクセスし\\nています。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9387,
+   "offset": 11019
+  },
+  {
+   "id": "SC29:t0:s5",
+   "jp": "メモリカードに、ドックじょ\\nうほうをかきこんでいます。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9389,
+   "offset": 11166
+  },
+  {
+   "id": "SC29:t0:s6",
+   "jp": "メモリカードに、いじょうが\\nあります。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9391,
+   "offset": 11377
+  },
+  {
+   "id": "SC29:t0:s7",
+   "jp": "メモリカードが、さしこまれ\\nていません。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9393,
+   "offset": 11524
+  },
+  {
+   "id": "SC29:t0:s8",
+   "jp": "フォーマットされてないメモ\\nリカードです。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9395,
+   "offset": 11679
+  },
+  {
+   "id": "SC29:t0:s9",
+   "jp": "メモリカードには、ドックが\\nありません。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9397,
+   "offset": 11842
+  },
+  {
+   "id": "SC29:t0:s10",
+   "jp": "ドックが、さくせいできませ\\nん。\\n\\nちょうきけんだぞー!!",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9399,
+   "offset": 11997
+  },
+  {
+   "id": "SC29:t0:s11",
+   "jp": "ドックが、オープンできませ\\nん。\\n\\nちょうきけんだぞー!!",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9401,
+   "offset": 12210
+  },
+  {
+   "id": "SC29:t0:s12",
+   "jp": "ドックが、よみこめません。\\n\\nちょうきけんだぞー!!",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9403,
+   "offset": 12423
+  },
+  {
+   "id": "SC29:t0:s13",
+   "jp": "メモリカードに、アクセスし\\nています。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9405,
+   "offset": 12619
+  },
+  {
+   "id": "SC29:t0:s14",
+   "jp": "メモリカードから、ドックを\\nよみこんでいます。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9407,
+   "offset": 12766
+  },
+  {
+   "id": "SC29:t0:s15",
+   "jp": "メモリカードに、いじょうが\\nあります。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9409,
+   "offset": 12945
+  },
+  {
+   "id": "SC29:t0:s16",
+   "jp": "メモリカードが、さしこまれ\\nていません。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9411,
+   "offset": 13092
+  },
+  {
+   "id": "SC29:t0:s17",
+   "jp": "フォーマットされてないメモ\\nリカードです。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9413,
+   "offset": 13247
+  },
+  {
+   "id": "SC29:t0:s18",
+   "jp": "メモリカードには、ドックが\\nありません。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9415,
+   "offset": 13410
+  },
+  {
+   "id": "SC29:t0:s19",
+   "jp": "ドックが、オープンできませ\\nん。\\n\\nちょうきけんだぞー!!",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9417,
+   "offset": 13565
+  },
+  {
+   "id": "SC29:t0:s20",
+   "jp": "ドックが、よみこめません。\\n\\nちょうきけんだぞー!!",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9419,
+   "offset": 13778
+  },
+  {
+   "id": "SC29:t0:s21",
+   "jp": "メモリカードの、ドックじょ\\nうほうをさくじょしています\\n。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9421,
+   "offset": 13974
+  },
+  {
+   "id": "SC29:t0:s22",
+   "jp": "メモリカードには、ドックが\\nすでにそんざいします。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9423,
+   "offset": 14194
+  },
+  {
+   "id": "SC29:t0:s23",
+   "jp": "メモリカードには、あきブロ\\nックがありません。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9425,
+   "offset": 14389
+  },
+  {
+   "id": "SC29:t0:s24",
+   "jp": "しようメモリカードは、フォ\\nーマットできませんでした。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9427,
+   "offset": 14568
+  },
+  {
+   "id": "SC29:t0:s25",
+   "jp": "ドックがエントリーされてい\\nません。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9429,
+   "offset": 14779
+  },
+  {
+   "id": "SC29:t0:s26",
+   "jp": "ドックをさくじょしてもいい\\nですか?\\n\\n○  さくじょ\\n×  やめる",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9431,
+   "offset": 14918
+  },
+  {
+   "id": "SC29:t0:s27",
+   "jp": "メモリカードをフォーマット\\nしてもいいですか?\\n\\n○  フォーマットする\\n×  しない",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9433,
+   "offset": 15136
+  },
+  {
+   "id": "SC29:t0:s28",
+   "jp": "メモリカードをフォーマット\\nちゅうです。\\n\\nメモリカードをぬかないで、\\nください。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9435,
+   "offset": 15426
+  },
+  {
+   "id": "SC29:t0:s29",
+   "jp": "ユニットのシルエットをよみ\\nこんでいます。",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9437,
+   "offset": 15728
+  },
+  {
+   "id": "SC29:t0:s30",
+   "jp": "COLOR CONTROLE\\n\\nRようそ    =\\nGようそ    =\\nBようそ    =\\nUPD",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9439,
+   "offset": 15891
+  },
+  {
+   "id": "SC29:t0:s31",
+   "jp": "MAP CONTROLE\\n\\nMAP NO  =\\nUPD",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9441,
+   "offset": 16159
+  },
+  {
+   "id": "SC29:t0:s32",
+   "jp": "SEQ CONTROLE\\n\\nSEQ NO  =\\nUPD",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9443,
+   "offset": 16328
+  },
+  {
+   "id": "SC29:t0:s33",
+   "jp": "DA CONTROLE\\n\\nDA  NO  =\\nUPD",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9445,
+   "offset": 16497
+  },
+  {
+   "id": "SC29:t0:s34",
+   "jp": "CRT CONTROLE\\n\\nMODE    =",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9447,
+   "offset": 16651
+  },
+  {
+   "id": "SC29:t0:s35",
+   "jp": "NORMAL",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9449,
+   "offset": 16788
+  },
+  {
+   "id": "SC29:t0:s36",
+   "jp": "WIDE",
+   "runs": [
+    [
+     0,
+     12,
+     12,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC29:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 9451,
+   "offset": 16838
+  }
+ ]
+}

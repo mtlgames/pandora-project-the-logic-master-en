@@ -1,0 +1,3435 @@
+{
+ "tables": [
+  {
+   "file": "DAT/SC22.DAT",
+   "index": 0,
+   "start": 13615,
+   "refs": [
+    {
+     "op": "02:00",
+     "ptr": 173,
+     "pool": 2
+    },
+    {
+     "op": "02:00",
+     "ptr": 1714,
+     "pool": 2
+    }
+   ],
+   "count": 171
+  }
+ ],
+ "entries": [
+  {
+   "id": "SC22:t0:s0",
+   "jp": "  CONGRATULATIONS!!",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13615,
+   "offset": 13959
+  },
+  {
+   "id": "SC22:t0:s1",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13617,
+   "offset": 14113
+  },
+  {
+   "id": "SC22:t0:s2",
+   "jp": " YOU HAVE QUALIFIED",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13619,
+   "offset": 14123
+  },
+  {
+   "id": "SC22:t0:s3",
+   "jp": "    THE DOMESTIC",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13621,
+   "offset": 14277
+  },
+  {
+   "id": "SC22:t0:s4",
+   "jp": "     TOURNAMENT.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13623,
+   "offset": 14407
+  },
+  {
+   "id": "SC22:t0:s5",
+   "jp": "  THERE IS NO ENEMY",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13625,
+   "offset": 14537
+  },
+  {
+   "id": "SC22:t0:s6",
+   "jp": "THAT CAN DEFEAT YOU",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13627,
+   "offset": 14691
+  },
+  {
+   "id": "SC22:t0:s7",
+   "jp": "IN THIS COUNTRY.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13629,
+   "offset": 14845
+  },
+  {
+   "id": "SC22:t0:s8",
+   "jp": " E",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13631,
+   "offset": 14975
+  },
+  {
+   "id": "SC22:t0:s9",
+   "jp": "     ADVANCE TO THE",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13633,
+   "offset": 14993
+  },
+  {
+   "id": "SC22:t0:s10",
+   "jp": "WORLD CLASS.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13635,
+   "offset": 15147
+  },
+  {
+   "id": "SC22:t0:s11",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13637,
+   "offset": 15245
+  },
+  {
+   "id": "SC22:t0:s12",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13639,
+   "offset": 15255
+  },
+  {
+   "id": "SC22:t0:s13",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13641,
+   "offset": 15265
+  },
+  {
+   "id": "SC22:t0:s14",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13643,
+   "offset": 15275
+  },
+  {
+   "id": "SC22:t0:s15",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13645,
+   "offset": 15285
+  },
+  {
+   "id": "SC22:t0:s16",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13647,
+   "offset": 15295
+  },
+  {
+   "id": "SC22:t0:s17",
+   "jp": "      STAFF",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     20
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13649,
+   "offset": 15305
+  },
+  {
+   "id": "SC22:t0:s18",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13651,
+   "offset": 15395
+  },
+  {
+   "id": "SC22:t0:s19",
+   "jp": "EXECTIVE PRODUCER",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13653,
+   "offset": 15405
+  },
+  {
+   "id": "SC22:t0:s20",
+   "jp": "  NAOAKI KAYUMI",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13655,
+   "offset": 15543
+  },
+  {
+   "id": "SC22:t0:s21",
+   "jp": "(NK.SYSTEM CO.,LTD.)",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13657,
+   "offset": 15665
+  },
+  {
+   "id": "SC22:t0:s22",
+   "jp": "  KIMITO NOMURA",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13659,
+   "offset": 15827
+  },
+  {
+   "id": "SC22:t0:s23",
+   "jp": "(ON DIMAND CO.,LTD.)",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13661,
+   "offset": 15949
+  },
+  {
+   "id": "SC22:t0:s24",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13663,
+   "offset": 16111
+  },
+  {
+   "id": "SC22:t0:s25",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13665,
+   "offset": 16121
+  },
+  {
+   "id": "SC22:t0:s26",
+   "jp": "  GAME DESIGNER,",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13667,
+   "offset": 16131
+  },
+  {
+   "id": "SC22:t0:s27",
+   "jp": "       AND",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13669,
+   "offset": 16261
+  },
+  {
+   "id": "SC22:t0:s28",
+   "jp": "    PROGRAMMER",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13671,
+   "offset": 16343
+  },
+  {
+   "id": "SC22:t0:s29",
+   "jp": "HIDEKAZU FUNAKOSHI",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13673,
+   "offset": 16457
+  },
+  {
+   "id": "SC22:t0:s30",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13675,
+   "offset": 16603
+  },
+  {
+   "id": "SC22:t0:s31",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13677,
+   "offset": 16613
+  },
+  {
+   "id": "SC22:t0:s32",
+   "jp": "MECHANICAL DESIGNER",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13679,
+   "offset": 16623
+  },
+  {
+   "id": "SC22:t0:s33",
+   "jp": "       AND",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13681,
+   "offset": 16777
+  },
+  {
+   "id": "SC22:t0:s34",
+   "jp": "    3D MODELER",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     4,
+     4,
+     8,
+     19
+    ],
+    [
+     5,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13683,
+   "offset": 16859
+  },
+  {
+   "id": "SC22:t0:s35",
+   "jp": "  TAKEHIKO KISHI",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13685,
+   "offset": 16973
+  },
+  {
+   "id": "SC22:t0:s36",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13687,
+   "offset": 17103
+  },
+  {
+   "id": "SC22:t0:s37",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13689,
+   "offset": 17113
+  },
+  {
+   "id": "SC22:t0:s38",
+   "jp": " EDIT TOOL BUILDER",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13691,
+   "offset": 17123
+  },
+  {
+   "id": "SC22:t0:s39",
+   "jp": "       AND",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13693,
+   "offset": 17269
+  },
+  {
+   "id": "SC22:t0:s40",
+   "jp": "    PROGRAMMER",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13695,
+   "offset": 17351
+  },
+  {
+   "id": "SC22:t0:s41",
+   "jp": "  ATUSHI HORIKAWA",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13697,
+   "offset": 17465
+  },
+  {
+   "id": "SC22:t0:s42",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13699,
+   "offset": 17603
+  },
+  {
+   "id": "SC22:t0:s43",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13701,
+   "offset": 17613
+  },
+  {
+   "id": "SC22:t0:s44",
+   "jp": "CHARACTER DESIGNER",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13703,
+   "offset": 17623
+  },
+  {
+   "id": "SC22:t0:s45",
+   "jp": "       AND",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13705,
+   "offset": 17769
+  },
+  {
+   "id": "SC22:t0:s46",
+   "jp": " 2D GRAPHIC ARTIST",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     1,
+     4,
+     8,
+     19
+    ],
+    [
+     2,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13707,
+   "offset": 17851
+  },
+  {
+   "id": "SC22:t0:s47",
+   "jp": " MICHIAKI TAKAHASHI",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13709,
+   "offset": 17997
+  },
+  {
+   "id": "SC22:t0:s48",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13711,
+   "offset": 18151
+  },
+  {
+   "id": "SC22:t0:s49",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13713,
+   "offset": 18161
+  },
+  {
+   "id": "SC22:t0:s50",
+   "jp": "  MUSIC COMPOSER",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13715,
+   "offset": 18171
+  },
+  {
+   "id": "SC22:t0:s51",
+   "jp": "       AND",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13717,
+   "offset": 18301
+  },
+  {
+   "id": "SC22:t0:s52",
+   "jp": "   S.E.CREATER",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13719,
+   "offset": 18383
+  },
+  {
+   "id": "SC22:t0:s53",
+   "jp": "  OSAMU MAEBARA",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13721,
+   "offset": 18497
+  },
+  {
+   "id": "SC22:t0:s54",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13723,
+   "offset": 18619
+  },
+  {
+   "id": "SC22:t0:s55",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13725,
+   "offset": 18629
+  },
+  {
+   "id": "SC22:t0:s56",
+   "jp": "BUSINESS DEPARTMENT",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13727,
+   "offset": 18639
+  },
+  {
+   "id": "SC22:t0:s57",
+   "jp": "       AND",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13729,
+   "offset": 18793
+  },
+  {
+   "id": "SC22:t0:s58",
+   "jp": "PUBLICITY MANAGERS",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13731,
+   "offset": 18875
+  },
+  {
+   "id": "SC22:t0:s59",
+   "jp": "  KIMITO NOMURA",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13733,
+   "offset": 19021
+  },
+  {
+   "id": "SC22:t0:s60",
+   "jp": "  SEIJI NAGATA",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13735,
+   "offset": 19143
+  },
+  {
+   "id": "SC22:t0:s61",
+   "jp": "HIROSHI SHIMAZAKI",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13737,
+   "offset": 19257
+  },
+  {
+   "id": "SC22:t0:s62",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13739,
+   "offset": 19395
+  },
+  {
+   "id": "SC22:t0:s63",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13741,
+   "offset": 19405
+  },
+  {
+   "id": "SC22:t0:s64",
+   "jp": "AND SPECIAL THANKS",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13743,
+   "offset": 19415
+  },
+  {
+   "id": "SC22:t0:s65",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13745,
+   "offset": 19561
+  },
+  {
+   "id": "SC22:t0:s66",
+   "jp": "  TOMIZO JINNO",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13747,
+   "offset": 19571
+  },
+  {
+   "id": "SC22:t0:s67",
+   "jp": " (CORE CO.,LTD.)",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13749,
+   "offset": 19685
+  },
+  {
+   "id": "SC22:t0:s68",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13751,
+   "offset": 19815
+  },
+  {
+   "id": "SC22:t0:s69",
+   "jp": " HIROSHI IWASAKI",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13753,
+   "offset": 19825
+  },
+  {
+   "id": "SC22:t0:s70",
+   "jp": " (ZOOM CO.,LTD.)",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13755,
+   "offset": 19955
+  },
+  {
+   "id": "SC22:t0:s71",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13757,
+   "offset": 20085
+  },
+  {
+   "id": "SC22:t0:s72",
+   "jp": " TAKAYUKI HIMENO",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13759,
+   "offset": 20095
+  },
+  {
+   "id": "SC22:t0:s73",
+   "jp": " (TV CITY INC.)",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13761,
+   "offset": 20225
+  },
+  {
+   "id": "SC22:t0:s74",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13763,
+   "offset": 20347
+  },
+  {
+   "id": "SC22:t0:s75",
+   "jp": "  HIROSHI TAMARU",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13765,
+   "offset": 20357
+  },
+  {
+   "id": "SC22:t0:s76",
+   "jp": "  HIROKO SHIBATA",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13767,
+   "offset": 20487
+  },
+  {
+   "id": "SC22:t0:s77",
+   "jp": " (WATERS CO.,LTD.)",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13769,
+   "offset": 20617
+  },
+  {
+   "id": "SC22:t0:s78",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13771,
+   "offset": 20763
+  },
+  {
+   "id": "SC22:t0:s79",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13773,
+   "offset": 20773
+  },
+  {
+   "id": "SC22:t0:s80",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13775,
+   "offset": 20783
+  },
+  {
+   "id": "SC22:t0:s81",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13777,
+   "offset": 20793
+  },
+  {
+   "id": "SC22:t0:s82",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13779,
+   "offset": 20803
+  },
+  {
+   "id": "SC22:t0:s83",
+   "jp": "     DIRECTOR",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13781,
+   "offset": 20813
+  },
+  {
+   "id": "SC22:t0:s84",
+   "jp": "HIDEKAZU FUNAKOSHI",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13783,
+   "offset": 20919
+  },
+  {
+   "id": "SC22:t0:s85",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13785,
+   "offset": 21065
+  },
+  {
+   "id": "SC22:t0:s86",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13787,
+   "offset": 21075
+  },
+  {
+   "id": "SC22:t0:s87",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13789,
+   "offset": 21085
+  },
+  {
+   "id": "SC22:t0:s88",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13791,
+   "offset": 21095
+  },
+  {
+   "id": "SC22:t0:s89",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13793,
+   "offset": 21105
+  },
+  {
+   "id": "SC22:t0:s90",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13795,
+   "offset": 21115
+  },
+  {
+   "id": "SC22:t0:s91",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13797,
+   "offset": 21125
+  },
+  {
+   "id": "SC22:t0:s92",
+   "jp": "MARCH,10TH,1995",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     6,
+     4,
+     8,
+     19
+    ],
+    [
+     8,
+     8,
+     8,
+     19
+    ],
+    [
+     11,
+     4,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13799,
+   "offset": 21135
+  },
+  {
+   "id": "SC22:t0:s93",
+   "jp": " START OF",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13801,
+   "offset": 21257
+  },
+  {
+   "id": "SC22:t0:s94",
+   "jp": " GAME DESIGNING.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13803,
+   "offset": 21331
+  },
+  {
+   "id": "SC22:t0:s95",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13805,
+   "offset": 21461
+  },
+  {
+   "id": "SC22:t0:s96",
+   "jp": "APRIL,1995",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     6,
+     4,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13807,
+   "offset": 21471
+  },
+  {
+   "id": "SC22:t0:s97",
+   "jp": " START OF",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13809,
+   "offset": 21553
+  },
+  {
+   "id": "SC22:t0:s98",
+   "jp": " 3D MODELING.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ],
+    [
+     1,
+     4,
+     8,
+     21
+    ],
+    [
+     2,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13811,
+   "offset": 21627
+  },
+  {
+   "id": "SC22:t0:s99",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13813,
+   "offset": 21733
+  },
+  {
+   "id": "SC22:t0:s100",
+   "jp": "MAY,1995",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     4,
+     4,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13815,
+   "offset": 21743
+  },
+  {
+   "id": "SC22:t0:s101",
+   "jp": " DEMO MOVIE'S",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13817,
+   "offset": 21809
+  },
+  {
+   "id": "SC22:t0:s102",
+   "jp": " FINISHED.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13819,
+   "offset": 21915
+  },
+  {
+   "id": "SC22:t0:s103",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13821,
+   "offset": 21997
+  },
+  {
+   "id": "SC22:t0:s104",
+   "jp": "JUNE,1995",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     5,
+     4,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13823,
+   "offset": 22007
+  },
+  {
+   "id": "SC22:t0:s105",
+   "jp": " GAME DESIGNING'S",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13825,
+   "offset": 22081
+  },
+  {
+   "id": "SC22:t0:s106",
+   "jp": " FINISHED.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13827,
+   "offset": 22219
+  },
+  {
+   "id": "SC22:t0:s107",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13829,
+   "offset": 22301
+  },
+  {
+   "id": "SC22:t0:s108",
+   "jp": "JULY,1995",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     5,
+     4,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13831,
+   "offset": 22311
+  },
+  {
+   "id": "SC22:t0:s109",
+   "jp": " MAIN PROGRAMING",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13833,
+   "offset": 22385
+  },
+  {
+   "id": "SC22:t0:s110",
+   "jp": " EVENT EDITOR'S",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13835,
+   "offset": 22515
+  },
+  {
+   "id": "SC22:t0:s111",
+   "jp": "      PROGRAMING",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13837,
+   "offset": 22637
+  },
+  {
+   "id": "SC22:t0:s112",
+   "jp": " 2D GRAPHIC'S",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ],
+    [
+     1,
+     4,
+     8,
+     21
+    ],
+    [
+     2,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13839,
+   "offset": 22767
+  },
+  {
+   "id": "SC22:t0:s113",
+   "jp": "       DESIGNING",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13841,
+   "offset": 22873
+  },
+  {
+   "id": "SC22:t0:s114",
+   "jp": " COMPOSITION START",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13843,
+   "offset": 23003
+  },
+  {
+   "id": "SC22:t0:s115",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13845,
+   "offset": 23149
+  },
+  {
+   "id": "SC22:t0:s116",
+   "jp": "AUGUST,1995",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     7,
+     4,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13847,
+   "offset": 23159
+  },
+  {
+   "id": "SC22:t0:s117",
+   "jp": " OPENING MOVIE'S",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13849,
+   "offset": 23249
+  },
+  {
+   "id": "SC22:t0:s118",
+   "jp": " FINISHED.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13851,
+   "offset": 23379
+  },
+  {
+   "id": "SC22:t0:s119",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13853,
+   "offset": 23461
+  },
+  {
+   "id": "SC22:t0:s120",
+   "jp": "SEPTEMBER,1995",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     10,
+     4,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13855,
+   "offset": 23471
+  },
+  {
+   "id": "SC22:t0:s121",
+   "jp": " EVENT EDITOR'S",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13857,
+   "offset": 23585
+  },
+  {
+   "id": "SC22:t0:s122",
+   "jp": " ACCOMPLISHED.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13859,
+   "offset": 23707
+  },
+  {
+   "id": "SC22:t0:s123",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13861,
+   "offset": 23821
+  },
+  {
+   "id": "SC22:t0:s124",
+   "jp": "OCTOBER,1995",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     8,
+     4,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13863,
+   "offset": 23831
+  },
+  {
+   "id": "SC22:t0:s125",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13865,
+   "offset": 23929
+  },
+  {
+   "id": "SC22:t0:s126",
+   "jp": "NOVEMBER,1995",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     9,
+     4,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13867,
+   "offset": 23939
+  },
+  {
+   "id": "SC22:t0:s127",
+   "jp": " MODEL PROGRAMMING",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13869,
+   "offset": 24045
+  },
+  {
+   "id": "SC22:t0:s128",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13871,
+   "offset": 24191
+  },
+  {
+   "id": "SC22:t0:s129",
+   "jp": "DECEMBER,1995",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     9,
+     4,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13873,
+   "offset": 24201
+  },
+  {
+   "id": "SC22:t0:s130",
+   "jp": "JANUARY,1996",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     8,
+     4,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13875,
+   "offset": 24307
+  },
+  {
+   "id": "SC22:t0:s131",
+   "jp": " MAIN PROGRAM'S",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13877,
+   "offset": 24405
+  },
+  {
+   "id": "SC22:t0:s132",
+   "jp": " ACCOMPLISHED.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13879,
+   "offset": 24527
+  },
+  {
+   "id": "SC22:t0:s133",
+   "jp": " MODEL PROGRAM'S",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13881,
+   "offset": 24641
+  },
+  {
+   "id": "SC22:t0:s134",
+   "jp": " ACCOMPLISHED.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13883,
+   "offset": 24771
+  },
+  {
+   "id": "SC22:t0:s135",
+   "jp": " 150 UNITS'RE",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ],
+    [
+     1,
+     4,
+     8,
+     21
+    ],
+    [
+     4,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13885,
+   "offset": 24885
+  },
+  {
+   "id": "SC22:t0:s136",
+   "jp": " ACCOMPLISHED.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13887,
+   "offset": 24991
+  },
+  {
+   "id": "SC22:t0:s137",
+   "jp": " 2D GRAPHIC'S",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ],
+    [
+     1,
+     4,
+     8,
+     21
+    ],
+    [
+     2,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13889,
+   "offset": 25105
+  },
+  {
+   "id": "SC22:t0:s138",
+   "jp": " ACCOMPLISHED.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13891,
+   "offset": 25211
+  },
+  {
+   "id": "SC22:t0:s139",
+   "jp": " COMPOSITION UP.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13893,
+   "offset": 25325
+  },
+  {
+   "id": "SC22:t0:s140",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13895,
+   "offset": 25455
+  },
+  {
+   "id": "SC22:t0:s141",
+   "jp": " AND DEBUGGING",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13897,
+   "offset": 25465
+  },
+  {
+   "id": "SC22:t0:s142",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13899,
+   "offset": 25579
+  },
+  {
+   "id": "SC22:t0:s143",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13901,
+   "offset": 25589
+  },
+  {
+   "id": "SC22:t0:s144",
+   "jp": "FEBRUARY,1996",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     19
+    ],
+    [
+     9,
+     4,
+     8,
+     19
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13903,
+   "offset": 25599
+  },
+  {
+   "id": "SC22:t0:s145",
+   "jp": " THE PROJECT'S",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13905,
+   "offset": 25705
+  },
+  {
+   "id": "SC22:t0:s146",
+   "jp": " ACCOMPLISHED.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13907,
+   "offset": 25819
+  },
+  {
+   "id": "SC22:t0:s147",
+   "jp": " MASTER UP.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     21
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13909,
+   "offset": 25933
+  },
+  {
+   "id": "SC22:t0:s148",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13911,
+   "offset": 26023
+  },
+  {
+   "id": "SC22:t0:s149",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13913,
+   "offset": 26033
+  },
+  {
+   "id": "SC22:t0:s150",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13915,
+   "offset": 26043
+  },
+  {
+   "id": "SC22:t0:s151",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13917,
+   "offset": 26053
+  },
+  {
+   "id": "SC22:t0:s152",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13919,
+   "offset": 26063
+  },
+  {
+   "id": "SC22:t0:s153",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13921,
+   "offset": 26073
+  },
+  {
+   "id": "SC22:t0:s154",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13923,
+   "offset": 26083
+  },
+  {
+   "id": "SC22:t0:s155",
+   "jp": "WE HOPE YOU HAVE",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13925,
+   "offset": 26093
+  },
+  {
+   "id": "SC22:t0:s156",
+   "jp": "ENJOYED THIS GAME.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13927,
+   "offset": 26223
+  },
+  {
+   "id": "SC22:t0:s157",
+   "jp": "THIS IS NOT THE END",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13929,
+   "offset": 26369
+  },
+  {
+   "id": "SC22:t0:s158",
+   "jp": "OF THE GAME.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13931,
+   "offset": 26523
+  },
+  {
+   "id": "SC22:t0:s159",
+   "jp": "TRY NEXT STAGE,",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13933,
+   "offset": 26621
+  },
+  {
+   "id": "SC22:t0:s160",
+   "jp": "AND YOU'LL GET",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13935,
+   "offset": 26743
+  },
+  {
+   "id": "SC22:t0:s161",
+   "jp": "ANOTHER FUN.",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13937,
+   "offset": 26857
+  },
+  {
+   "id": "SC22:t0:s162",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13939,
+   "offset": 26955
+  },
+  {
+   "id": "SC22:t0:s163",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13941,
+   "offset": 26965
+  },
+  {
+   "id": "SC22:t0:s164",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13943,
+   "offset": 26975
+  },
+  {
+   "id": "SC22:t0:s165",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13945,
+   "offset": 26985
+  },
+  {
+   "id": "SC22:t0:s166",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13947,
+   "offset": 26995
+  },
+  {
+   "id": "SC22:t0:s167",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13949,
+   "offset": 27005
+  },
+  {
+   "id": "SC22:t0:s168",
+   "jp": " ",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     0
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13951,
+   "offset": 27015
+  },
+  {
+   "id": "SC22:t0:s169",
+   "jp": "  TEAM BUGHOUSE",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13953,
+   "offset": 27025
+  },
+  {
+   "id": "SC22:t0:s170",
+   "jp": "        1996",
+   "runs": [
+    [
+     0,
+     8,
+     8,
+     16
+    ],
+    [
+     8,
+     4,
+     8,
+     16
+    ]
+   ],
+   "en": "",
+   "box": "SC22:t0",
+   "max": 0,
+   "status": "source",
+   "notes": "",
+   "ptr": 13955,
+   "offset": 27147
+  }
+ ]
+}
