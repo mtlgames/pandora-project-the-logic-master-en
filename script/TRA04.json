@@ -510,7 +510,7 @@
      22
     ]
    ],
-   "en": "{17}Next, let's check whether the distance to the enemy\\n{16}(S07){17} is greater than {16}100{17}.\\nPut the cursor on {19}(1,1){17}.\\n{17}Choose the {21}BIG palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(S07) > (100)\"{17}. This checks whether S07 is greater\\nthan 100.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Next, let's check whether the distance to the enemy\\n{16}(S07){17} is greater than {16}100{17}.\\nPut the cursor on {19}(1,1){17}.\\n{17}Choose the {21}BIG palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(S07) > (100)\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",
@@ -1369,7 +1369,7 @@
      17
     ]
    ],
-   "en": "{20}Your logic is now complete.\\n\\n{17}From the {21}BIG palette{17}, the path splits in two: a {19}red arrow{17}\\nand a {20}blue arrow{17}. The logic now branches on a condition: it\\nfollows the {19}red arrow for \"yes\"{17} and the {20}blue arrow for\\n\"no\"{17}.\\n{16}Condition palettes have a red frame, so there is always a\\nbranch from a palette with a red frame.\\n\\n{20}That completes this logic. {22}Name the logic and save it to a\\nmemory card.\\n{17}The unit will approach the enemy and attack once it is\\nclose enough.",
+   "en": "{20}Your logic is now complete.\\n\\n{17}From the {21}BIG palette{17}, the path splits in two: a {19}red arrow{17}\\nand a {20}blue arrow{17}. The logic now branches on a condition: it\\nfollows the {19}red arrow for \"yes\"{17} and the {20}blue arrow for\\n\"no\"{17}.\\n{16}Condition palettes have a red frame, so there is always a\\nbranch from a palette with a red frame.\\n\\n{22}Now name the logic and save it to a memory card.\\n{17}The unit will approach the enemy and attack once it is\\nclose enough.",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",

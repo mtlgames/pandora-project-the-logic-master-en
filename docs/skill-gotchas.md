@@ -15,3 +15,5 @@ One line each: the reference file it belongs in, then the fact.
 - `references/graphics.md` §Survey: a survey that says "keep the kana tabs, optional" is a waiver the owner didn't give. The menu was plain bytecode: six same-size edits and five texture rows removed the tabs.
 - `assets/batches.py`: `qa_gate.py check` compares the story chapters with the manifest only, so a script line edited after `chapters` kept its old verdict and the phase 6 check passed. `lint` here renders the chapters again and compares (`stale_chapters`); the asset needs the same.
 - `assets/batches.py`: `kind()` counts ・ as katakana, so `has_term` missed a glossary name beside one (ドライアード in チーム・ドライアード). Treat ・ as a separator.
+- `references/translation.md` §Review: with 4 reviewers at once one `codex` run died with "memory allocation of 536870912 bytes failed" (exit 3221226505) and wrote no report; the old report stays on disk, so check the exit code and rerun that chapter alone.
+- `references/translation.md` §Review: each story re-review finds new Minor notes. Fix Important ones, batch the cheap Minors once, then waive the rest in `polish.md`.

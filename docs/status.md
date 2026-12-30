@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check is next. The whole script is translated and reviewed, but no build holds it yet.
+- **Phase:** 8. QA in the emulator is next. `build/pandora_en.cue` holds the whole English script and boots.
 - **Done:**
   - Phase 0: repo wired, tools fetched, emulator self-check passed, `tools/routes/boot.txt` boots to Game Select.
   - Phase 1: full verified recon in `docs/re/` (`overview.md`, `exe-cd.md`, `text.md`, `graphics.md`). Prior work: none.
@@ -48,18 +48,24 @@ Updated at the end of every session. Keep it to what the next session needs; his
     5 chapters of `docs/synopsis.md`; all verdicts are `ok` (`work/qa/story/`). Its remaining minor notes are in
     `docs/polish.md`. Graphics: the only Japanese ones were the name entry's kana tabs and two punctuation keys.
     `tools/name_entry.py` removes and redraws them (D10), seen working in the emulator on a test disc.
-- **Next (phase 7):**
-  1. Write the insertion build from `marker.insert`, `textfmt.encode`, `name_entry.patch_script` and
-     `name_entry.patch_keys`, plus the engine changes marked "to do" in `docs/re/insertion.md` (4px space, 450
-     sprites, SC08 packets, name glyph tables). The normal build still stages the original tree.
-  2. Do the polish pass on `docs/polish.md` with `batches.py fix FILE --since none`. A changed chapter then needs a new
-     verdict: `batches.py chapters`, `qa_gate.py init`, `tools/review.py story CHAPTER`, `qa_gate.py verdict`.
-     Until `chapters` has run, `lint` and so the pre-commit hook fail on the edited script.
-     Don't rerun `work/tl/gen.py` after that: it would write the phase 6 text back.
-  3. Cold-boot the 22 routes of `marker_tour.py` on the English disc and look for GPU errors.
+  - Phase 7: `python -X utf8 tools/check.py && python -X utf8 tools/build.py --check` passed. `tools/insert.py`
+    writes the 1,428 English strings, the engine changes (4px space, 450-sprite pool, SC08 packets, proportional
+    name glyphs), the font and the name entry. `tools/verify.py` reads the disc back: no write outside the allowed
+    ranges, only control codes 00-03, every string reachable through its pointers, 13 audio tracks untouched,
+    polish list ticked. The build passed the boot smoke test and all 22 routes of
+    `marker_tour.py --english` without GPU errors (shots in `work/qa/tour/`). The polish pass was done and the
+    five story chapters re-reviewed: all `ok`.
+- **Next (phase 8):**
+  1. Tour every changed screen with the debug tool (the 22 routes are a start: they show one box per group, not
+     every string), sheets to read-only visual-QA reviewers (codex, `vqa.py`), `qa_gate.py check` on
+     `work/qa/manifest.tsv`. Then `inkbox.py`, stress saves and `textcover.py` (SKILL.md phase 8).
+  2. Look closely at: the palette help's long parameter lines (right edge of the SC20 window), the Training Center
+     pages, names longer than 16 bytes, the name entry on the English disc, the logic-chip screens.
+  - A script edit now needs a new story verdict (`batches.py chapters`, `qa_gate.py init`,
+    `tools/review.py story CHAPTER`, `qa_gate.py verdict`), or `lint` and the pre-commit hook fail.
+    Don't rerun `work/tl/gen.py`: it would write the phase 6 text back.
 - **Open bugs:** none.
-- **Not checked:** the English text has not been seen in the game: widths are computed from the measured font and
-  windows. The 4px space and the larger sprite pool come from the disassembly and are untested. Also open: GUI
-  keyboard input, full string coverage, and screens that show a name longer than 16 bytes.
+- **Not checked:** most strings have not been seen on screen. Also open: GUI keyboard input, full string
+  coverage, and screens that show a name longer than 16 bytes.
 - **Waiting on the user:** nothing blocks. Two defaults the owner may want to overrule: the name entry lost its
   hiragana and katakana keyboards (D10), and Latin abbreviations of the original such as ATM and AP stay (D11).

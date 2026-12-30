@@ -127,7 +127,7 @@
      20
     ]
    ],
-   "en": "{21}Set palette\\n\\n{16}Stores a value in a memory.\\n\\n{22}1: Value or memory to copy from\\n2: Memory to store it in\\n\\n{20}CPU cost: 1",
+   "en": "{21}Set palette\\n\\n{16}Stores a value in memory.\\n\\n{22}1: Value or memory to copy from\\n2: Memory to store it in\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
    "status": "done",
@@ -256,7 +256,7 @@
      20
     ]
    ],
-   "en": "{21}BIG palette\\n\\n{16}Checks if a value is greater.\\n\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\n1 is greater than 2.\\n\\n{20}CPU cost: 1",
+   "en": "{21}BIG palette\\n\\n{16}Checks if a value is greater.\\n\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\nvalue 1 is greater than value 2.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
    "status": "done",
@@ -299,7 +299,7 @@
      20
     ]
    ],
-   "en": "{21}SML palette\\n\\n{16}Checks if a value is smaller.\\n\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\n1 is smaller than 2.\\n\\n{20}CPU cost: 1",
+   "en": "{21}SML palette\\n\\n{16}Checks if a value is smaller.\\n\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\nvalue 1 is smaller than value 2.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
    "status": "done",
@@ -342,7 +342,7 @@
      20
     ]
    ],
-   "en": "{21}BEQ palette\\n\\n{16}Checks if a value is greater\\nthan or equal to another.\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\n1 is greater than or equal to 2.\\n\\n{20}CPU cost: 1",
+   "en": "{21}BEQ palette\\n\\n{16}Checks if a value is greater\\nthan or equal to another.\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\nvalue 1 is at least value 2.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
    "status": "done",
@@ -385,7 +385,7 @@
      20
     ]
    ],
-   "en": "{21}SEQ palette\\n\\n{16}Checks if a value is smaller than\\nor equal to another.\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\n1 is smaller than or equal to 2.\\n\\n{20}CPU cost: 1",
+   "en": "{21}SEQ palette\\n\\n{16}Checks if a value is smaller than\\nor equal to another.\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\nvalue 1 is at most value 2.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
    "status": "done",
@@ -1166,7 +1166,7 @@
      20
     ]
    ],
-   "en": "{21}Index GO palette\\n\\n{16}Jumps to the label whose\\nnumber is stored in a memory.\\n\\n{22}1: Label number to jump to, or\\nthe memory holding it\\n\\n{20}CPU cost: 1",
+   "en": "{21}Index GO palette\\n\\n{16}Jumps to the specified label.\\n\\n{22}1: Label number to jump to, or\\nthe memory holding it\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
    "status": "done",
@@ -1560,7 +1560,7 @@
      20
     ]
    ],
-   "en": "{21}Percent palette\\n\\n{16}Finds a percentage.\\n\\n{22}1: Base value or memory\\n2: Memory for the result\\n3: Percentage or memory\\n\\n{16}Stores value 3 percent of value\\n1 in memory 2.\\n{20}CPU cost: 1",
+   "en": "{21}Percent palette\\n\\n{16}Finds a percentage.\\n\\n{22}1: Base value or memory\\n2: Memory for the result\\n3: Percentage or memory\\n\\n{16}Applies the percentage in 3 to\\nvalue 1 and stores the result\\nin memory 2.\\n{20}CPU cost: 1",
    "box": "SC20:t1",
    "max": 0,
    "status": "done",
@@ -1671,7 +1671,7 @@
      20
     ]
    ],
-   "en": "{21}HP (enemy) search palette\\n\\n{16}Stores data on the enemy unit\\nwith the Nth most hit points in\\nthe search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
+   "en": "{21}High HP (enemy) search palette\\n\\n{16}Stores data on the enemy unit\\nwith the Nth most hit points in\\nthe search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
    "status": "done",
@@ -1708,7 +1708,7 @@
      20
     ]
    ],
-   "en": "{21}HP (enemy) search palette\\n\\n{16}Stores data on the enemy unit\\nwith the Nth fewest hit points in\\nthe search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
+   "en": "{21}Low HP (enemy) search palette\\n\\n{16}Stores data on the enemy unit\\nwith the Nth fewest hit points in\\nthe search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
    "status": "done",
@@ -1918,7 +1918,7 @@
      20
     ]
    ],
-   "en": "{21}HP (ally) search palette\\n\\n{16}Stores data on the allied unit\\nwith the Nth most hit points in\\nthe search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
+   "en": "{21}High HP (ally) search palette\\n\\n{16}Stores data on the allied unit\\nwith the Nth most hit points in\\nthe search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
    "status": "done",
@@ -1955,7 +1955,7 @@
      20
     ]
    ],
-   "en": "{21}HP (ally) search palette\\n\\n{16}Stores data on the allied unit\\nwith the Nth fewest hit points in\\nthe search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
+   "en": "{21}Low HP (ally) search palette\\n\\n{16}Stores data on the allied unit\\nwith the Nth fewest hit points in\\nthe search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
    "status": "done",

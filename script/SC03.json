@@ -843,7 +843,7 @@
      16
     ]
    ],
-   "en": "Press to apply a\\ncamouflage pattern.",
+   "en": "Press to choose a camouflage\\npattern.",
    "box": "SC03:t0",
    "max": 0,
    "status": "done",
@@ -862,7 +862,7 @@
      16
     ]
    ],
-   "en": "Press to apply a color you\\nmixed yourself.",
+   "en": "Press to mix your own color.",
    "box": "SC03:t0",
    "max": 0,
    "status": "done",
@@ -919,7 +919,7 @@
      16
     ]
    ],
-   "en": "Choose a texture.\\n◀▶ Choose\\n× Exit",
+   "en": "Choose a camouflage pattern.\\n◀▶ Choose\\n× Exit",
    "box": "SC03:t0",
    "max": 0,
    "status": "done",
@@ -1185,7 +1185,7 @@
      16
     ]
    ],
-   "en": "Writing the dock data to the\\nmemory card.",
+   "en": "Saving the dock data to the\\nmemory card.",
    "box": "SC03:t0",
    "max": 0,
    "status": "done",

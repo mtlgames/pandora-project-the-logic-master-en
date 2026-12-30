@@ -1,4 +1,5 @@
-"""Cold boots on the marker disc. Run a subset with positional route names."""
+"""Cold boots on the marker disc, or on the English one (--english: shots in work/qa/tour/). Run a subset with
+positional route names."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -56,7 +57,7 @@ def logic_card(path):
     path.write_bytes(card)
 
 
-def tour(name):
+def tour(name, image=IMAGE, out=QA):
     scene, start, sequence = ROUTES[name]
     base = {line.split()[0]: int(line.split()[2]) for line in
             (ROOT / "tools/debug/scenes.tsv").read_text(encoding="utf8").splitlines()
@@ -72,19 +73,20 @@ def tour(name):
             start += 75
     if name == "train":
         shots.append("list")
-    dest = QA / name
+    dest = out / name
     for shot in shots:
         (dest / (shot + ".png")).unlink(missing_ok=True)
-    cmd = PY + ["tools/skill.py", "emu.py", IMAGE, "--out", dest, "--script", "tools/debug/warp.lua",
+    cmd = PY + ["tools/skill.py", "emu.py", image, "--out", dest, "--script", "tools/debug/warp.lua",
                 "--var", f"SCENE='{scene}'", "--var", f"FOLLOW='{' '.join(actions)}'",
                 "--frames", str(base[scene]+start+40)]
-    if name == "exchange":
+    if name == "exchange" and image == IMAGE:
         names = [line.split("\t")[3] for line in (QA / "text.tsv").read_text(encoding="utf8").splitlines()[1:3]]
         cmd.extend(["--var", f"TEST_DOCK='{names[0]}'", "--var", f"TEST_UNIT='{names[1]}'"])
     if name == "battle":
         cmd.extend(["--debugger", "--script", "tools/debug/measure.lua"])
     if name in ("files", "load"):
-        card = QA / (name + ".mcd")
+        card = out / (name + ".mcd")
+        card.parent.mkdir(parents=True, exist_ok=True)
         logic_card(card)
         cmd.extend(["--sav", card])
     p = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf8", errors="replace")
@@ -103,7 +105,9 @@ def tour(name):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("names", nargs="*")
+    parser.add_argument("--english", action="store_true", help="tour build/pandora_en.cue")
     opts = parser.parse_args()
+    target = (ROOT / "build/pandora_en.cue", ROOT / "work/qa/tour") if opts.english else (IMAGE, QA)
     with ThreadPoolExecutor(3) as pool:
-        results = list(pool.map(tour, opts.names or ROUTES))
+        results = list(pool.map(lambda n: tour(n, *target), opts.names or ROUTES))
     sys.exit(0 if all(results) else 1)

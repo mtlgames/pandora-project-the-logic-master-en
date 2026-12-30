@@ -849,7 +849,7 @@
      16
     ]
    ],
-   "en": "{16}-Urban Battle-\\n\\n{22}Terrorists have struck the city with LMS\\nunits, and are attacking at random.\\n{16}Mission: {20}Destroy the terrorist squad. Note\\nthat the battle will be fought in a very\\ncramped area.\\n{16}Unit limits: {19}No tracked or fixed units\\n\\n{16}   ○ Go to battle      × Cancel",
+   "en": "{16}-Urban Battle-\\n\\n{22}Terrorists have struck the city with LMS\\nunits and are attacking indiscriminately.\\n{16}Mission: {20}Destroy the terrorist squad. Note\\nthat the battle will be fought in a very\\ncramped area.\\n{16}Unit limits: {19}No tracked or fixed units\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t7",
    "max": 0,
    "status": "done",
@@ -1179,7 +1179,7 @@
      16
     ]
    ],
-   "en": "{16}-Two Shadows of Doom-\\n\\n{22}Mystery battle units have appeared on a\\nhighway in the suburbs. The army squad\\nsent to destroy them was wiped out by just\\ntwo units.\\n\\n{16}Mission: {20}Destroy the two enemy units.\\n{16}Unit limits: {19}Tracked and wheeled units only\\n\\n{16}   ○ Go to battle      × Cancel",
+   "en": "{16}-Two Shadows of Doom-\\n\\n{22}Unidentified battle units have appeared on a\\nhighway in the suburbs. The army squad\\nsent to destroy them was wiped out by just\\ntwo units.\\n\\n{16}Mission: {20}Destroy the two enemy units.\\n{16}Unit limits: {19}Tracked and wheeled units only\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t13",
    "max": 0,
    "status": "done",
@@ -1289,7 +1289,7 @@
      16
     ]
    ],
-   "en": "{16}-Landing Operation-\\n{22}The government has traced the terrorists'\\nbase to a small island. It wants the\\nstrongest squad to lead the landing. That\\nmeans you. Once ashore, you will be heading\\ninto the final battle...\\n{16}Mission: {20}Land on the terrorists' island base.\\n{16}Unit limits: {19}No tracked or fixed units\\n\\n{16}   ○ Go to battle      × Cancel",
+   "en": "{16}-Landing Operation-\\n{22}The government has traced the terrorists'\\nbase to a small island. It wants the\\nstrongest squad to lead the landing. That\\nmeans you. Once ashore, you may well face\\nthe final battle...\\n{16}Mission: {20}Land on the terrorists' island base.\\n{16}Unit limits: {19}No tracked or fixed units\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t15",
    "max": 0,
    "status": "done",
@@ -1399,7 +1399,7 @@
      16
     ]
    ],
-   "en": "{16}-Final Defense Line 1-\\n\\n{22}You can no longer tell what kind of enemy\\nlies in wait. There is only the line of\\ndefense before your eyes, like a nightmare\\nwithout end.\\n\\n{16}Mission: {20}Destroy the terrorist squad.\\n{16}Unit limits: {19}No tracked units\\n\\n{16}   ○ Go to battle      × Cancel",
+   "en": "{16}-Final Defense Line 1-\\n\\n{22}You can no longer tell what kind of enemy\\nlies in wait. All you see is the defense\\nline stretching ahead, like a nightmare\\nwithout end.\\n\\n{16}Mission: {20}Destroy the terrorist squad.\\n{16}Unit limits: {19}No tracked units\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t17",
    "max": 0,
    "status": "done",
@@ -1454,7 +1454,7 @@
      16
     ]
    ],
-   "en": "{16}-Final Defense Line 2-\\n\\n{22}You can no longer tell what kind of enemy\\nlies in wait. There is only the line of\\ndefense before your eyes, like a nightmare\\nwithout end.\\n\\n{16}Mission: {20}Destroy the terrorist squad.\\n{16}Unit limits: {19}No tracked units\\n\\n{16}   ○ Go to battle      × Cancel",
+   "en": "{16}-Final Defense Line 2-\\n\\n{22}You can no longer tell what kind of enemy\\nlies in wait. All you see is the defense\\nline stretching ahead, like a nightmare\\nwithout end.\\n\\n{16}Mission: {20}Destroy the terrorist squad.\\n{16}Unit limits: {19}No tracked units\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t18",
    "max": 0,
    "status": "done",
@@ -1509,7 +1509,7 @@
      16
     ]
    ],
-   "en": "{16}-The Three Oni-\\n\\n{22}In the deepest part of the enemy base, three\\nunits await you. Your instincts tell you that\\nthe real enemy lies beyond them.\\n\\n{16}Mission: {20}Destroy the terrorist squad.\\n{16}Unit limits: {19}Biped and multi-leg units only\\n\\n{16}   ○ Go to battle      × Cancel",
+   "en": "{16}-The Three Ogres-\\n\\n{22}In the deepest part of the enemy base, three\\nunits await you. Your instincts tell you that\\nthe real enemy lies beyond them.\\n\\n{16}Mission: {20}Destroy the terrorist squad.\\n{16}Unit limits: {19}Biped and multi-leg units only\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t19",
    "max": 0,
    "status": "done",
@@ -2970,7 +2970,7 @@
      16
     ]
    ],
-   "en": "The Three Oni",
+   "en": "The Three Ogres",
    "box": "SC17:t30",
    "max": 0,
    "status": "done",

@@ -756,7 +756,7 @@
      22
     ]
    ],
-   "en": "{16}Pit Jumper, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}20mm Assault Vulcan\\n{19}    Aim: sectors -2 to 2\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}For mid-range skirmish. A unit built for mobility.",
+   "en": "{16}Pit Jumper, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}20mm Assault Vulcan\\n{19}    Aim: sectors -2 to 2\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range skirmish unit built for mobility.",
    "box": "unit_info",
    "max": 0,
    "status": "done",

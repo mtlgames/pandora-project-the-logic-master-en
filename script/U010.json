@@ -677,7 +677,7 @@
      22
     ]
    ],
-   "en": "{16}Toon Beetle, Unmanned Armored Car\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}Small ATM [Maxwell]\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Unit for hit-and-run attacks and\\nmid-range skirmish.",
+   "en": "{16}Toon Beetle, Unmanned Armored Car\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}Small ATM [Maxwell]\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range skirmish and hit-and-run unit.",
    "box": "unit_info",
    "max": 0,
    "status": "done",
@@ -756,7 +756,7 @@
      22
     ]
    ],
-   "en": "{16}Estra, Motorcycle\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}20mm Short-Barrel Vulcan\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Motorcycle LMS unit built for movement.",
+   "en": "{16}Estra, Self-Propelled Motorcycle\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}20mm Short-Barrel Vulcan\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Motorcycle LMS unit built for movement.",
    "box": "unit_info",
    "max": 0,
    "status": "done",
@@ -835,7 +835,7 @@
      22
     ]
    ],
-   "en": "{16}Goliath, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Laser Cannon\\n{19}    Aim: sectors -6 to 0\\n{16}Weapon 2: {19}Laser Cannon\\n{19}    Aim: sectors 0 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Long-range unit built for attack power.",
+   "en": "{16}Goliath, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Laser Cannon\\n{19}    Aim: sectors -6 to 0\\n{16}Weapon 2: {19}Laser Cannon\\n{19}    Aim: sectors 0 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Long-range unit built for offense.",
    "box": "unit_info",
    "max": 0,
    "status": "done",

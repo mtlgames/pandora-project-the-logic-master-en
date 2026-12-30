@@ -277,7 +277,7 @@
      16
     ]
    ],
-   "en": "Writing the battle logic to the\\nmemory card.",
+   "en": "Saving the battle logic to the\\nmemory card.",
    "box": "SC09:t0",
    "max": 0,
    "status": "done",
@@ -353,7 +353,7 @@
      16
     ]
    ],
-   "en": "The same battle logic already\\nexists, so it cannot be written.",
+   "en": "The same battle logic already\\nexists, so it cannot be saved.",
    "box": "SC09:t0",
    "max": 0,
    "status": "done",

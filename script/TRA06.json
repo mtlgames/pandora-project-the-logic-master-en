@@ -175,7 +175,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}B palette{17} from the {20}Main palette list{17}.\\n{17}The {21}B palette{17} is one of the page call palettes. It means\\n{16}\"the logic jumps to page B\"{17}.\\n{19}The logic moves on to page B here.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}B palette{17} from the {20}Main palette list{17}.\\n{17}The {21}B palette{17} is one of the page call palettes. It means\\n{16}\"the logic jumps to page B\"{17}.\\n{19}When the unit runs this logic, it jumps to page B here.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
    "status": "done",

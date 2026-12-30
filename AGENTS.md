@@ -4,7 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root, in Git Bash)
 - Once per clone: `git config core.hooksPath tools/hooks`
-- Build:    `python -X utf8 tools/build.py`  -> `build/pandora_en.cue` + `.bin` (checks the dump, stages `work/tree/` + `work/layout.xml` if present). Add `--identity` to test a fresh unpack/repack in isolation.
+- Build:    `python -X utf8 tools/build.py`  -> `build/pandora_en.cue` + `.bin` (checks the dump, stages `work/tree/` + `work/layout.xml` if present, inserts `script/` via `tools/insert.py`). `--check` reads the disc back (`tools/verify.py`); `--identity` tests a fresh unpack/repack.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint, side by side; the pre-commit hook runs this)
 - Extract:  `python -X utf8 tools/extract.py --check` (original disc coverage + byte roundtrips, see `docs/re/extraction.md`). Use `--dump` to create missing script files only.
 - Marker:   `python -X utf8 tools/marker.py --check` (isolated build, smoke, cold boots, pixel comparisons and width gate). Use `tools/windows.py` assignments and `docs/boxes.tsv` limits for translation. See `docs/re/marker.md`.

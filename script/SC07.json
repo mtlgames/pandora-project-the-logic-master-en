@@ -1145,7 +1145,7 @@
      16
     ]
    ],
-   "en": "(   ) = N: search for the enemy\\nwith the Nth least HP",
+   "en": "(   ) = N: search for the enemy\\nwith the Nth fewest HP",
    "box": "SC07:t2",
    "max": 0,
    "status": "done",
@@ -1278,7 +1278,7 @@
      16
     ]
    ],
-   "en": "(   ) = N: search for the ally\\nwith the Nth least HP",
+   "en": "(   ) = N: search for the ally\\nwith the Nth fewest HP",
    "box": "SC07:t2",
    "max": 0,
    "status": "done",

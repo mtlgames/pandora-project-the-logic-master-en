@@ -369,7 +369,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Set palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(S09) into (P00): store the value\"{17}.\\n{17}The {21}Set palette{17} stores a value in another memory. Here it\\ncopies the value of {16}S09{17} into {16}P00{17}. {22}When the palette is set,\\npress the SELECT button.",
+   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Set palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(S09) into (P00): store the value\"{17}.\\n{17}Here it copies the range of weapon 1 from {16}S09{17} into {16}P00{17},\\nso the next search won't overwrite it. {22}When the palette is\\nset, press the SELECT button.",
    "box": "TRA07:t0",
    "max": 0,
    "status": "done",

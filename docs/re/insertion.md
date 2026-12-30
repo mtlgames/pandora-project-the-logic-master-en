@@ -1,21 +1,23 @@
-# Inserting the English text (input for phase 7)
+# Inserting the English text
 
-`tools/textfmt.py` turns `en` into records and enforces every limit below. Start from `marker.insert`, which already
-installs the font, relocates tables, fills name slots and raises Pool 3 and the packet arrays. What the insertion
-build still has to add is marked **to do**. Nothing here has been seen in an English build yet.
+`tools/insert.py` (called by `tools/build.py`) writes it; `tools/textfmt.py` turns `en` into records and enforces
+every limit below. `tools/verify.py` reads the built disc back: no write outside the ranges listed here, only the
+four control codes, every English string reachable through its script's own pointers, audio untouched.
+Records that stay as shipped (SC29 debug menu) get a drawn 12px blank for each `01`, which is now 4px.
+All 22 routes of `tools/debug/marker_tour.py --english` boot without GPU errors.
 
 ## Engine changes the text relies on
 
 EXE file offset = address - 0x80139800.
 
-| Where | Original | Change | Why | State |
-|---|---|---|---|---|
-| `0x80158268` | `andi $v0, $t3, 0xff` (width of the last glyph) | `ori $v0, $zero, 4` | a space (01) is 4px and costs no sprite or packet | **to do** |
-| `0x80159CA4` | `ori $a0, $zero, 0x2a30` (300 sprites) | `0x3f48` (450) | long pages need more than 300 glyphs (`textfmt.MAX_SPRITES`) | **to do** |
-| `0x80159D70` | `0x360` (24 sprites) | `40*36` | Pool 3 labels | in `marker.py` |
-| `SC08` bank 2 at `0x3453` | packet counts 450 1000 50 5 5 5 | second count to 1400 | the training page and the editor draw together | **to do**, then watch for GPU errors |
-| `DAT/SC06.DAT`, `BIN/B00.NXT` | kana tabs, `、` `。` keys | `name_entry.patch_script`, `name_entry.patch_keys` | D10 | tool tested in game, call it: **to do** |
-| 254-glyph lookup tables of every script | fullwidth glyphs | Latin, digit and punctuation cells get the English font's records, `、` becomes `,`, `。` becomes `'` | proportional names (02:0e reads each width) | **to do** |
+| Where | Original | Change | Why |
+|---|---|---|---|
+| `0x80158268` | `andi $v0, $t3, 0xff` (width of the last glyph) | `ori $v0, $zero, 4` | a space (01) is 4px and costs no sprite or packet |
+| `0x80159CA4` | `ori $a0, $zero, 0x2a30` (300 sprites) | `0x3f48` (450) | long pages need more than 300 glyphs (`textfmt.MAX_SPRITES`) |
+| `0x80159D70` | `0x360` (24 sprites) | `40*36` | Pool 3 labels |
+| `SC08` bank 2 at `0x3453` | packet counts 450 1000 50 5 5 5 | second count to 1400 | the training page and the editor draw together |
+| `DAT/SC06.DAT`, `BIN/B00.NXT` | kana tabs, `、` `。` keys | `name_entry.patch_script`, `name_entry.patch_keys` | D10 |
+| 254-glyph lookup tables of every script | fullwidth glyphs | Latin, digit and punctuation cells get the English font's records, `、` becomes `,`, `。` becomes `'` | proportional names (02:0e reads each width) |
 
 Heap left in the original (`tools/debug/pools.lua`): at least 477 KB in training and 194 KB in a live battle, so
 these buffers fit.

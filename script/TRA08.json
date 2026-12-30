@@ -125,7 +125,7 @@
      20
     ]
    ],
-   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we show another way to use {21}Search commands{17}. {17}With\\nthe {21}NE search palette{17} you will look up the direction to the\\nenemy and the direction it faces, then build logic that\\n{16}moves right if the enemy is facing the unit{17} and {16}attacks if\\nit is not{17}.\\n{22}Press the SELECT button.\\n\\n{20}Now, let's begin!",
+   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we show another way to use {21}Search commands{17}. {17}With\\nthe {21}NE search palette{17} you will look up the direction to the\\nenemy and the direction it faces. Once the enemy is in\\nrange, your unit will {16}move right if the enemy is facing it{17}\\nand {16}attack otherwise{17}.\\n{22}Press the SELECT button.\\n\\n{20}Now, let's begin!",
    "box": "TRA08:t0",
    "max": 0,
    "status": "done",
@@ -1782,7 +1782,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(3,4){17}.\\n{17}Choose the {21}EQ palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(P02) and (12)  Are they the same?\"{17}\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(3,4){17}.\\n{17}Choose the {21}EQ palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(P02) and (12)  Are they the same?\"{17}\\n{17}If either difference is 12, the enemy is facing your unit.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
    "status": "done",

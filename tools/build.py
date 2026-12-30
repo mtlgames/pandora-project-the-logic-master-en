@@ -1,4 +1,4 @@
-"""Build Pandora Project from work/tree, or test a clean unpack/repack with --identity."""
+"""Build the English disc from work/tree (tools/insert.py), or test a clean unpack/repack with --identity."""
 
 import argparse
 import hashlib
@@ -161,6 +161,7 @@ def verify_identity(image):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--identity", action="store_true", help="test in isolation without changing build/ or work/tree/")
+    parser.add_argument("--check", action="store_true", help="read the built disc back (tools/verify.py)")
     args = parser.parse_args()
     check_rom.check()
     WORK.mkdir(exist_ok=True)
@@ -171,6 +172,9 @@ def main():
         else:
             shutil.copytree(WORK / "tree", stage / "tree")
             shutil.copy2(WORK / "layout.xml", stage)
+        if not args.identity:
+            import insert  # insert imports this module
+            insert.insert(stage / "tree")
         image = pack(stage)
         if args.identity:
             verify_identity(image)
@@ -180,6 +184,9 @@ def main():
             for path in (image, image.with_suffix(".cue")):
                 path.replace(out / path.name)
             print("Built build/pandora_en.cue + .bin")
+            if args.check:
+                import verify
+                verify.check()
 
 
 if __name__ == "__main__":

@@ -368,7 +368,7 @@
      16
     ]
    ],
-   "en": "The 1P dock has no deployed\\nunits registered.",
+   "en": "The 1P dock has no deployed\\nunits.",
    "box": "SC00:t0",
    "max": 0,
    "status": "done",
@@ -387,7 +387,7 @@
      16
     ]
    ],
-   "en": "The 2P dock has no deployed\\nunits registered.",
+   "en": "The 2P dock has no deployed\\nunits.",
    "box": "SC00:t0",
    "max": 0,
    "status": "done",
