@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build is next; phase 2 (debug tool) is done. No build yet.
+- **Phase:** 4. Text extraction is next. Phase 3 passed on the original Japanese disc.
 - **Done:**
   - Phase 0: repo wired, tools fetched, emulator self-check passed, `tools/routes/boot.txt` boots to Game Select.
   - Phase 1: full verified recon in `docs/re/` (`overview.md`, `exe-cd.md`, `text.md`, `graphics.md`). Prior work: none.
@@ -24,9 +24,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Verified `scene_states.py regen` exits 0: **43/43 ok** (39 cold-boot states + proof shots in `work/states/`, 4 edited
       `.mcd` saves boot-loaded cleanly to Main Hub with active Dock `0x801D8360=0x01`), zero duplicate pictures; `tools/check.py`
       passes (7 unit tests in `tests/test_save_editor.py`, `tests/test_strview.py`).
-- **Next (phase 3):** Identity build — write `tools/build.py` (starting with `tools/check_rom.py`, packing `work/tree/` via
-  `mkpsxiso` using `work/layout.xml` and updating the 927-entry CD LBA/size table in `SLPS_003.47` when needed) and an
-  identity test proving an unedited unpack/repack produces a byte-identical disc image to `rom/`.
+  - Phase 3: `python -X utf8 tools/build.py --identity` passed. A fresh unpack and repack matched all 14 tracks
+    byte for byte (299,788,272 bytes, combined SHA-1 `18c05c459c3731d7317ecd56c778da406cf91503`). The single-BIN
+    cue preserves all split-file track indexes and pregaps. The normal build staged `work/tree/` and `work/layout.xml`
+    in a temporary directory and produced the same image. Cold boot reached Game Select (`work/qa/smoke/final.png`).
+    `tools/check.py` passes 10 tests including identity and a one-sector expansion of SC00. The builder updates
+    927 CD records from the ISO directory, preserving the movie frame count, and repacks if the table changed.
+- **Next (phase 4):** Extract the SC/TRA string tables and EVE dock/unit names into the script format. Use
+  `docs/re/text.md` and `tools/debug/strview.py` as starting points. Test full text-range coverage and
+  byte-exact decode/encode roundtrips, including control codes and pointers.
 - **Open bugs:** none.
 - **Not checked:** keyboard input in the emulator's GUI window (unattended run).
 - **Waiting on the user:** nothing.
