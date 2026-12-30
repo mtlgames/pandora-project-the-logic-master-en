@@ -1,0 +1,41 @@
+group	wrap	line_max	shot	note
+operator	px	168	work/qa/marker/hub/help.png	6 lines x58 to portrait at x226
+unit_info	px	240	work/qa/marker/dock/info.png	9 lines x59..298 y41 step16
+eve_dock	px	144	work/qa/marker/exchange/names.png	1 line x102..245 shared dock field
+eve_vs	px	144	work/qa/marker/local/versus.png	1 line x192..335 opponent header
+eve_unit	px	192	work/qa/marker/exchange/names.png	1 line x102..293
+formation	px	84	work/qa/marker/formation/list.png	1 line empty unit slot
+logic_file	px	84	work/qa/marker/files/list.png	1 line 7 cells in logic list
+logic_load	px	84	work/qa/marker/load/list.png	1 line 7 cells in load list
+lesson	px	192	work/qa/marker/train/list.png	1 line training selector
+mode	px	60	work/qa/marker/edit/grid.png	1 line editor footer
+command	px	240	work/qa/marker/edit/command.png	2 lines x100..339 preserve operands
+register	px	36	work/qa/marker/edit/command.png	1 line first parameter x116..151
+sensor	px	180	work/qa/marker/edit/sensor.png	1 line x148..327
+direction	px	52	work/qa/marker/move/sector.png	1 line x202..253
+direction_label	px	48	work/qa/marker/move/sector.png	1 line after direction
+sector	px	24	work/qa/marker/rotate/sector.png	1 line numeric inset
+sector_label	px	72	work/qa/marker/rotate/sector.png	1 line right of numeric inset
+record_title	px	120	work/qa/marker/record/table.png	1 line x156 fixed origin
+record	px	132	work/qa/marker/record/table.png	1 line x52 before first number
+record_suffix	px	12	work/qa/marker/record/table.png	1 line after each statistic
+shop	px	192	work/qa/marker/shop/list.png	1 line unit name
+page	px	8	work/qa/marker/battle/memory.png	1 line x92
+logic_name	px	56	work/qa/marker/battle/memory.png	1 line x48
+diagnostic	px	120	work/qa/marker/battle/memory.png	1 line x12..131
+result	px	144	work/qa/marker/result/stats.png	1 line before result numbers
+result_suffix	px	12	work/qa/marker/result/stats.png	1 line after result number
+briefing	px	240	work/qa/marker/brief/page.png	11 lines x59..298
+ranking	px	192	work/qa/marker/local/table.png	1 line after rank
+mission	px	192	work/qa/marker/mission/table.png	1 line after mission number
+target	px	192	work/qa/marker/target/table.png	1 line after target number
+map	px	192	work/qa/marker/match/maps.png	1 line map selector
+music	px	192	work/qa/marker/match/music.png	1 line music selector
+help	px	168	work/qa/marker/help/page.png	12 lines x100..267
+training	px	300	work/qa/marker/train/page.png	13 lines x36..335
+instruction	px	300	work/qa/marker/train/second.png	8 lines x36..335
+credits	px	168	work/qa/marker/credits/roll.png	1 line beside picture
+cursor	px	12	work/qa/marker/debug/menu.png	1 line x82
+debug_menu	px	216	work/qa/marker/debug/menu.png	9 lines x96 y106
+debug_settings	px	120	work/qa/marker/debug/settings.png	6 lines x96 before value
+debug_mode	px	72	work/qa/marker/debug/settings.png	1 line x216

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build are next. Phase 4 passed on the original Japanese disc.
+- **Phase:** 6. Translation and graphics redraws are next. The marker width gate passed.
 - **Done:**
   - Phase 0: repo wired, tools fetched, emulator self-check passed, `tools/routes/boot.txt` boots to Game Select.
   - Phase 1: full verified recon in `docs/re/` (`overview.md`, `exe-cd.md`, `text.md`, `graphics.md`). Prior work: none.
@@ -35,9 +35,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     33 font records marked as data. All 264 tables, 561 VM references and 1,827 name slots checked.
     The full scan found 150 embedded tables under `MDL/U*/ANM*.DAT` missed in phase 1. The viewer now handles
     these too (proof `work/qa/extract_unit/s0000.png`). See `docs/re/extraction.md`. All 21 tests pass.
-- **Next (phase 5):** Use the native VWF, address Pool 3's limit and build a cold-boot marker disc. Preserve
-  the code after ANM tables. Measure every text group's actual window including unit descriptions and EVE
-  names, update the box assignments and prove the width gate with the skill's `boxes.py`.
+  - Phase 5: `python -X utf8 tools/marker.py --check` passed. The isolated disc in `build/marker/`
+    passed smoke and 22 cold-boot routes. All 40 window groups matched the expected pixels, including
+    the 95 printable ASCII glyphs, both tutorial heights, ANM000, opponent names and a 36-sprite battle
+    diagnostic. `boxes.py` reported 0 problems. All 26 tests passed. See `docs/re/marker.md` for the font,
+    packet buffer fixes, calibration and translation constraints. Proofs live in `work/qa/marker/`.
+- **Next (phase 6):** Use `tools/windows.py` assignments and `docs/boxes.tsv` for batches. Include 1,953
+  IDs and preserve the 292 data rows. The JSON box hints are still the original table names. Plan SC07
+  operand spacing, CLUT runs, icons and SC12 byte budgets before dispatch. Follow the skill for graphics,
+  glossary, translation and independent reviews. The normal build still stages the original tree.
 - **Open bugs:** none.
-- **Not checked:** keyboard input in the emulator's GUI window (unattended run).
+- **Not checked:** GUI keyboard input, full string coverage and translated gameplay. The marker tour
+  samples each window. Recheck actual name lengths, palette changes and memory use after insertion.
 - **Waiting on the user:** nothing.

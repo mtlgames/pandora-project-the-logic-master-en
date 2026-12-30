@@ -84,6 +84,10 @@ local function init_dock(base, tier, dock_name)
   poke16(base + 0x03E, 0); poke16(base + 0x040, 1); poke16(base + 0x042, 2)
   poke16(base + 0x044, 0xFFFF); poke16(base + 0x046, 0xFFFF)
   for u = 0, 2 do write_name(base + 0x2B0 + u * 20, "UNIT" .. tostring(u + 1)) end
+  if TEST_DOCK and base == DOCK0 then
+    write_name(base + 2, TEST_DOCK)
+    write_name(base + 0x2B0, TEST_UNIT)
+  end
   -- Money + sample stats
   poke16(base + 0x44C, 9999)
   poke16(base + 0x44E, 5); poke16(base + 0x450, 4); poke16(base + 0x452, 1)
@@ -204,15 +208,28 @@ local step = 0
 local t0 = 0
 local last
 
+local follow = {}
 local function mark_warped(n)
   if not warped then
     warped = true
     L.log("WARP " .. SCENE .. " frame " .. n)
+    -- Optional frame-relative keys and proof shots, e.g. '180:circle 240:@list'.
+    for dt,action in string.gmatch(FOLLOW or "", "(%d+):([%w_@]+)") do
+      follow[n + tonumber(dt)] = action
+    end
   end
 end
 
 L.on_frame(function(n)
   cheats()
+  local action = follow[n]
+  if action then
+    if action:sub(1,1) == "@" then
+      L.shot(action:sub(2) .. ".png")
+    else
+      L.press(action, 6)
+    end
+  end
   if bank_ptr(0) ~= 0 and not warped then
     local pc = peek32(T0_PC)
     local kind = cfg.kind
@@ -361,6 +378,7 @@ L.on_frame(function(n)
           if cfg.sub == "train" then
             -- Lesson menu (0..8): move down `lesson` times, then confirm!
             local k = cfg.lesson
+            if FOLLOW and n == t0 + 70 then L.shot("list.png") end
             if n == t0 + 80 then
               if k == 0 then L.press("circle", 6); step = 5
               else step = 41; t0 = n end
