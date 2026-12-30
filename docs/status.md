@@ -55,17 +55,25 @@ Updated at the end of every session. Keep it to what the next session needs; his
     polish list ticked. The build passed the boot smoke test and all 22 routes of
     `marker_tour.py --english` without GPU errors (shots in `work/qa/tour/`). The polish pass was done and the
     five story chapters re-reviewed: all `ok`.
+  - Phase 7 review findings (2 Critical/Important groups, all fixed): the 48 string registers moved to 32 bytes
+    each in 12 reserved heap blocks, so 19-character names no longer overwrite the next register; `verify.py` audits
+    every write with `romdiff.py`, rederives the CD table, compares the movie, pins each engine patch
+    (`tools/required.py`) and rejects Japanese cells; `check.py` now builds and verifies the English disc
+    (`tests/test_english.py`). Re-run: check and `build.py --check` pass (56 tests), all 22 English routes pass,
+    BIN SHA-1 `c1d5d25ed80c56621dd27d341c146af3e30aaa22`. Savestates of older English builds are stale.
 - **Next (phase 8):**
   1. Tour every changed screen with the debug tool (the 22 routes are a start: they show one box per group, not
      every string), sheets to read-only visual-QA reviewers (codex, `vqa.py`), `qa_gate.py check` on
      `work/qa/manifest.tsv`. Then `inkbox.py`, stress saves and `textcover.py` (SKILL.md phase 8).
   2. Look closely at: the palette help's long parameter lines (right edge of the SC20 window), the Training Center
-     pages, names longer than 16 bytes, the name entry on the English disc, the logic-chip screens.
+     pages, long names (16 to 19 characters), the name entry on the English disc, the logic-chip screens.
+  - Also a minor review note left open: `SC17:t0:s2` reads “no deployed units registered” (waived in
+    `docs/polish.md`; a fix needs a new story verdict).
   - A script edit now needs a new story verdict (`batches.py chapters`, `qa_gate.py init`,
     `tools/review.py story CHAPTER`, `qa_gate.py verdict`), or `lint` and the pre-commit hook fail.
     Don't rerun `work/tl/gen.py`: it would write the phase 6 text back.
 - **Open bugs:** none.
 - **Not checked:** most strings have not been seen on screen. Also open: GUI keyboard input, full string
-  coverage, and screens that show a name longer than 16 bytes.
+  coverage, and most screens with a 16 to 19 character name (exchange, versus and battle were run).
 - **Waiting on the user:** nothing blocks. Two defaults the owner may want to overrule: the name entry lost its
   hiragana and katakana keyboards (D10), and Latin abbreviations of the original such as ATM and AP stay (D11).

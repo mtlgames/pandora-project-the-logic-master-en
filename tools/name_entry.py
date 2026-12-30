@@ -35,6 +35,12 @@ GLYPHS = {1: [(0, 51), (1, 51), (0, 52), (1, 52), (1, 53), (0, 54)],
           2: [(0, 45), (1, 45), (0, 46), (1, 46), (1, 47), (0, 48)]}
 
 
+def spans(data):
+    """(offset, length) of every write patch_script makes to the original SC06."""
+    edits = [(off, len(bytes.fromhex(new))) for off, _, new in EDITS]
+    return edits + [(data.index(0x59, start) + 1, 8) for start, _, _ in TABS]
+
+
 def patch_script(data):
     data = bytearray(data)
     for off, old, new in EDITS:

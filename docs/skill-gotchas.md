@@ -17,3 +17,5 @@ One line each: the reference file it belongs in, then the fact.
 - `assets/batches.py`: `kind()` counts ・ as katakana, so `has_term` missed a glossary name beside one (ドライアード in チーム・ドライアード). Treat ・ as a separator.
 - `references/translation.md` §Review: with 4 reviewers at once one `codex` run died with "memory allocation of 536870912 bytes failed" (exit 3221226505) and wrote no report; the old report stays on disk, so check the exit code and rerun that chapter alone.
 - `references/translation.md` §Review: each story re-review finds new Minor notes. Fix Important ones, batch the cheap Minors once, then waive the rest in `polish.md`.
+- `references/pipeline.md` §Checks: a verifier that allows byte ranges per file passes a build with a patch left out. Record each write's old and new bytes, run `romdiff.check` on every file, and pin engine patches literally.
+- `references/emulator-qa.md`: unicorn (MIPS, Windows) raises access violations it handles itself; pytest's faulthandler prints each, so run with `-p no:faulthandler`. kseg0 addresses reach physical memory: map from 0.

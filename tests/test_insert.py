@@ -34,8 +34,9 @@ def test_kept_spaces_keep_their_12px():
 
 
 def test_code_patch_refuses_other_instructions():
-    exe = bytearray(max(insert.CODE) - build.BASE + 4)
-    for address, (old, _) in insert.CODE.items():
+    words = insert.code_words()
+    exe = bytearray(max(words) - build.BASE + 4)
+    for address, (old, _) in words.items():
         struct.pack_into("<I", exe, address - build.BASE, old)
     new = insert.patch_code(exe)
     assert struct.unpack_from("<I", new, 0x80159CA4 - build.BASE)[0] == 0x34043F48

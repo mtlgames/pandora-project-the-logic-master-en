@@ -6,6 +6,7 @@ import shutil
 import struct
 import subprocess
 import tempfile
+from contextlib import contextmanager
 from pathlib import Path
 
 import check_rom
@@ -164,29 +165,41 @@ def main():
     parser.add_argument("--check", action="store_true", help="read the built disc back (tools/verify.py)")
     args = parser.parse_args()
     check_rom.check()
+    if args.identity:
+        with staged(clean=True) as stage:
+            verify_identity(pack(stage))
+        return
+    build_english(ROOT / "build")
+    print("Built build/pandora_en.cue + .bin")
+    if args.check:
+        import verify
+        verify.check()
+
+
+@contextmanager
+def staged(clean=False):
+    """A temporary unpacked disc: a copy of work/tree where present, else (or if clean) a fresh unpack."""
     WORK.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=WORK) as tmp:
         stage = Path(tmp)
-        if args.identity or not (WORK / "tree").exists():
+        if clean or not (WORK / "tree").exists():
             unpack(stage)
         else:
             shutil.copytree(WORK / "tree", stage / "tree")
             shutil.copy2(WORK / "layout.xml", stage)
-        if not args.identity:
-            import insert  # insert imports this module
-            insert.insert(stage / "tree")
+        yield stage
+
+
+def build_english(out):
+    """Write pandora_en.cue + .bin into out and return the image's path."""
+    import insert  # insert imports this module
+    with staged() as stage:
+        insert.insert(stage / "tree")
         image = pack(stage)
-        if args.identity:
-            verify_identity(image)
-        else:
-            out = ROOT / "build"
-            out.mkdir(exist_ok=True)
-            for path in (image, image.with_suffix(".cue")):
-                path.replace(out / path.name)
-            print("Built build/pandora_en.cue + .bin")
-            if args.check:
-                import verify
-                verify.check()
+        out.mkdir(exist_ok=True)
+        for path in (image, image.with_suffix(".cue")):
+            path.replace(out / path.name)
+    return out / image.name
 
 
 if __name__ == "__main__":

@@ -2,7 +2,9 @@
 
 Parts run side by side because none depends on another; each part's output is printed whole when it ends:
 - rom:   the dump matches rom.sha1 (skipped, and said so, on a clone without rom/)
-- tests: pytest over tests/
+- tests: pytest over tests/; with a dump, tests/test_english.py builds the English disc into a temporary folder,
+         runs tools/verify.py on it (readback, write audit, required patches, Japanese cells, polish list), checks
+         every string has a box, and checks that broken copies are refused
 - extract: original disc coverage and script source roundtrips
 - text:  tools/batches.py check + lint, once that file exists (phase 6)
 """
@@ -22,7 +24,9 @@ def parts():
     else:
         print("SKIP rom: no dump in rom/")
     if any((ROOT / "tests").glob("test_*.py")):
-        yield "tests", PY + ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests"]
+        # no:faulthandler: unicorn (tests/test_english.py) handles its own access violations on Windows, and the
+        # handler would print a stack for each.
+        yield "tests", PY + ["-m", "pytest", "-q", "-p", "no:cacheprovider", "-p", "no:faulthandler", "tests"]
     else:
         print("SKIP tests: none yet")
     if (ROOT / "tools/batches.py").exists():

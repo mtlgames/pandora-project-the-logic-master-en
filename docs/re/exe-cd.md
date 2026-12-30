@@ -12,7 +12,7 @@ All addresses are **verified** by MIPS disassembly of `work/tree/SLPS_003.47` (`
 | RAM range | Size | Purpose |
 |---|---|---|
 | `0x80000000`–`0x8000FFFF` | 64 KB | PS1 BIOS kernel |
-| `0x80010000`–`0x80139FFF` | 1,220,608 B (`0x12A000`) | Custom bitmap heap: `0x2540` (9,536) × 128-byte blocks. Allocator `0x8016489C`, free `0x8016481C`, bitmap at `0x801D409C`–`0x801D65DC`. |
+| `0x80010000`–`0x80139FFF` | 1,220,608 B (`0x12A000`) | Custom bitmap heap: `0x2540` (9,536) × 128-byte blocks. Allocator `0x8016489C`, free `0x8016481C`, bitmap at `0x801D409C`–`0x801D65DC`, cleared at boot by `0x801647E0`. The English build reserves its last 12 blocks (`0x80139A00`–`0x80139FFF`) for the string registers. |
 | `0x8013A000`–`0x8013B3FF` | 5 KB | Read-only strings (file path templates, SDK messages) & switch jump tables |
 | `0x8013B400`–`0x8017FDE7` | ~281 KB | MIPS game + PsyQ SDK code |
 | `0x8017FDE8`–`0x8019D7FF` | ~121 KB | Initialized data: VM opcode tables, save headers, hardcoded CD file table (`0x80180958`–`0x801844B8`) |

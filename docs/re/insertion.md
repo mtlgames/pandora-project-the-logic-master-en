@@ -1,8 +1,19 @@
 # Inserting the English text
 
 `tools/insert.py` (called by `tools/build.py`) writes it; `tools/textfmt.py` turns `en` into records and enforces
-every limit below. `tools/verify.py` reads the built disc back: no write outside the ranges listed here, only the
-four control codes, every English string reachable through its script's own pointers, audio untouched.
+every limit below. `insert.plan` records each write with its original and new bytes. `tools/verify.py` reads the
+built disc back:
+
+- `tools/romdiff.py` on every decoded file: every changed byte is one of the recorded writes (a name write is the
+  name and its NUL, a packet write is its 2 or 4 bytes), every write is there, none overlap;
+- the CD table is derived again from the clean EXE and both ISO directories, all 927 records;
+- each engine patch is compared with the literal bytes in `tools/required.py`, so a dropped patch fails;
+- only the four control codes, every English string reachable through its script's own pointers;
+- no text record or opponent name draws a Japanese cell (unused index-zero sentinels and blanks excepted);
+- the movie's raw sectors and the audio tracks are unchanged, and the polish list is ticked.
+
+`tests/test_english.py` builds the disc into a temporary folder, runs that readback, checks every string has a box
+and that broken copies are refused. It is part of `tools/check.py`.
 Records that stay as shipped (SC29 debug menu) get a drawn 12px blank for each `01`, which is now 4px.
 All 22 routes of `tools/debug/marker_tour.py --english` boot without GPU errors.
 
@@ -17,6 +28,8 @@ EXE file offset = address - 0x80139800.
 | `0x80159D70` | `0x360` (24 sprites) | `40*36` | Pool 3 labels |
 | `SC08` bank 2 at `0x3453` | packet counts 450 1000 50 5 5 5 | second count to 1400 | the training page and the editor draw together |
 | `DAT/SC06.DAT`, `BIN/B00.NXT` | kana tabs, `、` `。` keys | `name_entry.patch_script`, `name_entry.patch_keys` | D10 |
+| 36 `lui`/`addiu` pairs and 36 shifts (`insert.STRING_BASES`, `STRING_SHIFTS`) | 48 string registers of 16 bytes at `0x801D6EF0` | 32 bytes each at `0x80139A00` (`sll` 4 to 5, `sra` 12 to 11) | a 19-byte name and its NUL fit one register |
+| `0x801647E0` (heap block map init) | clears blocks 0 to 0x253F | marks blocks 0x2534 to 0x253F used | reserves `0x80139A00`–`0x80139FFF` for the registers |
 | 254-glyph lookup tables of every script | fullwidth glyphs | Latin, digit and punctuation cells get the English font's records, `、` becomes `,`, `。` becomes `'` | proportional names (02:0e reads each width) |
 
 Heap left in the original (`tools/debug/pools.lua`): at least 477 KB in training and 194 KB in a live battle, so
@@ -24,13 +37,16 @@ these buffers fit.
 
 ## Findings
 
-- **Verified** (logged with `tools/debug/names.lua`): names are copied with strcpy from their 20-byte slots into the
-  string registers at `0x801D6EF0`, 16 bytes each, and drawn right after. A 19-character name runs into the next
-  register. The exchange and versus screens copy one name at a time and draw it once, so nothing visible is
-  overwritten there. **Guess** for the other screens: check every one that shows a long name.
+- **Verified:** names are copied with strcpy from their 20-byte slots into the string registers. In the original
+  they are 16 bytes apart, so 16 characters or more run into the next register, and a live battle holds names in
+  neighboring ones (registers 22, 23 and 24). Hence the move above. The 36 addressing sites are every `lui 0x801d`
+  access in `0x801D6EF0`–`0x801D71EF`, and no code or data word points into `0x80138000`–`0x80139FFF`. With
+  `tools/debug/names.lua` on the exchange, battle, versus, shop and formation routes, the 12 heap blocks stay
+  reserved and only register code writes the new buffer (the BIOS does once before the game starts).
+  `tests/test_english.py` runs the game's name copy with 15, 16 and 19 characters and a live neighbor.
 - SC07 draws its values at fixed places: `textfmt.layout` puts the brackets around them. The value covers x+12 to
   x+48 of the Japanese `(`.
-- With the English text the largest script files are SC17 (54,907 bytes), SC20 (53,274) and SC03 (52,950). All table
+- With the English text the largest script files are SC17 (55,068 bytes), SC20 (53,518) and SC03 (52,965). All table
   starts and lengths stay under 64 KB.
 - Three SC11 counters are blank in English (`batches.BLANK_ENGLISH`): one space, no sprite.
 

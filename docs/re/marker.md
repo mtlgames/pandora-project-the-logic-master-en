@@ -25,7 +25,8 @@ characters `\n` to an actual newline before calling `vwf.record`. Measure with `
 * EVE names use SC14 bytes. The exchange route seeds a dock with the first marker names and the
   event route loads an actual opponent from the rebuilt disc. Both pass at 12 dock and 16 unit
   characters in the 12px font. Keep the NUL and the rest of the 20-byte field. Test names at
-  the limit again in the translated game, especially the 16-byte VM string registers.
+  the limit again in the translated game. The original's 16-byte VM string registers are too small for a
+  19-byte name; the English build moves them (insertion.md).
 * In SC07 command sentences, the VM places numbers and register names independently at fixed x/y.
   The first command tests its first line with 144px clear for the operands, then fills the second line.
   Preserve each original parameter slot and its position when translating. For example, in the first
