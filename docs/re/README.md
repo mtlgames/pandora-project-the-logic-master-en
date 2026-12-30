@@ -12,4 +12,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [leads.md](leads.md) | first look at the unpacked disc: load addresses, file families, encoding guesses | mostly guesses; phase 1 replaces it |

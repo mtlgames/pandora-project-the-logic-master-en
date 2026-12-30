@@ -1,2 +1,16 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+134c219d023b3cfbe7861b8a25e1cc88439d52a8  rom/Pandora Project - The Logic Master (Japan).cue
+ee3c714e20acec32ba5eb8ece03c7e3929c920c3  rom/Pandora Project - The Logic Master (Japan) (Track 01).bin
+14b6a58ce7e32dbde07746d71ff448b0ebb79254  rom/Pandora Project - The Logic Master (Japan) (Track 02).bin
+b9035a7a30a2f4b73cbfcb7a8f4bf46ec23970f7  rom/Pandora Project - The Logic Master (Japan) (Track 03).bin
+12a2e0c7044380cb903ec48d5ddac45555952bea  rom/Pandora Project - The Logic Master (Japan) (Track 04).bin
+f3ad423473cc5e5ce7d0f48ae5c8af79ee5057e1  rom/Pandora Project - The Logic Master (Japan) (Track 05).bin
+d9a6b52d843588716f435ecda9ad7b214c25af55  rom/Pandora Project - The Logic Master (Japan) (Track 06).bin
+53718ec8c7aac0ad398f8abb36761986dff56da2  rom/Pandora Project - The Logic Master (Japan) (Track 07).bin
+382fc9cd6ce0b829daa606dada106d6d63262813  rom/Pandora Project - The Logic Master (Japan) (Track 08).bin
+bdd8c35d08373bd2cbdde8cfe407282bc66a8839  rom/Pandora Project - The Logic Master (Japan) (Track 09).bin
+758c5422658923dc66faad79bded1e795f3cf1c3  rom/Pandora Project - The Logic Master (Japan) (Track 10).bin
+f575b6df19ef151a0761265b31fd2e8e3a595cfd  rom/Pandora Project - The Logic Master (Japan) (Track 11).bin
+cea5de56d1b7bdae2bc1a13cbfef3d393659f97c  rom/Pandora Project - The Logic Master (Japan) (Track 12).bin
+a87723a42e7fdb767662105a2cc1d66545a1ce1a  rom/Pandora Project - The Logic Master (Japan) (Track 13).bin
+c4228438e63bbbcf960c527f1bada70a9319700a  rom/Pandora Project - The Logic Master (Japan) (Track 14).bin
