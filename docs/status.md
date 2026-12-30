@@ -40,9 +40,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     the 95 printable ASCII glyphs, both tutorial heights, ANM000, opponent names and a 36-sprite battle
     diagnostic. `boxes.py` reported 0 problems. All 26 tests passed. See `docs/re/marker.md` for the font,
     packet buffer fixes, calibration and translation constraints. Proofs live in `work/qa/marker/`.
-  - Phase 6: all 1,428 rows with Japanese are translated in `script/` (the credits and other rows already in
-    English stay as shipped, `en` empty). `batches.py check` and `lint` report 0 problems: pixel widths, rows,
-    sprite counts, SC07 parameter boxes, name lengths, colors, glossary. Codex reviewed every line, then each of the
+  - Phase 6: `script/` has English for all 1,380 rows with Japanese, and for 48 rows without any (names such as
+    `BattleLiner`, labels such as `no unit`), 1,428 in total. The other 817 rows hold no Japanese (credits, blanks,
+    other English) and stay as shipped, `en` empty. `batches.py check` and `lint` report 0 problems: pixel widths,
+    rows, sprite counts, SC07 parameter boxes (a dropped line too), name lengths, colors, glossary. `lint` also fails
+    when the story chapters in `work/qa/story/` aren't today's script and synopsis. Codex reviewed every line, then each of the
     5 chapters of `docs/synopsis.md`; all verdicts are `ok` (`work/qa/story/`). Its remaining minor notes are in
     `docs/polish.md`. Graphics: the only Japanese ones were the name entry's kana tabs and two punctuation keys.
     `tools/name_entry.py` removes and redraws them (D10), seen working in the emulator on a test disc.
@@ -52,6 +54,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      sprites, SC08 packets, name glyph tables). The normal build still stages the original tree.
   2. Do the polish pass on `docs/polish.md` with `batches.py fix FILE --since none`. A changed chapter then needs a new
      verdict: `batches.py chapters`, `qa_gate.py init`, `tools/review.py story CHAPTER`, `qa_gate.py verdict`.
+     Until `chapters` has run, `lint` and so the pre-commit hook fail on the edited script.
      Don't rerun `work/tl/gen.py` after that: it would write the phase 6 text back.
   3. Cold-boot the 22 routes of `marker_tour.py` on the English disc and look for GPU errors.
 - **Open bugs:** none.

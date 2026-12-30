@@ -13,3 +13,5 @@ One line each: the reference file it belongs in, then the fact.
 - `references/translation.md` §Review: `pairs --rest` works as the only batch review of a small game. Split it by `## file` section and send the parts to parallel reviewers; `fix --since work/review/rest.txt` still guards the lines.
 - `assets/batches.py`: `check` calls a trailing one-word line a stub, so a wrapper needs a pass that narrows the paragraph until the last line has two words.
 - `references/graphics.md` §Survey: a survey that says "keep the kana tabs, optional" is a waiver the owner didn't give. The menu was plain bytecode: six same-size edits and five texture rows removed the tabs.
+- `assets/batches.py`: `qa_gate.py check` compares the story chapters with the manifest only, so a script line edited after `chapters` kept its old verdict and the phase 6 check passed. `lint` here renders the chapters again and compares (`stale_chapters`); the asset needs the same.
+- `assets/batches.py`: `kind()` counts ・ as katakana, so `has_term` missed a glossary name beside one (ドライアード in チーム・ドライアード). Treat ・ as a separator.

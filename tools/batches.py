@@ -11,7 +11,8 @@
                                                           (default: the work/review/ one FILE is named after, as
                                                           fix_b012.tsv for b012.txt; `--since none` turns it off)
     python -X utf8 tools/batches.py lint                  whole script: check, and every JP line has English or a
-                                                          script/keep_jp.txt line "id reason" (the one-command check)
+                                                          script/keep_jp.txt line "id reason" (the one-command check);
+                                                          the story chapters in work/qa/story are today's text
     python -X utf8 tools/batches.py pairs bNNN ... --out FILE [--lang2 FIELD]   reviewer pairs file, +-2 context lines;
                                                           --lang2 also lists each entry's FIELD (the existing translation)
     python -X utf8 tools/batches.py pairs --rest --out FILE   the same for each different text whose English of today
@@ -188,7 +189,7 @@ def encodable(char):
 def kind(char):
     if "぀" <= char <= "ゟ":
         return "hiragana"
-    if "゠" <= char <= "ヿ":
+    if "゠" <= char <= "ヿ" and char != "・":  # a separator: ドライアード is a whole word in チーム・ドライアード
         return "katakana"
     if "一" <= char <= "鿿" or char == "々":
         return "kanji"
@@ -430,6 +431,7 @@ def check_all(entries, terms, strict):
         bad += [f"keep_jp.txt: {r[0]}: no reason" for r in rows if len(r) == 1 and not r[0].startswith("#")]
         bad += [f"{i}: no English (if meant, add `{i} <reason>` to script/keep_jp.txt)" for i, e in entries.items()
                 if needs_english(e) and i not in keep and e["id"] not in keep]
+        bad += stale_chapters(ROOT / "docs/synopsis.md", ROOT / "work/qa/story")
     print(f"{len(entries)} entries, {len(bad)} problems")
     print("\n".join(bad[:200]))
     return 1 if bad else 0
@@ -537,18 +539,47 @@ def pairs(names, out, lang2=None, ids=()):
     return 0
 
 
+def render_chapters(synopsis):
+    """({file name: text} of today's story chapters, [translated or untranslated JP entries that are in none])."""
+    files, placed = {}, set()
+    for n, (name, entries) in enumerate(story(synopsis), 1):
+        slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
+        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
+        files[f"{n:02d}_{slug}.txt"] = "".join(rows) + f"## END - {len(rows)} entries\n"
+        placed |= {entry_key(e) for e in entries}
+    return files, [k for k, e in index().items() if (e["en"] or needs_english(e)) and k not in placed]
+
+
+def stale_chapters(synopsis, qa):
+    """Why the chapter files under qa (work/qa/story) aren't today's script and synopsis. qa_gate.py compares those
+    files with its manifest only, so without this a line edited after `chapters` passes on the old text's verdict."""
+    saved, manifest = qa / "chapters", qa / "manifest.tsv"
+    if not saved.exists() and not manifest.exists():
+        print("SKIP story chapters: no story pass in this clone")
+        return []
+    files, lost = render_chapters(synopsis)
+    out = [f"{k}: in no story chapter" for k in lost]
+    have = {p.name: p.read_bytes() for p in saved.glob("*.txt")}
+    for name in sorted(files.keys() | have.keys()):
+        if name not in files:
+            out.append(f"story chapter {name}: not in the synopsis any more, delete it")
+        elif have.get(name) != files[name].encode("utf-8"):
+            out.append(f"story chapter {name}: {'differs from the script' if name in have else 'missing'}")
+    today = {Path(name).stem for name in files}
+    listed = {r[0] for r in read_tsv(manifest)} if manifest.exists() else set()
+    out += [f"story chapter {i}: not in the manifest" for i in sorted(today - listed)]
+    out += [f"story chapter {i}: in the manifest, not in the synopsis" for i in sorted(listed - today)]
+    if out:
+        out.append("run `batches.py chapters` and `qa_gate.py init`, then review the changed chapters again")
+    return out
+
+
 def chapters(synopsis, out):
     """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
     out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
-    for n, (name, entries) in enumerate(story(synopsis), 1):
-        slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
-        path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
-        placed |= {entry_key(e) for e in entries}
-        written.add(path.name)
-    lost = [k for k, e in index().items() if (e["en"] or needs_english(e)) and k not in placed]
+    written, lost = render_chapters(synopsis)
+    for name, text in written.items():
+        (out / name).write_text(text, encoding="utf-8", newline="\n")
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
     if stray:

@@ -111,6 +111,8 @@ def layout(entry, en):
         if next(starts, None) is not None:
             raise ValueError("a parameter box is missing")
         yield row, x
+    if any(boxes_at[en.count("\\n") + 1:]):  # a dropped last line takes its box along; the value is still drawn
+        raise ValueError("a parameter box is missing: the Japanese has one on a line the English lacks")
 
 
 def glyph(c, color):

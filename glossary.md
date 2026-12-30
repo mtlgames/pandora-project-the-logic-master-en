@@ -79,6 +79,8 @@ The rankings (SC17) spell a few names differently from the opponent files (ぱ f
 | ワイルダーフォックス | Wilder Fox | 19 | | |
 | マッチオペレーション | Match Operation | 19 | | |
 | レディエイション・リーク | Radiation Leak | 19 | | |
+| フェルミンデルント / フェルミン デルント / フェルミン　デルント | Fermin Dernt | 19 | | |
+| チーム ジョー・グース / チーム　ジョー・グース | Team Joe Goose | 19 | | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
