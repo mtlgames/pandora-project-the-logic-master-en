@@ -239,10 +239,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Accessing the memory card.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9387,
    "offset": 11019
@@ -258,10 +258,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Writing the dock data to the\\nmemory card.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9389,
    "offset": 11166
@@ -277,10 +277,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "There is a problem with the\\nmemory card.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9391,
    "offset": 11377
@@ -296,10 +296,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No memory card is inserted.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9393,
    "offset": 11524
@@ -315,10 +315,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card is\\nnot formatted.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9395,
    "offset": 11679
@@ -334,10 +334,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card has no dock.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9397,
    "offset": 11842
@@ -353,10 +353,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock could not be created.\\n\\nThis is super dangerous!!",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9399,
    "offset": 11997
@@ -372,10 +372,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock could not be opened.\\n\\nThis is super dangerous!!",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9401,
    "offset": 12210
@@ -391,10 +391,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock could not be loaded.\\n\\nThis is super dangerous!!",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9403,
    "offset": 12423
@@ -410,10 +410,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Accessing the memory card.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9405,
    "offset": 12619
@@ -429,10 +429,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Loading the dock from the\\nmemory card.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9407,
    "offset": 12766
@@ -448,10 +448,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "There is a problem with the\\nmemory card.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9409,
    "offset": 12945
@@ -467,10 +467,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No memory card is inserted.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9411,
    "offset": 13092
@@ -486,10 +486,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card is\\nnot formatted.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9413,
    "offset": 13247
@@ -505,10 +505,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card has no dock.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9415,
    "offset": 13410
@@ -524,10 +524,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock could not be opened.\\n\\nThis is super dangerous!!",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9417,
    "offset": 13565
@@ -543,10 +543,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock could not be loaded.\\n\\nThis is super dangerous!!",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9419,
    "offset": 13778
@@ -562,10 +562,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Deleting the dock data from the\\nmemory card.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9421,
    "offset": 13974
@@ -581,10 +581,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card already has\\na dock.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9423,
    "offset": 14194
@@ -600,10 +600,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card has no\\nfree blocks.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9425,
    "offset": 14389
@@ -619,10 +619,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card in use could\\nnot be formatted.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9427,
    "offset": 14568
@@ -638,10 +638,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No dock is registered.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9429,
    "offset": 14779
@@ -657,10 +657,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to delete the dock?\\n\\n○ Delete\\n× Cancel",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9431,
    "offset": 14918
@@ -676,10 +676,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to format the\\nmemory card?\\n\\n○ Format\\n× Do not format",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9433,
    "offset": 15136
@@ -695,10 +695,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Formatting the memory card.\\n\\nDo not remove the memory card.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9435,
    "offset": 15426
@@ -714,10 +714,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Loading the unit silhouettes.",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9437,
    "offset": 15728
@@ -733,10 +733,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "COLOR CONTROLE\\n\\nRED =\\nGREEN =\\nBLUE =\\nUPD",
    "box": "SC29:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9439,
    "offset": 15891

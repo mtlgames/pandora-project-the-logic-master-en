@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Bay Keeper, Unmanned Light Armored Car\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}ATM [Cherubim]\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range skirmish unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3591,
    "offset": 3595
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Centaur, Multi-Leg Walker\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}90mm Rotary Rapid-Fire Gun\\n{19}    Aim: sectors -4 to 0\\n{16}Weapon 2: {19}90mm Rotary Rapid-Fire Gun\\n{19}    Aim: sectors 0 to 4\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★--\\n{22}Long-range attack unit with immense firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3618,
    "offset": 3622
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Speed Ax, High-Speed Mobile Weapon\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}60mm Low-Recoil Caseless Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}3  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range attack unit built for movement.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3565,
    "offset": 3569
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Peewee, Thinking Tank\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★----\\n{22}Attack and command unit.\\nHigh CPU performance.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3580,
    "offset": 3584
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Brutus, Melee Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Heat Knife\\n{19}    Fixed aim\\n{16}Weapon 2: {19}Spiked Knuckle\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★★\\n{22}Point-blank melee unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3638,
    "offset": 3642
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Jagd Bear, Unmanned Armored Car\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}120mm Tank Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Long-range attack unit built for firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3562,
    "offset": 3566
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Mattock Head, Self-Propelled Laser Tank\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}High Laser Cannon [Hallelujah]\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Long-range sniping unit built for firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3564,
    "offset": 3568
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Martian, Walking Weapon\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}90mm Low-Recoil Caseless Gun\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}90mm Low-Recoil Caseless Gun\\n{19}    Aim: sectors -1 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range attack unit.\\nExcels at moving backward.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3708,
    "offset": 3712
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Dragonfly, Floating Gun Mount\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}20mm Forced-Cooling Minigun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range skirmish unit built for speed.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3592,
    "offset": 3596
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"Evil Oni\" (official name: Terror Ogre A)\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}90mm Low-Recoil Caseless Gun\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}90mm Low-Recoil Caseless Gun\\n{19}    Aim: sectors -1 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3636,
    "offset": 3640

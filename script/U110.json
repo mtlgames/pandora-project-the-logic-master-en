@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Duckman Prototype, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}60mm Low-Recoil Caseless Gun\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}60mm Low-Recoil Caseless Gun\\n{19}    Aim: sectors -1 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range attack unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3625,
    "offset": 3629
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Arachnes Easy, Multi-Leg Laser Platform\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range attack and support unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3603,
    "offset": 3607
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Laxey Second, Multi-Leg Gun Platform\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}Medium ATM [Punisher]\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}For mid-range attacks. Excels at moving\\nsideways and rotating quickly.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3622,
    "offset": 3626
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Uig 2, Multi-Leg Gun Mount\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★----\\n{22}Mid-range support unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3618,
    "offset": 3622
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Bigfoot, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}20mm Assault Vulcan\\n{19}    Aim: sectors -4 to 2\\n{16}Weapon 2: {19}Small ATM [Maxwell]\\n{19}    Fixed aim\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range attack unit. A balanced machine.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3647,
    "offset": 3651
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Avon, Unmanned Light Armored Car\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}Small ATM [Chili Pepper]\\n{19}    Fixed aim\\n{16}Gears: {21}3  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range attack vehicle.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3569,
    "offset": 3573
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Hebrides, Flying Weapon\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}Small ATM [Hummingbird II]\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}Small ATM [Hummingbird II]\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range attack unit built for speed.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3572,
    "offset": 3576
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Krishna Prototype, Gliding Weapon\\n\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: sectors -12 to 0\\n{16}Weapon 2: {19}Laser Pile Gun\\n{19}    Aim: sectors 0 to 12\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range attack unit built for speed.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3597,
    "offset": 3601
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Pitlochry 2, Floating Gun Mount\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Floating skirmish unit. Cheap.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3573,
    "offset": 3577
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Cornwall, Floating Gun Mount\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range skirmish unit.\\nExcels at rotating quickly.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3572,
    "offset": 3576

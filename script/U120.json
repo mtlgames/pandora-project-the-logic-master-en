@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Advanced Barney, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}60mm Caseless Rapid-Fire Gun\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}60mm Caseless Rapid-Fire Gun\\n{19}    Aim: sectors -1 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}For long- to mid-range attacks. High mobility.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3651,
    "offset": 3655
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Alligator, Gliding Gun Platform\\n\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}120mm Low-Recoil Tank Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range attack and hit-and-run unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3571,
    "offset": 3575
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Manx Cat, Unmanned Armored Car\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}Small ATM [Chili Pepper]\\n{19}    Aim: all directions\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range attack vehicle.\\nHigh machine performance.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3573,
    "offset": 3577
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Bangor 2, Self-Propelled Tank\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}120mm Low-Recoil Tank Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}Medium ATM [Malki]\\n{19}    Aim: all directions\\n{16}Gears: {21}3  {16}Logic difficulty: {21}★★★--\\n{22}For long- to mid-range attacks.\\nBuilt for firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3571,
    "offset": 3575
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Masker, Unmanned Armored Car\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Aim: sectors -6 to 6\\n{16}Weapon 2: {19}Small ATM [Chili Pepper]\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Vehicle for hit-and-run attacks and\\nmid-range skirmish.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3569,
    "offset": 3573
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Senzan, Fixed Gun Battery\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}200mm Anti-Tank Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★----\\n{22}Fixed unit for base defense.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3569,
    "offset": 3573
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Loden, Missile Battery\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}Medium ATM [Ifrit]\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★----\\n{22}Fixed unit for base defense.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3561,
    "offset": 3565
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Quontino, Fixed Gun Battery\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}Triple Laser Cannon\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Base defense unit. (Can only move sideways)",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3572,
    "offset": 3576
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Biomonster Matter J4\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}Biological Laser Cannon\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3603,
    "offset": 3607
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Unsui, Fixed Supply Unit\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}Supply Arm\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★★---\\n{22}Weapon supply unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3569,
    "offset": 3573

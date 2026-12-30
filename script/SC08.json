@@ -229,10 +229,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "1: Walk (Move palette)",
    "box": "SC08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 28251,
    "offset": 28271
@@ -248,10 +248,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "2: Rotate (Rotate palette)",
    "box": "SC08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 28253,
    "offset": 28369
@@ -267,10 +267,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "3: Attack (weapon palettes)",
    "box": "SC08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 28255,
    "offset": 28467
@@ -286,10 +286,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "4: Search for an enemy and fire",
    "box": "SC08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 28257,
    "offset": 28565
@@ -305,10 +305,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "5: Find the distance to an enemy",
    "box": "SC08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 28259,
    "offset": 28655
@@ -324,10 +324,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "6: Label jump",
    "box": "SC08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 28261,
    "offset": 28761
@@ -343,10 +343,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "7: Page call",
    "box": "SC08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 28263,
    "offset": 28835
@@ -362,10 +362,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "8: Find your weapon's range",
    "box": "SC08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 28265,
    "offset": 28901
@@ -381,10 +381,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "9: Dodge enemy attacks",
    "box": "SC08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 28267,
    "offset": 29031
@@ -419,10 +419,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "EDIT",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29115,
    "offset": 29201
@@ -438,10 +438,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "COPY",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29117,
    "offset": 29235
@@ -457,10 +457,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "PASTE",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29119,
    "offset": 29269
@@ -476,10 +476,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "CUT",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29121,
    "offset": 29311
@@ -495,10 +495,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "-----START-----",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29123,
    "offset": 29337
@@ -514,10 +514,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "----- END -----",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29125,
    "offset": 29467
@@ -533,10 +533,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to edit 1P's battle logic.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29127,
    "offset": 29583
@@ -552,10 +552,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to edit 2P's battle logic.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29129,
    "offset": 29770
@@ -571,10 +571,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to train in building\\nbattle logic.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29131,
    "offset": 29957
@@ -590,10 +590,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to leave the battle\\nlogic editor.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29133,
    "offset": 30176
@@ -609,10 +609,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to edit new battle logic.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29135,
    "offset": 30355
@@ -628,10 +628,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to edit battle logic saved\\non the memory card.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29137,
    "offset": 30542
@@ -647,10 +647,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to delete battle logic\\nsaved on the memory card.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29139,
    "offset": 30818
@@ -666,10 +666,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to stop accessing\\nbattle logic.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29141,
    "offset": 31094
@@ -685,10 +685,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose a training lesson.\\n▲▼ Choose\\n○ Confirm\\n× Cancel",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29143,
    "offset": 31297
@@ -704,10 +704,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The shape you cut does not\\nmatch the place to paste it, so\\nit cannot be pasted.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29145,
    "offset": 31532
@@ -723,10 +723,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose a cell to edit.\\n\\n▲▼◀▶ Choose\\n○ Edit    × Cut\\n△ Paste  □ Copy",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29147,
    "offset": 31832
@@ -742,10 +742,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose the area to copy.\\n▲▼◀▶ Choose\\n□ Copy",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29149,
    "offset": 32158
@@ -761,10 +761,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose the area to cut.\\n▲▼◀▶ Choose\\n× Cut",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29151,
    "offset": 32376
@@ -780,10 +780,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Confirm the paste.\\n△ Paste",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29153,
    "offset": 32594
@@ -799,10 +799,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to save the battle logic\\nas a new file.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29155,
    "offset": 32745
@@ -818,10 +818,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to save the battle logic\\nover the old file.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29157,
    "offset": 32940
@@ -837,10 +837,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to leave without saving\\nthe battle logic.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29159,
    "offset": 33135
@@ -856,10 +856,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to choose a battle\\npalette from the list.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29161,
    "offset": 33314
@@ -875,10 +875,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to change the page of\\nbattle logic you are editing.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29163,
    "offset": 33501
@@ -894,10 +894,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to stop editing\\nbattle logic.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29165,
    "offset": 33712
@@ -913,10 +913,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to stop editing.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29167,
    "offset": 33899
@@ -932,10 +932,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to choose a Main palette.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29169,
    "offset": 34054
@@ -951,10 +951,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to choose a\\nCompute command.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29171,
    "offset": 34225
@@ -970,10 +970,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to choose a\\nSearch palette.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29173,
    "offset": 34372
@@ -989,10 +989,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to choose an\\nAction palette.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29175,
    "offset": 34543
@@ -1008,10 +1008,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to stop editing commands.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29177,
    "offset": 34730
@@ -1027,10 +1027,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to edit page A.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29179,
    "offset": 34917
@@ -1046,10 +1046,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to edit page B.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29181,
    "offset": 35064
@@ -1065,10 +1065,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to edit page C.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29183,
    "offset": 35211
@@ -1084,10 +1084,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to edit page D.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29185,
    "offset": 35358
@@ -1103,10 +1103,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to stop switching pages.",
    "box": "SC08:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29187,
    "offset": 35505

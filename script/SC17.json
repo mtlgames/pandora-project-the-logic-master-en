@@ -479,10 +479,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose an opponent to fight.\\n▲▼ Choose\\n○ Confirm\\n× Exit",
    "box": "SC17:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9954,
    "offset": 9968
@@ -498,10 +498,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "You cannot fight yourself.",
    "box": "SC17:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9956,
    "offset": 10187
@@ -517,10 +517,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "You have no deployed units\\nregistered, so you cannot fight.",
    "box": "SC17:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9958,
    "offset": 10301
@@ -536,10 +536,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The power points of your\\ndeployed units are over\\nthe limit.",
    "box": "SC17:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9960,
    "offset": 10504
@@ -555,10 +555,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "One of your deployed units\\ncannot fight in this battle.",
    "box": "SC17:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9962,
    "offset": 10731
@@ -574,10 +574,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to start\\nthe battle?\\n\\n○ Start\\n× Cancel",
    "box": "SC17:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9964,
    "offset": 10926
@@ -629,10 +629,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Supply Convoy Escort-\\n\\n{22}Convoys carrying supplies to the border\\nregion keep coming under attack from\\nunknown assailants.\\n\\n{16}Mission: {20}Escort the convoy. Destroy the\\nattackers' LMS squad.\\n{16}Unit limits: {19}No tracked units\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 13331,
    "offset": 13335
@@ -684,10 +684,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Military Units Go Berserk-\\n\\n{22}A terrorist hacker has broken into a military\\nbase, and the new units being tested there\\nhave run wild. They are passing through the\\nforest and heading for the city.\\n{16}Mission: {20}Destroy the rampaging units at the\\nforest exit before they enter the city.\\n{16}Unit limits: {19}Biped units only\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t4",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 14250,
    "offset": 14254
@@ -739,10 +739,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Desert Battle-\\n\\n{22}We have word that a terrorist group in the\\ndesert is preparing an attack with LMS units.\\nNote that wheeled and gliding hover units\\ncannot be used in the desert.\\n{16}Mission: {20}Destroy the terrorist squad.\\n{16}Unit limits: {19}No wheeled or gliding hover units\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t5",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 15418,
    "offset": 15422
@@ -794,10 +794,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Nuclear Plant Seizure-\\n\\n{22}A hacker has seized an old nuclear power\\nplant and threatens to melt down the reactor\\nin 12 hours.\\n{16}Mission: {20}Enter the plant, destroy the\\ndefending squad and shut down the reactor.\\n{16}Unit limits: {19}Biped units only\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t6",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 16514,
    "offset": 16518
@@ -849,10 +849,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Urban Battle-\\n\\n{22}Terrorists have struck the city with LMS\\nunits, and are attacking at random.\\n{16}Mission: {20}Destroy the terrorist squad. Note\\nthat the battle will be fought in a very\\ncramped area.\\n{16}Unit limits: {19}No tracked or fixed units\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t7",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 17634,
    "offset": 17638
@@ -904,10 +904,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Duel-\\n\\n{22}A message addressed to you has arrived over\\nthe network. It is a challenge from a\\ntournament entrant you once defeated.\\n\\n{16}Mission: {20}This is not a mission. Whether you\\naccept is up to you.\\n{16}Unit limits: {19}Biped units only\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 18762,
    "offset": 18766
@@ -959,10 +959,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Booby Trap-\\n{22}News of a major incident in the border region\\nhas come in, yet the government has received\\nno such report. It is probably a trap, but the\\nonly way to find out is to go there.\\n{16}Mission: {20}Find out if the report is true. If it is a\\ntrap, destroy the enemy.\\n{16}Unit limits: {19}No tracked or fixed units\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t9",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19730,
    "offset": 19734
@@ -1014,10 +1014,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Mystery Bioweapon-\\n\\n{22}A mysterious creature is reported to have\\nappeared on a highway in the suburbs. It\\nseems to be a bioweapon, but...\\n\\n{16}Mission: {20}Identify and destroy the bioweapon.\\n{16}Unit limits: {19}Tracked and wheeled units only\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t10",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21034,
    "offset": 21038
@@ -1069,10 +1069,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Battle in the Forest-\\n\\n{22}People keep vanishing in the forest. Each time,\\na number of machines that look like LMS units\\nare sighted.\\n{16}Mission: {20}Find and destroy the mystery\\nmachines. This is deep in the forest, so only\\nbiped units can be used.\\n{16}Unit limits: {19}Biped units only\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t11",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21882,
    "offset": 21886
@@ -1124,10 +1124,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Field Attack-\\n\\n{22}An army unit on exercise in the plains was\\nwiped out by an unknown LMS squad. Reports\\nsay the enemy units were machines never\\nseen before.\\n{16}Mission: {20}Identify the enemy and destroy\\ntheir squad.\\n{16}Unit limits: {19}Floating and gliding hover units only\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t12",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 23018,
    "offset": 23022
@@ -1179,10 +1179,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Two Shadows of Doom-\\n\\n{22}Mystery battle units have appeared on a\\nhighway in the suburbs. The army squad\\nsent to destroy them was wiped out by just\\ntwo units.\\n\\n{16}Mission: {20}Destroy the two enemy units.\\n{16}Unit limits: {19}Tracked and wheeled units only\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t13",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24106,
    "offset": 24110
@@ -1234,10 +1234,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Bioweapon Factory-\\n\\n{22}The source of the mystery bioweapons has\\nbeen found, and an assault is planned. You\\nhave fought bioweapons before, so your\\nsquad will be the first one in.\\n{16}Mission: {20}Capture the bioweapon factory.\\n{16}Unit limits: {19}Biped and multi-leg units only\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t14",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25058,
    "offset": 25062
@@ -1289,10 +1289,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Landing Operation-\\n{22}The government has traced the terrorists'\\nbase to a small island. It wants the\\nstrongest squad to lead the landing. That\\nmeans you. Once ashore, you will be heading\\ninto the final battle...\\n{16}Mission: {20}Land on the terrorists' island base.\\n{16}Unit limits: {19}No tracked or fixed units\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t15",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 26058,
    "offset": 26062
@@ -1344,10 +1344,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Nightmare-\\n\\n{22}You have broken into the enemy base.\\nStanding in your way is a huge attack unit that\\ncan only be called a demon. Its sheer size fills\\nyou with dread.\\n\\n{16}Mission: {20}Destroy the terrorist squad.\\n{16}Unit limits: {19}Biped and multi-leg units only\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t16",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 27186,
    "offset": 27190
@@ -1399,10 +1399,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Final Defense Line 1-\\n\\n{22}You can no longer tell what kind of enemy\\nlies in wait. There is only the line of\\ndefense before your eyes, like a nightmare\\nwithout end.\\n\\n{16}Mission: {20}Destroy the terrorist squad.\\n{16}Unit limits: {19}No tracked units\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t17",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 28098,
    "offset": 28102
@@ -1454,10 +1454,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-Final Defense Line 2-\\n\\n{22}You can no longer tell what kind of enemy\\nlies in wait. There is only the line of\\ndefense before your eyes, like a nightmare\\nwithout end.\\n\\n{16}Mission: {20}Destroy the terrorist squad.\\n{16}Unit limits: {19}No tracked units\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t18",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29042,
    "offset": 29046
@@ -1509,10 +1509,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-The Three Oni-\\n\\n{22}In the deepest part of the enemy base, three\\nunits await you. Your instincts tell you that\\nthe real enemy lies beyond them.\\n\\n{16}Mission: {20}Destroy the terrorist squad.\\n{16}Unit limits: {19}Biped and multi-leg units only\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t19",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29986,
    "offset": 29990
@@ -1564,10 +1564,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{16}-The Final Battle-\\n\\n{22}The shadow of a grotesque weapon falls over\\nyou. The attacks by powerful unknown units,\\nthe hacker's crimes, the bioweapons... This is\\nthe source of it all. This is the last battle.\\n{16}Mission: {20}Destroy the enemy weapon.\\n{16}Unit limits: {19}None\\n\\n{16}   ○ Go to battle      × Cancel",
    "box": "SC17:t20",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 30890,
    "offset": 30894
@@ -1583,10 +1583,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Hingoo",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31858,
    "offset": 31898
@@ -1602,10 +1602,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Yellow Needles",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31860,
    "offset": 31932
@@ -1621,10 +1621,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "TWINS",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31862,
    "offset": 32006
@@ -1640,10 +1640,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Anfal",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31864,
    "offset": 32048
@@ -1659,10 +1659,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Team Dryad",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31866,
    "offset": 32090
@@ -1678,10 +1678,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Robin's Feather",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31868,
    "offset": 32172
@@ -1697,10 +1697,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Astonish",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31870,
    "offset": 32238
@@ -1716,10 +1716,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Ivory Eggs",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31872,
    "offset": 32296
@@ -1735,10 +1735,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Martian",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31874,
    "offset": 32370
@@ -1754,10 +1754,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Energy Supply",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31876,
    "offset": 32420
@@ -1773,10 +1773,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Tiny Tiny",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31878,
    "offset": 32486
@@ -1792,10 +1792,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Dancing Panhead",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31880,
    "offset": 32552
@@ -1811,10 +1811,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Fly Away, Pocchi",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31882,
    "offset": 32634
@@ -1830,10 +1830,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Isaac Returns",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31884,
    "offset": 32700
@@ -1849,10 +1849,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "YAWATTY",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31886,
    "offset": 32782
@@ -1868,10 +1868,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Punching Guy",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31888,
    "offset": 32840
@@ -1887,10 +1887,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Retsam Cigol",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31890,
    "offset": 32898
@@ -1906,10 +1906,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Fermin Dernt",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31892,
    "offset": 32964
@@ -1925,10 +1925,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Habituel",
    "box": "SC17:t21",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 31894,
    "offset": 33039
@@ -1944,10 +1944,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "BattleLiner",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33097,
    "offset": 33137
@@ -1963,10 +1963,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Star of Inazawa",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33099,
    "offset": 33227
@@ -1982,10 +1982,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Alsace Lodenne",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33101,
    "offset": 33285
@@ -2001,10 +2001,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Drum Duck",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33103,
    "offset": 33367
@@ -2020,10 +2020,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Frame Attack II",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33105,
    "offset": 33417
@@ -2039,10 +2039,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Double Bull",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33107,
    "offset": 33491
@@ -2058,10 +2058,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Enami",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33109,
    "offset": 33533
@@ -2077,10 +2077,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Elephin (II)",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33111,
    "offset": 33559
@@ -2096,10 +2096,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Emerald Knives",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33113,
    "offset": 33625
@@ -2115,10 +2115,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "DOLLS",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33115,
    "offset": 33699
@@ -2134,10 +2134,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "GasmoTelric",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33117,
    "offset": 33741
@@ -2153,10 +2153,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Shichi Racing",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33119,
    "offset": 33831
@@ -2172,10 +2172,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Olga Romanov",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33121,
    "offset": 33890
@@ -2191,10 +2191,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Stupid Boys",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33123,
    "offset": 33956
@@ -2210,10 +2210,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Austrich Auch",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33125,
    "offset": 34046
@@ -2229,10 +2229,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Pink Panther Bear",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33127,
    "offset": 34136
@@ -2248,10 +2248,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Blue Insect ZZ",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33129,
    "offset": 34218
@@ -2267,10 +2267,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Strong B",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33131,
    "offset": 34300
@@ -2286,10 +2286,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Giga Runner",
    "box": "SC17:t22",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33133,
    "offset": 34350
@@ -2305,10 +2305,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Murakami Remnants",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34400,
    "offset": 34440
@@ -2324,10 +2324,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Murakami Navy!",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34402,
    "offset": 34522
@@ -2343,10 +2343,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Hell's Wind",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34404,
    "offset": 34596
@@ -2362,10 +2362,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Black Cicada",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34406,
    "offset": 34654
@@ -2381,10 +2381,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Twin Cicada",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34408,
    "offset": 34728
@@ -2400,10 +2400,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Delicious 20mm",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34410,
    "offset": 34795
@@ -2419,10 +2419,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Seventh Disaster",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34412,
    "offset": 34877
@@ -2438,10 +2438,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Exotic Japan",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34414,
    "offset": 34959
@@ -2457,10 +2457,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Zinc Daggers",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34416,
    "offset": 35041
@@ -2476,10 +2476,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Rotary Pressure",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34418,
    "offset": 35107
@@ -2495,10 +2495,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Highway Rovers",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34420,
    "offset": 35197
@@ -2514,10 +2514,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Onokoro",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34422,
    "offset": 35279
@@ -2533,10 +2533,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Super Gasmo",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34424,
    "offset": 35313
@@ -2552,10 +2552,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Rabbit Hunter",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34426,
    "offset": 35387
@@ -2571,10 +2571,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "NC CREW",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34428,
    "offset": 35453
@@ -2590,10 +2590,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Team Joe Goose",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34430,
    "offset": 35504
@@ -2609,10 +2609,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "War Breakers",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34432,
    "offset": 35587
@@ -2628,10 +2628,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Get You Lost",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34434,
    "offset": 35661
@@ -2647,10 +2647,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Hat Boys",
    "box": "SC17:t23",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34436,
    "offset": 35743
@@ -2666,10 +2666,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Supply Convoy Escort",
    "box": "SC17:t24",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 35801,
    "offset": 35813
@@ -2685,10 +2685,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Military Units Go Berserk",
    "box": "SC17:t24",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 35803,
    "offset": 35887
@@ -2704,10 +2704,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Desert Battle",
    "box": "SC17:t24",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 35805,
    "offset": 35953
@@ -2723,10 +2723,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Nuclear Plant Seizure",
    "box": "SC17:t24",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 35807,
    "offset": 35979
@@ -2742,10 +2742,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Urban Battle",
    "box": "SC17:t24",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 35809,
    "offset": 36061
@@ -2761,10 +2761,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Duel",
    "box": "SC17:t25",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36087,
    "offset": 36099
@@ -2780,10 +2780,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Booby Trap",
    "box": "SC17:t25",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36089,
    "offset": 36117
@@ -2799,10 +2799,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Mystery Bioweapon",
    "box": "SC17:t25",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36091,
    "offset": 36183
@@ -2818,10 +2818,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Battle in the Forest",
    "box": "SC17:t25",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36093,
    "offset": 36233
@@ -2837,10 +2837,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Field Attack",
    "box": "SC17:t25",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36095,
    "offset": 36275
@@ -2856,10 +2856,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Two Shadows of Doom",
    "box": "SC17:t26",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36357,
    "offset": 36363
@@ -2875,10 +2875,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bioweapon Factory",
    "box": "SC17:t26",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36359,
    "offset": 36405
@@ -2894,10 +2894,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Landing Operation",
    "box": "SC17:t27",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36455,
    "offset": 36459
@@ -2913,10 +2913,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Nightmare",
    "box": "SC17:t28",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36493,
    "offset": 36497
@@ -2932,10 +2932,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Final Defense Line 1",
    "box": "SC17:t29",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36515,
    "offset": 36521
@@ -2951,10 +2951,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Final Defense Line 2",
    "box": "SC17:t29",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36517,
    "offset": 36571
@@ -2970,10 +2970,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The Three Oni",
    "box": "SC17:t30",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36621,
    "offset": 36625
@@ -2989,10 +2989,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The Final Battle",
    "box": "SC17:t31",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36643,
    "offset": 36647

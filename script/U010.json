@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Yan's Spider, Multi-Leg Walker\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}20mm Assault Vulcan\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}Small ATM [Hummingbird II]\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range attack unit built for firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3621,
    "offset": 3625
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Jagd Walker, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}200mm Low-Recoil Destroyer Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Walker type for long-range sniping.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3601,
    "offset": 3605
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Kashtanti, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Electric Field-Guided Linear Cannon\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★★-\\n{22}Long-range attack unit.\\nHigh machine performance.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3640,
    "offset": 3644
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Magic Mouse, Floating Gun Mount\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range skirmish unit.\\nCheap but underpowered.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3612,
    "offset": 3616
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Eira, Melee Weapon\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}20mm AP Assault Vulcan\\n{19}    Aim: sectors -3 to 3\\n{16}Weapon 2: {19}Iron Knuckle\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★★\\n{22}For point-blank melee.\\nExtremely high melee attack power.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3654,
    "offset": 3658
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Fluge, Floating Gun Platform\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}120mm Caseless Tank Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Mid- to long-range attack and destroyer unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3562,
    "offset": 3566
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Toon Beetle, Unmanned Armored Car\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}Small ATM [Maxwell]\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Unit for hit-and-run attacks and\\nmid-range skirmish.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3565,
    "offset": 3569
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Estra, Motorcycle\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}20mm Short-Barrel Vulcan\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Motorcycle LMS unit built for movement.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3579,
    "offset": 3583
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Goliath, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Laser Cannon\\n{19}    Aim: sectors -6 to 0\\n{16}Weapon 2: {19}Laser Cannon\\n{19}    Aim: sectors 0 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Long-range unit built for attack power.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3617,
    "offset": 3621
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Stinger, Gliding Shock Platform\\n\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}High-Voltage Stun Needle\\n{19}    Aim: sectors -4 to 0\\n{16}Weapon 2: {19}High-Voltage Stun Needle\\n{19}    Aim: sectors 0 to 4\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★--\\n{22}Close-range hit-and-run unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3621,
    "offset": 3625

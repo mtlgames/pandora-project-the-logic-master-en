@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Zapper, Walking Laser Mount\\n{22}Biped: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Motor Cannon\\n{19}    Aim: sectors -6 to 0\\n{16}Weapon 2: {19}Laser Pile Motor Cannon\\n{19}    Aim: sectors 0 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}For mid-range attack and support.\\nBuilt for firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3594,
    "offset": 3598
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Uncle Tom, Multi-Leg Gun Platform\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}90mm Rotary Rapid-Fire Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}20mm Forced-Cooling Minigun\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Long- to mid-range attack unit.\\nBuilt for firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3619,
    "offset": 3623
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"Raijin\" (official name unknown)\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}High Laser Cannon [Sodom]\\n{19}    Aim: sectors -6 to 0\\n{16}Weapon 2: {19}High Laser Cannon [Sodom]\\n{19}    Aim: sectors 0 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3561,
    "offset": 3565
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"Fujin\" (official name unknown)\\n\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}Plasma Blaster\\n{19}    Aim: sectors -6 to 0\\n{16}Weapon 2: {19}Plasma Blaster\\n{19}    Aim: sectors 0 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3561,
    "offset": 3565
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Raccoon, Unmanned Armored Car\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}20mm AP Motor Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}3  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range skirmish unit built for speed.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3617,
    "offset": 3621
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Ainasta, Multi-Leg Missile Platform\\n\\n{22}Multi-leg: weapons must be readied\\n{16}Weapon 1: {19}ATM [Hellflame]\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range attack unit with immense\\nattack power.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3618,
    "offset": 3622
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Vespa, Flying Gun Mount\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}20mm AP Motor Gun\\n{19}    Aim: sectors -4 to 4\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}For mid-range skirmish.\\nBuilt for speed and mobility.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3596,
    "offset": 3600
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Lunchbox, Self-Propelled Tank\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★----\\n{22}Mid-range support and defense unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3564,
    "offset": 3568
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Bowling Walker, Walking Weapon\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Small ATM [Hummingbird III]\\n{19}    Fixed aim\\n{16}Weapon 2: {19}Small ATM [Hummingbird III]\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range attack unit.\\nExcels at moving forward and backward.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3595,
    "offset": 3599
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Basilisk, Multi-Leg Gun Mount\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}30mm Motor Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}30mm Motor Gun\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★----\\n{22}Mid-range attack unit with high firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3718,
    "offset": 3722

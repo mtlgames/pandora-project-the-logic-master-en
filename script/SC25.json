@@ -26,10 +26,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Accessing the memory card.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4624,
    "offset": 4662
@@ -45,10 +45,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Loading the dock from the\\nmemory card.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4626,
    "offset": 4817
@@ -64,10 +64,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "There is a problem with the\\nmemory card.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4628,
    "offset": 5004
@@ -83,10 +83,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No memory card is inserted.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4630,
    "offset": 5143
@@ -102,10 +102,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The inserted memory card is\\nnot formatted.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4632,
    "offset": 5306
@@ -121,10 +121,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "This memory card has no\\nsaved dock.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4634,
    "offset": 5550
@@ -140,10 +140,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock on the memory card\\ncould not be opened.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4636,
    "offset": 5761
@@ -159,10 +159,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock could not be loaded\\nfrom the memory card.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4638,
    "offset": 5980
@@ -178,10 +178,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "           Game Select\\n\\n○ Load a dock from\\n    the memory card\\n\\n× New game",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4640,
    "offset": 6175
@@ -197,10 +197,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock is from a different\\nversion. For safety, create a\\nnew dock.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4642,
    "offset": 6490
@@ -216,10 +216,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to save the dock to\\nthe memory card?\\n\\n○ Save\\n× Do not save",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4644,
    "offset": 6798
@@ -235,10 +235,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Saving the dock data to the\\nmemory card.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4646,
    "offset": 7016
@@ -254,10 +254,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "This memory card is not\\nformatted. Do you want to\\nformat it?\\n\\n○ Format\\n× Do not format",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4648,
    "offset": 7203
@@ -273,10 +273,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Formatting the memory card.\\n\\nDo not remove the memory card.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4650,
    "offset": 7598
@@ -292,10 +292,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card has no\\nfree blocks.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4652,
    "offset": 7900
@@ -311,10 +311,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock on the memory card\\ncould not be opened.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4654,
    "offset": 8079
@@ -330,10 +330,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock could not be loaded\\nfrom the memory card.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4656,
    "offset": 8298
@@ -349,10 +349,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card could not\\nbe formatted.",
    "box": "SC25:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4658,
    "offset": 8493

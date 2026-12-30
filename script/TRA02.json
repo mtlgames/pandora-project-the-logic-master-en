@@ -65,10 +65,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we explain which palettes to use, and how to combine\\nthem, to build logic that moves, attacks and changes its\\nactions depending on conditions.\\n{22}Press the SELECT button when you finish reading an\\nexplanation, and when you finish placing the specified\\npalettes.\\n{20}Now, let's begin!",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5108,
    "offset": 5140
@@ -84,10 +84,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "Note: Some of the logic you build in this Training Center\\ncannot be used by wheeled and tracked units, because\\nthey move differently.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5110,
    "offset": 6770
@@ -169,10 +169,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{20}STEP 3: Attack (weapon palettes)\\n\\n{17}Let us look at the {16}weapon palettes{17}. There are three: the\\n{21}Ready Weapon palette{17}, the {21}Fire Weapon palette{17} and the\\n{21}Stow Weapon palette{17}.\\n{22}Press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5112,
    "offset": 7302
@@ -278,10 +278,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}First, put the cursor on {19}(0,0){17} and choose the {21}START\\npalette{17} from the {20}Main palette list{17}.\\n{17}The {21}START palette{17} marks where the logic begins, and\\n{16}every page must have one{17}.\\nThe {21}START palette{17} on {16}page A{17} is also where the logic itself\\nstarts running.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5114,
    "offset": 8045
@@ -333,10 +333,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,0){17} to {19}(0,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5116,
    "offset": 9399
@@ -406,10 +406,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5118,
    "offset": 9860
@@ -461,10 +461,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,1){17} to {19}(0,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5120,
    "offset": 10642
@@ -522,10 +522,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}Ready Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5122,
    "offset": 11103
@@ -577,10 +577,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,2){17} to {19}(1,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5124,
    "offset": 11773
@@ -638,10 +638,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Fire Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5126,
    "offset": 12234
@@ -693,10 +693,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(1,2){17} to {19}(2,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5128,
    "offset": 12904
@@ -754,10 +754,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(2,2){17}.\\n{17}Choose the {21}Stow Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5130,
    "offset": 13365
@@ -809,10 +809,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(2,2){17} to {19}(3,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5132,
    "offset": 14035
@@ -894,10 +894,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(3,2){17}.\\n{17}Choose the {21}GO START palette{17} from the {20}Main palette list{17}.\\n{17}The {21}GO START palette{17} means {16}\"the logic jumps to the\\nSTART palette\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5134,
    "offset": 14496
@@ -973,10 +973,10 @@
      17
     ]
    ],
-   "en": "",
+   "en": "{20}Your logic is now complete. {22}Name the logic and save it to\\na memory card. Then assign it to a unit and watch how it\\nmoves. {17}The unit will repeat these actions: {16}go forward{17},\\n{16}ready its weapon{17}, {16}fire its weapon{17}, {16}stow its weapon{17}.",
    "box": "TRA02:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5136,
    "offset": 15579

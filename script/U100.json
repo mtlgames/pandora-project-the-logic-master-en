@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Bioweapon Matter D9\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}Bioenergy Gun\\n{19}    Aim: sectors -2 to 2\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3641,
    "offset": 3645
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Aberdeen, Gliding Gun Mount\\n\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}20mm Assault Vulcan\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★--\\n{22}For mid-range support. Built for speed. Cheap.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3571,
    "offset": 3575
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Exeter, Thinking Weapon\\n\\n{22}Fixed: no weapons\\n{16}Weapon 1: {19}None\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★★★★★\\n{22}Command unit.\\nExtremely high CPU performance.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3583,
    "offset": 3587
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Maxi, Thinking Weapon\\n\\n{22}Fixed: no weapons\\n{16}Weapon 1: {19}None\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★★★★★\\n{22}Command unit.\\nExtremely high CPU performance.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3570,
    "offset": 3574
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Galan, Missile Battery\\n\\n{22}Fixed: weapons must be readied\\n{16}Weapon 1: {19}ATM [Hellflame]\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★----\\n{22}Base defense unit with immense firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3569,
    "offset": 3573
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Graham, Fixed Gun Battery\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}120mm Anti-Tank Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★----\\n{22}Fixed unit for base defense.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3569,
    "offset": 3573
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Bangor, Self-Propelled Tank\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}200mm Low-Recoil Tank Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}20mm Assault Vulcan\\n{19}    Aim: all directions\\n{16}Gears: {21}3  {16}Logic difficulty: {21}★★★--\\n{22}For long- to mid-range attacks.\\nBuilt for firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3570,
    "offset": 3574
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Lomond, Fixed Gun Battery\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}Grenade Launcher\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★----\\n{22}Fixed unit for base defense.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3570,
    "offset": 3574
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Lomond 2, Self-Propelled Tank\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}Grenade Launcher\\n{19}    Aim: all directions (24 sectors)\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★---\\n{22}Mid-range attack and base defense unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3571,
    "offset": 3575
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}High Gigantes, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Grenade Launcher\\n{19}    Aim: sectors -6 to 2\\n{16}Weapon 2: {19}Grenade Launcher\\n{19}    Aim: sectors -2 to 6\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range attack and assault unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3641,
    "offset": 3645

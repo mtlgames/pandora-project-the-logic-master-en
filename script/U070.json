@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"Totem Bird\" (official name unknown)\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}Laser Pile Gun\\n{19}    Aim: sectors -1 to 6\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★★-\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3660,
    "offset": 3664
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Little Barney, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}30mm Minigun\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}30mm Minigun\\n{19}    Aim: sectors -1 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range attack unit with high mobility.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3648,
    "offset": 3652
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"Nyarlathotep\" (official name unknown)\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}High-Voltage Stun Needle\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}High-Voltage Stun Needle\\n{19}    Aim: sectors -1 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★★\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3662,
    "offset": 3666
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Sturm Walker, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Rotary Grenade Launcher\\n{19}    Aim: sectors -3 to 3\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Walker type for mid-range attacks.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3675,
    "offset": 3679
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Kui, Multi-Leg Laser Mount\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range attack and support unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3615,
    "offset": 3619
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Penzance, Floating Gun Mount\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range skirmish unit.\\nExcels at rotating quickly.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3590,
    "offset": 3594
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Eggman, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}20mm Short-Barrel Vulcan\\n{19}    Aim: sectors -6 to 0\\n{16}Weapon 2: {19}20mm Short-Barrel Vulcan\\n{19}    Aim: sectors 0 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range support unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3598,
    "offset": 3602
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Pit Jumper, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}20mm Assault Vulcan\\n{19}    Aim: sectors -2 to 2\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}For mid-range skirmish. A unit built for mobility.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3681,
    "offset": 3685
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Hexham, Roller Armored Car\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}Small ATM [Chili Pepper]\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}Roller\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range attack and assault unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3569,
    "offset": 3573
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Iris, Multi-Leg Laser Mount\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★----\\n{22}For mid-range support. A cheap multi-leg unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3617,
    "offset": 3621

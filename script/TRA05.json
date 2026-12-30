@@ -65,10 +65,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here you will use the label jump palettes to make your\\nlogic easier to read.\\n{22}Press the SELECT button when you finish reading an\\nexplanation, and when you finish placing the specified\\npalettes.\\n\\n{20}Now, let's begin!",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5578,
    "offset": 5626
@@ -84,10 +84,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "Note: Some of the logic you build in this Training Center\\ncannot be used by wheeled and tracked units, because\\nthey move differently.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5580,
    "offset": 6990
@@ -205,10 +205,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}NE palette{17} from the {20}Search palette list{17} and\\nset it to {16}\"(1) = N: search for the Nth nearest enemy\"{17}.\\nNow {16}all kinds of data on the enemy you found{17} are in the\\n{16}search memory{17}.\\nThe direction to the enemy is in the memory called {16}\"S05\"{17},\\nand the distance to it is in {16}\"S07\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5582,
    "offset": 7522
@@ -260,10 +260,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,1){17} to {19}(0,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5584,
    "offset": 8909
@@ -327,10 +327,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}Rotate palette{17} from the {20}Action palette list{17}\\nand set its direction to {21}\"S05\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5586,
    "offset": 9370
@@ -382,10 +382,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,2){17} to {19}(1,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5588,
    "offset": 10160
@@ -455,10 +455,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(1,1){17}.\\n{17}Choose the {21}BIG palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(S07) > (100)\"{17}. This checks whether S07 is greater\\nthan 100.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5590,
    "offset": 10621
@@ -510,10 +510,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(1,1){17} to {19}(2,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5592,
    "offset": 11468
@@ -583,10 +583,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(2,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5594,
    "offset": 11929
@@ -638,10 +638,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(2,1){17} to {19}(3,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5596,
    "offset": 12711
@@ -699,10 +699,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(3,1){17}.\\n{17}Choose the {21}GO START palette{17} from the {20}Main palette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5598,
    "offset": 13172
@@ -754,10 +754,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {20}blue arrow{17} from {19}(1,1){17} to {19}(1,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5600,
    "offset": 13859
@@ -839,10 +839,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}GO 1 palette{17} from the {20}Main palette list{17}.\\n{17}The {21}GO 1 palette{17} is a label jump palette. It means {16}\"the\\nlogic jumps to the label palette with the same number\"{17}.\\nThe logic now jumps to label 1.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5602,
    "offset": 14320
@@ -900,10 +900,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Next, set label 1.\\nPut the cursor on {19}(0,4){17}.\\n{17}Choose the {21}\"1\" palette{17} from the {20}Main palette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5604,
    "offset": 15612
@@ -955,10 +955,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,4){17} to {19}(1,4){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5606,
    "offset": 16395
@@ -1016,10 +1016,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(1,4){17}.\\n{17}Choose the {21}Ready Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5608,
    "offset": 16856
@@ -1071,10 +1071,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(1,4){17} to {19}(2,4){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5610,
    "offset": 17526
@@ -1132,10 +1132,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(2,4){17}.\\n{17}Choose the {21}Fire Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5612,
    "offset": 17987
@@ -1187,10 +1187,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(2,4){17} to {19}(3,4){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5614,
    "offset": 18657
@@ -1248,10 +1248,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(3,4){17}.\\n{17}Choose the {21}Stow Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5616,
    "offset": 19118
@@ -1303,10 +1303,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(3,4){17} to {19}(4,4){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5618,
    "offset": 19788
@@ -1364,10 +1364,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(4,4){17}.\\n{17}Choose the {21}GO START palette{17} from the {20}Main palette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5620,
    "offset": 20249
@@ -1413,10 +1413,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{20}Your logic is now complete. {17}When your logic has one main\\nflow, {16}using label jump palettes to branch off from it{17}\\nmakes the logic easier to read. {22}Name the logic and save it\\nto a memory card. Then assign it to a unit and watch how\\nit moves.\\n{20}It works exactly like the logic you built in STEP 5.",
    "box": "TRA05:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5622,
    "offset": 20936

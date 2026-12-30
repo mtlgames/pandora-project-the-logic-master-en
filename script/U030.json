@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Raptor, Floating Tank\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}Laser Cannon\\n{19}    Fixed aim\\n{16}Weapon 2: {19}Laser Cannon\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Skirmish unit. High firepower and mobility.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3569,
    "offset": 3573
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Kurzi, Walking Weapon\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Rotary Grenade Launcher\\n{19}    Aim: sectors -6 to 2\\n{16}Weapon 2: {19}20mm APFSDS Vulcan\\n{19}    Aim: sectors -2 to 6\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★★★\\n{22}For mid-range attacks.\\nExpensive, but with immense mobility.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3681,
    "offset": 3685
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Drum Walker, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}20mm Machine Gun\\n{19}    Aim: sectors -6 to 6\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}For mid-range support. Excels at moving\\nquickly forward and backward.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3601,
    "offset": 3605
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Duckman, Walking Weapon\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}90mm Low-Recoil Caseless Gun\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}90mm Low-Recoil Caseless Gun\\n{19}    Aim: sectors -1 to 6\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range attack and support unit.\\nA high-performance machine.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3618,
    "offset": 3622
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Red Moth, Flying Weapon\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}60mm Caseless Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}60mm Caseless Gun\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}For mid-range skirmish. Built for speed.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3570,
    "offset": 3574
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"Demoniac One\" (official name unknown)\\n{22}Multi-leg: weapon 1 must be readied,\\nweapon 2 always usable\\n{16}Weapon 1: {19}Medium ATM [Painful]\\n{19}    Fixed aim\\n{16}Weapon 2: {19}120mm Low-Recoil Rotary\\n{19}    Rapid-Fire Gun, aim: sectors -3 to 3\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3622,
    "offset": 3626
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Dull Ox, Multi-Leg Weapon\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: sectors -12 to 0\\n{16}Weapon 2: {19}Laser Pile Gun\\n{19}    Aim: sectors 0 to 12\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range support unit with low mobility.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3619,
    "offset": 3623
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Frankie, Floating Gun Platform\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}60mm Low-Recoil Tank Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Long-range skirmish and sniping unit.\\nBuilt for speed.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3618,
    "offset": 3622
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Spinner, Multi-Leg Gun Platform\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}60mm Low-Recoil Caseless Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★----\\n{22}For long-range support.\\nLow machine performance.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3617,
    "offset": 3621
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Smiley, Walking Weapon\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Small ATM [Maxwell]\\n{19}    Aim: sectors -6 to 0\\n{16}Weapon 2: {19}Small ATM [Maxwell]\\n{19}    Aim: sectors 0 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}For mid-range attacks.\\nBuilt for firepower and defense.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3626,
    "offset": 3630

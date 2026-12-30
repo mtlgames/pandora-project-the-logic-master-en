@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics redraws are next. The marker width gate passed.
+- **Phase:** 7. Insert, fit, check is next. The whole script is translated and reviewed, but no build holds it yet.
 - **Done:**
   - Phase 0: repo wired, tools fetched, emulator self-check passed, `tools/routes/boot.txt` boots to Game Select.
   - Phase 1: full verified recon in `docs/re/` (`overview.md`, `exe-cd.md`, `text.md`, `graphics.md`). Prior work: none.
@@ -40,11 +40,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
     the 95 printable ASCII glyphs, both tutorial heights, ANM000, opponent names and a 36-sprite battle
     diagnostic. `boxes.py` reported 0 problems. All 26 tests passed. See `docs/re/marker.md` for the font,
     packet buffer fixes, calibration and translation constraints. Proofs live in `work/qa/marker/`.
-- **Next (phase 6):** Use `tools/windows.py` assignments and `docs/boxes.tsv` for batches. Include 1,953
-  IDs and preserve the 292 data rows. The JSON box hints are still the original table names. Plan SC07
-  operand spacing, CLUT runs, icons and SC12 byte budgets before dispatch. Follow the skill for graphics,
-  glossary, translation and independent reviews. The normal build still stages the original tree.
+  - Phase 6: all 1,428 rows with Japanese are translated in `script/` (the credits and other rows already in
+    English stay as shipped, `en` empty). `batches.py check` and `lint` report 0 problems: pixel widths, rows,
+    sprite counts, SC07 parameter boxes, name lengths, colors, glossary. Codex reviewed every line, then each of the
+    5 chapters of `docs/synopsis.md`; all verdicts are `ok` (`work/qa/story/`). Its remaining minor notes are in
+    `docs/polish.md`. Graphics: the only Japanese ones were the name entry's kana tabs and two punctuation keys.
+    `tools/name_entry.py` removes and redraws them (D10), seen working in the emulator on a test disc.
+- **Next (phase 7):**
+  1. Write the insertion build from `marker.insert`, `textfmt.encode`, `name_entry.patch_script` and
+     `name_entry.patch_keys`, plus the engine changes marked "to do" in `docs/re/insertion.md` (4px space, 450
+     sprites, SC08 packets, name glyph tables). The normal build still stages the original tree.
+  2. Do the polish pass on `docs/polish.md` with `batches.py fix FILE --since none`. A changed chapter then needs a new
+     verdict: `batches.py chapters`, `qa_gate.py init`, `tools/review.py story CHAPTER`, `qa_gate.py verdict`.
+     Don't rerun `work/tl/gen.py` after that: it would write the phase 6 text back.
+  3. Cold-boot the 22 routes of `marker_tour.py` on the English disc and look for GPU errors.
 - **Open bugs:** none.
-- **Not checked:** GUI keyboard input, full string coverage and translated gameplay. The marker tour
-  samples each window. Recheck actual name lengths, palette changes and memory use after insertion.
-- **Waiting on the user:** nothing.
+- **Not checked:** the English text has not been seen in the game: widths are computed from the measured font and
+  windows. The 4px space and the larger sprite pool come from the disassembly and are untested. Also open: GUI
+  keyboard input, full string coverage, and screens that show a name longer than 16 bytes.
+- **Waiting on the user:** nothing blocks. Two defaults the owner may want to overrule: the name entry lost its
+  hiragana and katakana keyboards (D10), and Latin abbreviations of the original such as ATM and AP stay (D11).

@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Tayside, Multi-Leg Gun Mount\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}20mm Machine Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range support unit.\\nCheap but underpowered.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3570,
    "offset": 3574
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Bannockburn, Gliding Missile Platform\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}Medium ATM [Punisher]\\n{19}    Aim: sectors -12 to 0\\n{16}Weapon 2: {19}Medium ATM [Punisher]\\n{19}    Aim: sectors 0 to 12\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}For mid-range attacks.\\nBuilt for firepower. High movement.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3592,
    "offset": 3596
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Ambleside, Self-Propelled Tank\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}60mm Low-Recoil Tank Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range attack unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3572,
    "offset": 3576
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Owl Seeker, Unmanned Armored Car\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}Small ATM [Predator]\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range attack vehicle.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3572,
    "offset": 3576
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Axinos, Floating Laser Platform\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range skirmish unit built for speed.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3610,
    "offset": 3614
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"Pilgrim\" (official name unknown)\\n\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: sectors -12 to 2\\n{16}Weapon 2: {19}Laser Pile Gun\\n{19}    Aim: sectors -2 to 12\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★--\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3666,
    "offset": 3670
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Painwheel, Mobile Weapon\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}20mm Minigun\\n{19}    Aim: sectors -12 to 0\\n{16}Weapon 2: {19}20mm Minigun\\n{19}    Aim: sectors 0 to 12\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★--\\n{22}Skirmish unit. Very high speed.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3580,
    "offset": 3584
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Stirling, Gliding Tank\\n\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}Electric Field-Guided Linear Cannon\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★--\\n{22}For long-range attacks.\\nHigh movement and firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3609,
    "offset": 3613
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Pitlochry, Floating Gun Mount\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}20mm Assault Vulcan\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Skirmish unit. Modest machine performance.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3572,
    "offset": 3576
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Orkney, Self-Propelled Tank\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}Pluto Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range support and attack unit. Low price.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3570,
    "offset": 3574

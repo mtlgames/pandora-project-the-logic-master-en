@@ -98,10 +98,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Event Battles fought",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10189,
    "offset": 10255
@@ -117,10 +117,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Event Battle wins, losses",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10191,
    "offset": 10313
@@ -136,10 +136,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Event Battle win rate",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10193,
    "offset": 10379
@@ -155,10 +155,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Match Battles fought",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10195,
    "offset": 10445
@@ -174,10 +174,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Match Battle wins, losses",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10197,
    "offset": 10495
@@ -193,10 +193,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Match Battle win rate",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10199,
    "offset": 10553
@@ -212,10 +212,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Overall battles fought",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10201,
    "offset": 10611
@@ -231,10 +231,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Overall wins, losses",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10203,
    "offset": 10653
@@ -250,10 +250,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Overall win rate",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10205,
    "offset": 10703
@@ -269,10 +269,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": " ",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10207,
    "offset": 10753
@@ -288,10 +288,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "-",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10209,
    "offset": 10763
@@ -307,10 +307,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": " ",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10211,
    "offset": 10773
@@ -326,10 +326,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "%",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10213,
    "offset": 10783
@@ -345,10 +345,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to view the 1P\\ndock's record.",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10215,
    "offset": 10793
@@ -364,10 +364,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to view the 2P\\ndock's record.",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10217,
    "offset": 10956
@@ -383,10 +383,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press ○ to stop viewing\\nthe record.",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10219,
    "offset": 11119
@@ -402,10 +402,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No dock is registered for 1P.",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10221,
    "offset": 11298
@@ -421,10 +421,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No dock is registered for 2P.",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10223,
    "offset": 11453
@@ -440,10 +440,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press ○ to stop viewing\\nthe record.",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10225,
    "offset": 11608
@@ -459,10 +459,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": " ",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10227,
    "offset": 11787
@@ -478,10 +478,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "%",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10229,
    "offset": 11797
@@ -497,10 +497,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Record",
    "box": "SC11:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10231,
    "offset": 11807

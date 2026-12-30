@@ -145,10 +145,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose a Test Fight opponent.\\n▲▼ Choose\\n○ Confirm\\n× Cancel",
    "box": "SC19:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6962,
    "offset": 6968
@@ -164,10 +164,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to start the\\nTest Fight?\\n\\n○ Start\\n× Cancel",
    "box": "SC19:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6964,
    "offset": 7211
@@ -183,10 +183,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Target A",
    "box": "SC19:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9616,
    "offset": 9638
@@ -202,10 +202,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Target B",
    "box": "SC19:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9618,
    "offset": 9664
@@ -221,10 +221,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Target C",
    "box": "SC19:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9620,
    "offset": 9690
@@ -240,10 +240,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Target D",
    "box": "SC19:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9622,
    "offset": 9716
@@ -259,10 +259,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Target E",
    "box": "SC19:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9624,
    "offset": 9742
@@ -278,10 +278,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Practice A",
    "box": "SC19:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9626,
    "offset": 9768
@@ -297,10 +297,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Practice B",
    "box": "SC19:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9628,
    "offset": 9794
@@ -316,10 +316,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Practice C",
    "box": "SC19:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9630,
    "offset": 9820
@@ -335,10 +335,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Practice D",
    "box": "SC19:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9632,
    "offset": 9846
@@ -354,10 +354,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Practice E",
    "box": "SC19:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9634,
    "offset": 9872

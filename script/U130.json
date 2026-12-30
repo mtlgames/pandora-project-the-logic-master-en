@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Blind Walker, Biped Supply Unit\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Supply Arm\\n{19}    Aim: sectors -3 to 3\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Weapon supply unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3675,
    "offset": 3679
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Yuzuruha, Fixed Gun Battery\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}200mm Anti-Tank Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Base defense unit. (Can only move sideways)",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3569,
    "offset": 3573
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Leohound Gunner, Gliding Gun Platform\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}90mm Rapid-Fire Gun\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}90mm Rapid-Fire Gun\\n{19}    Aim: sectors 1 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Hover unit for high-speed mobile attacks.\\nA high-performance machine.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3636,
    "offset": 3640
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Leohound Bomber, Gliding Gun Platform\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}Small ATM [Chili Pepper]\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}Small ATM [Chili Pepper]\\n{19}    Aim: sectors 1 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Hover unit for high-speed mobile attacks.\\nA high-performance machine.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3635,
    "offset": 3639
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Hedgehog, Rapid-Fire Laser Battery\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}5-Shot Rapid-Fire Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★----\\n{22}Fixed unit for base defense.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3571,
    "offset": 3575
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Beehive, Self-Propelled Laser Tank\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}5-Shot Rapid-Fire Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}For mid-range skirmish.\\nHigh-performance but expensive.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3570,
    "offset": 3574
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Woodpecker, Fixed Gun Mount\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}20mm AP Motor Cannon\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★----\\n{22}Fixed unit for base defense.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3572,
    "offset": 3576
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Garm, Missile Battery\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}ATM [Prometheus]\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★----\\n{22}Fixed unit for base defense.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3568,
    "offset": 3572
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Big Nose, Self-Propelled Missile Tank\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}ATM [Prometheus]\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Long-range attack unit with immense firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3571,
    "offset": 3575
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Panhead Sniper, Walking Weapon\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}10mm AP Sniper Vulcan\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}10mm AP Sniper Vulcan\\n{19}    Aim: sectors -1 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}For long-range attacks.\\nExcels at moving sideways and backward.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3576,
    "offset": 3580

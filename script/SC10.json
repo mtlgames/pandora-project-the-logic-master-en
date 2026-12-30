@@ -69,10 +69,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Checking the battle logic to load.",
    "box": "SC10:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6370,
    "offset": 6394
@@ -88,10 +88,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Accessing the memory card.",
    "box": "SC10:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6372,
    "offset": 6541
@@ -107,10 +107,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Swap the memory card.\\n○ Done\\n× Do not load",
    "box": "SC10:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6374,
    "offset": 6688
@@ -126,10 +126,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Loading the battle logic from\\nthe memory card.",
    "box": "SC10:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6376,
    "offset": 6953
@@ -145,10 +145,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "There is a problem with the\\nmemory card.",
    "box": "SC10:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6378,
    "offset": 7164
@@ -164,10 +164,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No memory card is inserted.",
    "box": "SC10:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6380,
    "offset": 7303
@@ -183,10 +183,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The inserted memory card is\\nnot formatted.",
    "box": "SC10:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6382,
    "offset": 7466
@@ -202,10 +202,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "This memory card has no\\nbattle logic.",
    "box": "SC10:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6384,
    "offset": 7710
@@ -221,10 +221,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "This memory card does not have\\nthat battle logic.",
    "box": "SC10:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6386,
    "offset": 7929
@@ -240,10 +240,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card could not\\nbe opened.\\n\\nThis is super dangerous!!",
    "box": "SC10:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6388,
    "offset": 8173
@@ -259,10 +259,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card could not\\nbe read.\\n\\nThis is super dangerous!!",
    "box": "SC10:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6390,
    "offset": 8442

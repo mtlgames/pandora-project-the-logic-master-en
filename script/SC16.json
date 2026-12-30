@@ -64,10 +64,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Accessing the memory card.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8274,
    "offset": 8346
@@ -83,10 +83,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Loading the dock from the\\nmemory card.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8276,
    "offset": 8501
@@ -102,10 +102,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "There is a problem with the\\nmemory card.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8278,
    "offset": 8688
@@ -121,10 +121,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No memory card is inserted.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8280,
    "offset": 8827
@@ -140,10 +140,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The inserted memory card is\\nnot formatted.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8282,
    "offset": 8990
@@ -159,10 +159,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "This memory card has no\\nsaved dock.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8284,
    "offset": 9234
@@ -178,10 +178,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock on the memory card\\ncould not be opened.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8286,
    "offset": 9445
@@ -197,10 +197,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock could not be loaded\\nfrom the memory card.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8288,
    "offset": 9664
@@ -216,10 +216,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Saving the dock data to the\\nmemory card.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8290,
    "offset": 9859
@@ -235,10 +235,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card has no\\nfree blocks.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8292,
    "offset": 10046
@@ -254,10 +254,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card could not\\nbe formatted.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8294,
    "offset": 10225
@@ -273,10 +273,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to delete the dock?\\n\\n○ Delete\\n× Cancel",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8296,
    "offset": 10420
@@ -292,10 +292,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "This memory card is not\\nformatted. Do you want to\\nformat it?\\n\\n○ Format\\n× Do not format",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8298,
    "offset": 10606
@@ -311,10 +311,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Deleting the dock data from the\\nmemory card.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8300,
    "offset": 11001
@@ -330,10 +330,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Formatting the memory card.\\n\\nDo not remove the memory card.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8302,
    "offset": 11188
@@ -349,10 +349,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to save the dock?\\n\\n○ Save\\n× Cancel",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8304,
    "offset": 11490
@@ -368,10 +368,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to load the dock?\\n\\n○ Load\\n× Cancel",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8306,
    "offset": 11676
@@ -387,10 +387,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to create a dock?\\n\\n○ Create\\n× Cancel",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8308,
    "offset": 11886
@@ -406,10 +406,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Creating the dock data.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8310,
    "offset": 12072
@@ -425,10 +425,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock is from a different\\nversion. For safety, create a\\nnew dock.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8312,
    "offset": 12186
@@ -444,10 +444,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "A dock already exists. Do you\\nwant to create a new one?\\n\\n○ Create\\n× Cancel",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8314,
    "offset": 12494
@@ -463,10 +463,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No dock is registered.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8316,
    "offset": 12809
@@ -482,10 +482,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to open the 1P\\nDock Utility.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8318,
    "offset": 12948
@@ -501,10 +501,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to open the 2P\\nDock Utility.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8320,
    "offset": 13167
@@ -520,10 +520,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to adjust the system\\ncolor to the brightness of\\nyour TV.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8322,
    "offset": 13378
@@ -539,10 +539,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to change the size of the\\nbattle screen.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8324,
    "offset": 13549
@@ -558,10 +558,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to leave the\\nsystem settings.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8326,
    "offset": 13752
@@ -577,10 +577,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to load dock data from\\nthe memory card.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8328,
    "offset": 13915
@@ -596,10 +596,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to save dock data to the\\nmemory card.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8330,
    "offset": 14143
@@ -615,10 +615,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to create dock data.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8332,
    "offset": 14371
@@ -634,10 +634,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to delete dock data from\\nthe memory card.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8334,
    "offset": 14526
@@ -653,10 +653,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to leave the Dock Utility.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8336,
    "offset": 14754
@@ -672,10 +672,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose the system color.\\n◀▶ Choose\\n× Exit",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8338,
    "offset": 14949
@@ -691,10 +691,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose the battle screen size.\\n◀▶ Choose\\n× Exit",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8340,
    "offset": 15141
@@ -710,10 +710,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Enter a name to register\\nthe dock.",
    "box": "SC16:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8342,
    "offset": 15333

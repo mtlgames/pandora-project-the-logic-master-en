@@ -311,10 +311,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "no unit",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33057,
    "offset": 33181
@@ -330,10 +330,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Accessing the memory card.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33059,
    "offset": 33232
@@ -349,10 +349,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "There is a problem with the\\nmemory card.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33061,
    "offset": 33387
@@ -368,10 +368,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No memory card is inserted.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33063,
    "offset": 33526
@@ -387,10 +387,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The inserted memory card is\\nnot formatted.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33065,
    "offset": 33689
@@ -406,10 +406,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "This memory card has no\\nbattle logic.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33067,
    "offset": 33933
@@ -425,10 +425,10 @@
      17
     ]
    ],
-   "en": "",
+   "en": "-START-",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33069,
    "offset": 34136
@@ -444,10 +444,10 @@
      17
     ]
    ],
-   "en": "",
+   "en": "--END--",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33071,
    "offset": 34194
@@ -463,10 +463,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "That unit is already deployed.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33073,
    "offset": 34252
@@ -482,10 +482,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Deploying that unit would put\\nyou over the Total Level limit.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33075,
    "offset": 34439
@@ -501,10 +501,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to view the status of\\nyour battle units.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33077,
    "offset": 34739
@@ -520,10 +520,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to choose which units\\nto deploy.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33079,
    "offset": 34958
@@ -539,10 +539,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to assign battle logic to a\\nbattle unit.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33081,
    "offset": 35145
@@ -558,10 +558,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to change your\\nteam color.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33083,
    "offset": 35364
@@ -577,10 +577,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to leave Dock Control.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33085,
    "offset": 35527
@@ -596,10 +596,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose a battle unit to view.\\n▲▼◀▶ Choose\\n○ Status\\n△ Features\\n× Exit",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33087,
    "offset": 35714
@@ -615,10 +615,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose a unit to deploy.\\n▲▼◀▶ Choose\\n○ Confirm\\n× Cancel",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33089,
    "offset": 36038
@@ -634,10 +634,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose a battle unit to assign\\nbattle logic to.\\n▲▼◀▶ Choose\\n○ Confirm\\n× Cancel",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33091,
    "offset": 36309
@@ -653,10 +653,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose a formation number for\\nyour battle units.\\n○ Confirm\\n× Exit",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33093,
    "offset": 36652
@@ -672,10 +672,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose where to place the\\nbattle unit.\\n▲▼◀▶ Choose\\n○ Confirm\\n× Cancel",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33095,
    "offset": 36948
@@ -691,10 +691,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to assign battle logic\\nto the body of the chosen\\nbattle unit.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33097,
    "offset": 37259
@@ -710,10 +710,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to assign battle logic\\nto weapon 1 of the chosen\\nbattle unit.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33099,
    "offset": 37543
@@ -729,10 +729,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to assign battle logic\\nto weapon 2 of the chosen\\nbattle unit.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33101,
    "offset": 37811
@@ -748,10 +748,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to go back to choosing a\\nbattle unit.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33103,
    "offset": 38079
@@ -767,10 +767,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose the battle logic\\nto assign.\\n○ Confirm\\n× Cancel",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33105,
    "offset": 38250
@@ -786,10 +786,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to change your main\\nteam color.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33107,
    "offset": 38489
@@ -805,10 +805,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to change your second\\nteam color.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33109,
    "offset": 38708
@@ -824,10 +824,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to finish changing your\\nteam color.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33111,
    "offset": 38919
@@ -843,10 +843,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to apply a\\ncamouflage pattern.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33113,
    "offset": 39106
@@ -862,10 +862,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to apply a color you\\nmixed yourself.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33115,
    "offset": 39237
@@ -881,10 +881,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to reset the color type.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33117,
    "offset": 39400
@@ -900,10 +900,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to finish choosing the\\ncolor type.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33119,
    "offset": 39587
@@ -919,10 +919,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose a texture.\\n◀▶ Choose\\n× Exit",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33121,
    "offset": 39766
@@ -938,10 +938,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Empty",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33123,
    "offset": 39941
@@ -957,10 +957,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Adjust the amount of red.\\n◀▶ Choose\\n× Exit",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33125,
    "offset": 39951
@@ -976,10 +976,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Adjust the amount of green.\\n◀▶ Choose\\n× Exit",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33127,
    "offset": 40126
@@ -995,10 +995,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Adjust the amount of blue.\\n◀▶ Choose\\n× Exit",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33129,
    "offset": 40301
@@ -1014,10 +1014,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to finish changing\\nthe color.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33131,
    "offset": 40476
@@ -1033,10 +1033,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "○× Close status",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33133,
    "offset": 40623
@@ -1052,10 +1052,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to change the\\nbattle logic.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33135,
    "offset": 40714
@@ -1071,10 +1071,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to remove the battle\\nlogic assignment.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33137,
    "offset": 40877
@@ -1090,10 +1090,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to finish changing\\nor removing battle logic\\nassignments.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33139,
    "offset": 41096
@@ -1109,10 +1109,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to replace the\\ndeployed unit.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33141,
    "offset": 41332
@@ -1128,10 +1128,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to withdraw the\\ndeployed unit.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33143,
    "offset": 41519
@@ -1147,10 +1147,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to finish replacing or\\nwithdrawing the deployed unit.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33145,
    "offset": 41730
@@ -1166,10 +1166,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Accessing the memory card.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33147,
    "offset": 41990
@@ -1185,10 +1185,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Writing the dock data to the\\nmemory card.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33149,
    "offset": 42145
@@ -1204,10 +1204,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "There is a problem with the\\nmemory card.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33151,
    "offset": 42340
@@ -1223,10 +1223,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No memory card is inserted.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33153,
    "offset": 42479
@@ -1242,10 +1242,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card is\\nnot formatted.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33155,
    "offset": 42642
@@ -1261,10 +1261,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card has no dock.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33157,
    "offset": 42813
@@ -1280,10 +1280,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock could not be created.\\n\\nThis is super dangerous!!",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33159,
    "offset": 42976
@@ -1299,10 +1299,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock could not be opened.\\n\\nThis is super dangerous!!",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33161,
    "offset": 43172
@@ -1318,10 +1318,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock could not be loaded.\\n\\nThis is super dangerous!!",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33163,
    "offset": 43385
@@ -1337,10 +1337,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "△× Close features",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33165,
    "offset": 43581
@@ -1356,10 +1356,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Assigning battle logic to the\\nbattle unit.",
    "box": "SC03:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33167,
    "offset": 43648

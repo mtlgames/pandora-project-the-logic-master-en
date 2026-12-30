@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"Mad Oni\" (official name: Terror Ogre B)\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Grenade Launcher\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}Grenade Launcher\\n{19}    Aim: sectors -1 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3620,
    "offset": 3624
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"Wild Oni\" (official name: Terror Ogre C)\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Plasma Saber\\n{19}    Fixed aim\\n{16}Weapon 2: {19}Plasma Saber\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★★\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3676,
    "offset": 3680
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Uig, Multi-Leg Gun Mount\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★----\\n{22}For mid-range support.\\nCheap but underpowered.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3617,
    "offset": 3621
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Tiny Walker, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range support unit.\\nCheap but underpowered.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3602,
    "offset": 3606
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Bioweapon Matter B7\\n\\n{22}Floating hover: weapons must be readied\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}Plasma Blaster\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3751,
    "offset": 3755
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Nevis, Multi-Leg Gun Mount\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}20mm Twin Gatling Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range support unit built for mobility.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3625,
    "offset": 3629
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Laxey First, Multi-Leg Gun Platform\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}90mm Low-Recoil Gun\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}For mid-range attacks. Excels at moving\\nsideways and rotating quickly.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3623,
    "offset": 3627
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Bowness, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}30mm Assault Vulcan\\n{19}    Aim: sectors -6 to 0\\n{16}Weapon 2: {19}30mm Assault Vulcan\\n{19}    Aim: sectors 0 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range support and attack unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3597,
    "offset": 3601
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"Black Goat\" (official name unknown)\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Laser Cannon\\n{19}    Aim: sectors -2 to 2\\n{16}Weapon 2: {19}Heat Saber\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★★\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3650,
    "offset": 3654
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Oak, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}30mm Motor Gun\\n{19}    Aim: sectors -12 to 0\\n{16}Weapon 2: {19}30mm Motor Gun\\n{19}    Aim: sectors 0 to 12\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range attack unit with high firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3636,
    "offset": 3640

@@ -125,10 +125,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Total time",
    "box": "SC15:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8369,
    "offset": 8383
@@ -144,10 +144,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Damage rate",
    "box": "SC15:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8371,
    "offset": 8441
@@ -163,10 +163,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Win rate",
    "box": "SC15:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8373,
    "offset": 8467
@@ -182,10 +182,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Prize money",
    "box": "SC15:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8375,
    "offset": 8485
@@ -201,10 +201,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "S",
    "box": "SC15:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8377,
    "offset": 8503
@@ -220,10 +220,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "%",
    "box": "SC15:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 8379,
    "offset": 8513

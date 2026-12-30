@@ -290,10 +290,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) into (   ): store the value",
    "box": "SC07:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32514,
    "offset": 32584
@@ -309,10 +309,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) and (   )\\nAre they the same?",
    "box": "SC07:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32516,
    "offset": 32664
@@ -328,10 +328,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) and (   )\\nAre they different?",
    "box": "SC07:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32518,
    "offset": 32761
@@ -347,10 +347,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) > (   )\\nIs the first one greater?",
    "box": "SC07:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32520,
    "offset": 32858
@@ -366,10 +366,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) < (   )\\nIs the first one smaller?",
    "box": "SC07:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32522,
    "offset": 32955
@@ -385,10 +385,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) >= (   )\\nIs the first one greater or equal?",
    "box": "SC07:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32524,
    "offset": 33052
@@ -404,10 +404,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) <= (   )\\nIs the first one smaller or equal?",
    "box": "SC07:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32526,
    "offset": 33173
@@ -879,10 +879,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ): jump to this label",
    "box": "SC07:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32576,
    "offset": 33534
@@ -898,10 +898,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) and (   )\\nWait until they are the same.",
    "box": "SC07:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32578,
    "offset": 33627
@@ -917,10 +917,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) and (   )\\nWait until they are different.",
    "box": "SC07:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32580,
    "offset": 33740
@@ -936,10 +936,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) + (   ): store the result in\\n(   )",
    "box": "SC07:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33869,
    "offset": 33887
@@ -955,10 +955,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) - (   ): store the result in\\n(   )",
    "box": "SC07:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33871,
    "offset": 34027
@@ -974,10 +974,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) x (   ): store the result in\\n(   )",
    "box": "SC07:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33873,
    "offset": 34175
@@ -993,10 +993,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) / (   ): store the result in\\n(   )",
    "box": "SC07:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33875,
    "offset": 34315
@@ -1012,10 +1012,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) / (   ): store the remainder\\nin (   )",
    "box": "SC07:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33877,
    "offset": 34455
@@ -1031,10 +1031,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ): add 1",
    "box": "SC07:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33879,
    "offset": 34619
@@ -1050,10 +1050,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ): subtract 1",
    "box": "SC07:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33881,
    "offset": 34688
@@ -1069,10 +1069,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) x (   )%: store the result in\\n(   )",
    "box": "SC07:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33883,
    "offset": 34765
@@ -1088,10 +1088,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: search for the\\nNth nearest enemy",
    "box": "SC07:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34913,
    "offset": 34939
@@ -1107,10 +1107,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: search for the\\nNth farthest enemy",
    "box": "SC07:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34915,
    "offset": 35048
@@ -1126,10 +1126,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: search for the enemy\\nwith the Nth most HP",
    "box": "SC07:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34917,
    "offset": 35157
@@ -1145,10 +1145,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: search for the enemy\\nwith the Nth least HP",
    "box": "SC07:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34919,
    "offset": 35291
@@ -1164,10 +1164,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: search for the\\nnearest enemy in sector N",
    "box": "SC07:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34921,
    "offset": 35433
@@ -1221,10 +1221,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: search for the\\nNth nearest ally",
    "box": "SC07:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34927,
    "offset": 35554
@@ -1240,10 +1240,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: search for the\\nNth farthest ally",
    "box": "SC07:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34929,
    "offset": 35671
@@ -1259,10 +1259,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: search for the ally\\nwith the Nth most HP",
    "box": "SC07:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34931,
    "offset": 35788
@@ -1278,10 +1278,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: search for the ally\\nwith the Nth least HP",
    "box": "SC07:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34933,
    "offset": 35930
@@ -1297,10 +1297,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: search for the\\nnearest ally in sector N",
    "box": "SC07:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 34935,
    "offset": 36080
@@ -1373,10 +1373,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: move toward sector N",
    "box": "SC07:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36195,
    "offset": 36237
@@ -1392,10 +1392,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: rotate toward sector N",
    "box": "SC07:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36197,
    "offset": 36298
@@ -1411,10 +1411,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: turn toward sector N\\nwhile going forward",
    "box": "SC07:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36199,
    "offset": 36359
@@ -1430,10 +1430,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "(   ) = N: turn toward sector N\\nwhile going backward",
    "box": "SC07:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36201,
    "offset": 36428
@@ -1449,10 +1449,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Gear (   ): shift to this gear",
    "box": "SC07:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 36203,
    "offset": 36497
@@ -2684,10 +2684,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Status",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38374,
    "offset": 38472
@@ -2703,10 +2703,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Squad number",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38376,
    "offset": 38490
@@ -2722,10 +2722,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Unit number",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38378,
    "offset": 38524
@@ -2741,10 +2741,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "HP left",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38380,
    "offset": 38574
@@ -2760,10 +2760,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Ammunition left",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38382,
    "offset": 38608
@@ -2779,10 +2779,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Direction to the unit",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38384,
    "offset": 38634
@@ -2798,10 +2798,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Direction it faces",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38386,
    "offset": 38668
@@ -2817,10 +2817,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Distance",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38388,
    "offset": 38686
@@ -2836,10 +2836,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Attack power",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38390,
    "offset": 38704
@@ -2855,10 +2855,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Weapon range",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38392,
    "offset": 38730
@@ -2874,10 +2874,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Forward mobility",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38394,
    "offset": 38764
@@ -2893,10 +2893,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Sideways mobility",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38396,
    "offset": 38806
@@ -2912,10 +2912,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Reverse mobility",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38398,
    "offset": 38864
@@ -2931,10 +2931,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Rotation speed",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38400,
    "offset": 38922
@@ -2988,10 +2988,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "F( 0)",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38406,
    "offset": 38992
@@ -3007,10 +3007,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "B(12)",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38408,
    "offset": 39027
@@ -3026,10 +3026,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "L(18)",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38410,
    "offset": 39069
@@ -3045,10 +3045,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "R( 6)",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38412,
    "offset": 39111
@@ -3064,10 +3064,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": " sector",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38414,
    "offset": 39146
@@ -3311,10 +3311,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "sector",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38440,
    "offset": 39396
@@ -3330,10 +3330,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "sector",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38442,
    "offset": 39422
@@ -3577,10 +3577,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "sector",
    "box": "SC07:t8",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 38468,
    "offset": 39664

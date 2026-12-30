@@ -50,10 +50,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "You cannot add a voicing mark.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10790,
    "offset": 10824
@@ -69,10 +69,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "A voicing mark cannot be added\\nto that character.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10792,
    "offset": 10947
@@ -88,10 +88,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "You cannot add a circle mark.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10794,
    "offset": 11094
@@ -107,10 +107,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "A circle mark cannot be added\\nto that character.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10796,
    "offset": 11225
@@ -126,10 +126,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "You cannot backspace.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10798,
    "offset": 11372
@@ -145,10 +145,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No character is assigned to\\nthat spot.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10800,
    "offset": 11446
@@ -164,10 +164,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "You have reached the\\ncharacter limit, so you cannot\\nenter any more.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10802,
    "offset": 11585
@@ -183,10 +183,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to enter hiragana.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10804,
    "offset": 11829
@@ -202,10 +202,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to enter katakana.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10806,
    "offset": 11984
@@ -221,10 +221,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to enter\\nuppercase letters.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10808,
    "offset": 12155
@@ -240,10 +240,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to enter\\nlowercase letters.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10810,
    "offset": 12375
@@ -259,10 +259,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to enter numbers.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10812,
    "offset": 12595
@@ -278,10 +278,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to enter symbols.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10814,
    "offset": 12742
@@ -297,10 +297,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to finish entering\\nthe name.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10816,
    "offset": 12889
@@ -316,10 +316,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose a character to enter.\\n▲▼◀▶ Choose\\n○ Confirm\\n× Exit",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10818,
    "offset": 13044
@@ -335,10 +335,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "A logic name cannot\\ncontain spaces.",
    "box": "SC06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 10820,
    "offset": 13275

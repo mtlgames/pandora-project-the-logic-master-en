@@ -125,10 +125,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we show another way to use {21}Search commands{17}. {17}With\\nthe {21}NE search palette{17} you will look up the direction to the\\nenemy and the direction it faces, then build logic that\\n{16}moves right if the enemy is facing the unit{17} and {16}attacks if\\nit is not{17}.\\n{22}Press the SELECT button.\\n\\n{20}Now, let's begin!",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6422,
    "offset": 6484
@@ -144,10 +144,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "Note: Some of the logic you build in this Training Center\\ncannot be used by wheeled and tracked units, because\\nthey move differently.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6424,
    "offset": 8009
@@ -229,10 +229,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}MY palette{17} from the {20}Search palette list{17}.\\nNow {16}all kinds of data on your own unit{17} go into the {16}search\\nmemory{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6426,
    "offset": 8541
@@ -284,10 +284,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,2){17} to {19}(1,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6428,
    "offset": 9421
@@ -405,10 +405,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Set palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(S09) into (P00): store the value\"{17}.\\n{17}The {21}Set palette{17} {16}stores a value in another memory{17}. Here it\\ncopies the value of {16}S09{17} into {16}P00{17}. {22}When the palette is set,\\npress the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6430,
    "offset": 9882
@@ -460,10 +460,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(1,2){17} to {19}(2,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6432,
    "offset": 11099
@@ -593,10 +593,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(2,2){17}.\\n{17}Choose the {21}NE palette{17} from the {20}Search palette list{17} and\\nset it to {16}\"(1) = N: search for the Nth nearest enemy\"{17}.\\nNow {16}all kinds of data on the enemy you found{17} go into the\\n{16}search memory{17}: the direction to the enemy into {16}\"S05\"{17}, the\\ndirection it faces into {16}\"S06\"{17}, and the distance to it into\\n{16}\"S07\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6434,
    "offset": 11560
@@ -648,10 +648,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(2,2){17} to {19}(3,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6436,
    "offset": 13019
@@ -715,10 +715,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(3,2){17}.\\n{17}Choose the {21}Rotate palette{17} from the {20}Action palette list{17}\\nand set its direction to {21}\"S05\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6438,
    "offset": 13480
@@ -770,10 +770,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(3,2){17} to {19}(4,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6440,
    "offset": 14270
@@ -843,10 +843,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(4,2){17}.\\n{17}Choose the {21}BIG palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(P00) > (S07)\"{17}. This checks whether the range of\\nweapon 1 is greater than the distance to the enemy.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6442,
    "offset": 14731
@@ -898,10 +898,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {20}blue arrow{17} from {19}(4,2){17} to {19}(4,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6444,
    "offset": 15578
@@ -971,10 +971,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(4,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6446,
    "offset": 16039
@@ -1026,10 +1026,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(4,1){17} to {19}(5,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6448,
    "offset": 16821
@@ -1087,10 +1087,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(5,1){17}.\\n{17}Choose the {21}GO START palette{17} from the {20}Main palette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6450,
    "offset": 17282
@@ -1142,10 +1142,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(4,2){17} to {19}(4,3){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6452,
    "offset": 17969
@@ -1215,10 +1215,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(4,3){17}.\\n{17}Choose the {21}- (minus) palette{17} from the {20}Compute palette\\nlist{17} and set it to {16}\"(S05) - (S06): store the result in (P01)\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6454,
    "offset": 18430
@@ -1270,10 +1270,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(4,3){17} to {19}(3,3){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6456,
    "offset": 19397
@@ -1343,10 +1343,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(3,3){17}.\\n{17}Choose the {21}EQ palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(P01) and (12)  Are they the same?\"{17}\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6458,
    "offset": 19858
@@ -1398,10 +1398,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(3,3){17} to {19}(2,3){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6460,
    "offset": 20681
@@ -1471,10 +1471,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(2,3){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 6{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6462,
    "offset": 21142
@@ -1526,10 +1526,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(2,3){17} to {19}(2,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6464,
    "offset": 21924
@@ -1581,10 +1581,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {20}blue arrow{17} from {19}(3,3){17} to {19}(4,4){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6466,
    "offset": 22385
@@ -1654,10 +1654,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(4,4){17}.\\n{17}Choose the {21}- (minus) palette{17} from the {20}Compute palette\\nlist{17} and set it to {16}\"(S06) - (S05): store the result in (P02)\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6468,
    "offset": 22846
@@ -1709,10 +1709,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(4,4){17} to {19}(3,4){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6470,
    "offset": 23813
@@ -1782,10 +1782,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(3,4){17}.\\n{17}Choose the {21}EQ palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(P02) and (12)  Are they the same?\"{17}\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6472,
    "offset": 24274
@@ -1837,10 +1837,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(3,4){17} to {19}(2,3){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6474,
    "offset": 25097
@@ -1892,10 +1892,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {20}blue arrow{17} from {19}(3,4){17} to {19}(2,4){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6476,
    "offset": 25558
@@ -1953,10 +1953,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(2,4){17}.\\n{17}Choose the {21}GO 1 palette{17} from the {20}Main palette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6478,
    "offset": 26019
@@ -2026,10 +2026,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{20}That completes this logic. {22}Name the logic and save it to a\\nmemory card. Then assign it to a unit and watch how it\\nmoves. {17}The unit will face the enemy. While the enemy is\\nout of range, the unit will {16}keep going forward{17}. Once the\\nenemy is in range, your unit will {16}move right if the enemy is\\nfacing it{17} and {16}attack the enemy{17} otherwise.",
    "box": "TRA08:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 6480,
    "offset": 26674

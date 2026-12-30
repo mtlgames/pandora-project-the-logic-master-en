@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Cubicle, Self-Propelled Supply Unit\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}Supply Arm\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Weapon supply unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3571,
    "offset": 3575
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Bob's Box, Fixed Supply Unit\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}Supply Arm\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★★---\\n{22}Weapon supply unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3572,
    "offset": 3576
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Jagd Walker Plus, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Electric Field-Guided Linear Cannon\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Walker type for long-range sniping.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3605,
    "offset": 3609
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Yetminster Type B, Gliding Tank\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}Small ATM [Chili Pepper]\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}120mm Tank Gun\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range attack unit.\\nExcels at moving quickly.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3589,
    "offset": 3593
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Slane Pot, Fixed Supply Unit\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}Supply Arm\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★★---\\n{22}Weapon supply unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3572,
    "offset": 3576
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Spitter, Fixed Gun Mount\\n\\n{22}Fixed: weapons always usable\\n{16}Weapon 1: {19}20mm Assault Vulcan\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}0  {16}Logic difficulty: {21}★----\\n{22}Fixed unit for base defense.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3570,
    "offset": 3574
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Cyclops, Floating Weapon\\n\\n{22}Floating hover: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3591,
    "offset": 3595
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"Wicked Oni\" (official name: Terror Ogre F)\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}High Laser Cannon\\n{19}    Aim: sectors -6 to 1\\n{16}Weapon 2: {19}High Laser Cannon\\n{19}    Aim: sectors -1 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3636,
    "offset": 3640
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"The Omega\" (official name unknown)\\n{22}Floating hover: weapon 1 always usable,\\nweapon 2 must be readied\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}Plasma Glaive\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★★\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3650,
    "offset": 3654
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}\"The Alpha\" (official name unknown)\\n{22}Floating hover: weapon 1 always usable,\\nweapon 2 must be readied\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}Plasma Halberd\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★★\\n{22}Details unknown.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3651,
    "offset": 3655

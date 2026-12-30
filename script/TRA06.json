@@ -65,10 +65,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here you will use the page call palettes to build logic that\\nmakes the unit go forward, attack, turn around and\\nattack again, over and over. {22}Press the SELECT button\\nwhen you finish reading an explanation, and when you\\nfinish placing the specified palettes.\\n\\n{20}Now, let's begin!",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5602,
    "offset": 5648
@@ -84,10 +84,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "Note: Some of the logic you build in this Training Center\\ncannot be used by wheeled and tracked units, because\\nthey move differently.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5604,
    "offset": 7044
@@ -175,10 +175,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}B palette{17} from the {20}Main palette list{17}.\\n{17}The {21}B palette{17} is one of the page call palettes. It means\\n{16}\"the logic jumps to page B\"{17}.\\n{19}The logic moves on to page B here.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5606,
    "offset": 7576
@@ -230,10 +230,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,2){17} to {19}(1,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5608,
    "offset": 8810
@@ -303,10 +303,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Next, build the logic for turning around.\\nPut the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Rotate palette{17} from the {20}Action palette list{17}\\nand set its direction to {16}sector 6{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5610,
    "offset": 9271
@@ -358,10 +358,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(1,2){17} to {19}(2,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5612,
    "offset": 10214
@@ -431,10 +431,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(2,2){17}.\\n{17}Choose the {21}Rotate palette{17} from the {20}Action palette list{17}\\nand set its direction to {16}sector 6{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5614,
    "offset": 10675
@@ -486,10 +486,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(2,2){17} to {19}(3,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5616,
    "offset": 11457
@@ -583,10 +583,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}The unit must again {21}ready its weapon{17}, {21}attack{17} and {21}stow its\\nweapon{17} here, so use page B once more.\\nPut the cursor on {19}(3,2){17}.\\n{17}Choose the {21}B palette{17} from the {20}Main palette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5618,
    "offset": 11918
@@ -638,10 +638,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(3,2){17} to {19}(4,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5620,
    "offset": 12918
@@ -699,10 +699,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(4,2){17}.\\n{17}Choose the {21}GO START palette{17} from the {20}Main palette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5622,
    "offset": 13379
@@ -796,10 +796,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Now let's open {16}page B{17}.\\n{17}Choose the {20}\"Page\"{17} menu from the {20}LOGIC EDIT menu{17}, then\\nchoose {20}\"B\"{17}. The logic you have built so far disappears,\\nand {16}the tab at the top left changes to \"B\"{17}. Your earlier\\nlogic is still there on {16}page \"A\"{17}.\\n{22}When page B is chosen, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5624,
    "offset": 14066
@@ -869,10 +869,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Every page needs a {21}START palette{17}, so first put the\\ncursor on {19}(0,0){17} and choose the {21}START palette{17} from the\\n{20}Main palette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5626,
    "offset": 15300
@@ -924,10 +924,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,0){17} to {19}(0,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5628,
    "offset": 16163
@@ -985,10 +985,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}Ready Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5630,
    "offset": 16624
@@ -1040,10 +1040,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,1){17} to {19}(0,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5632,
    "offset": 17294
@@ -1101,10 +1101,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}Fire Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5634,
    "offset": 17755
@@ -1156,10 +1156,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,2){17} to {19}(0,3){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5636,
    "offset": 18425
@@ -1217,10 +1217,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,3){17}.\\n{17}Choose the {21}Stow Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5638,
    "offset": 18886
@@ -1272,10 +1272,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,3){17} to {19}(0,4){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5640,
    "offset": 19556
@@ -1381,10 +1381,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,4){17}.\\n{17}Choose the {21}EXIT palette{17} from the {20}Main palette list{17}.\\n\\n{17}The {21}EXIT palette{17} is always needed at the end of a page\\nthat is called. It means {16}\"this is the end of the page, and\\nthe logic returns to where it was called\"{17}.\\nHere the logic returns to the {16}B palette{17} on {16}page A{17} that\\ncalled this page.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5642,
    "offset": 20017
@@ -1466,10 +1466,10 @@
      17
     ]
    ],
-   "en": "",
+   "en": "{20}Your logic is now complete.\\n\\n{16}A label jump never returns to where it jumped from, but\\na page call does return to where it was called. So you can\\nput a series of actions on another page and use it again\\nand again.\\n\\n{22}Name the logic and save it to a memory card. Then assign\\nit to a unit and watch how it moves.\\n{17}The unit will repeat these actions: {16}go forward{17}, {16}attack{17},\\n{16}turn around{17}, {16}attack{17}.",
    "box": "TRA06:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5644,
    "offset": 21469

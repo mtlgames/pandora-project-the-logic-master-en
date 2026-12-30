@@ -198,10 +198,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No dock is registered for 1P.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19698,
    "offset": 19754
@@ -217,10 +217,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No dock is registered for 2P.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19700,
    "offset": 19909
@@ -236,10 +236,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "------START------",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19702,
    "offset": 20064
@@ -255,10 +255,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "------ END ------",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19704,
    "offset": 20194
@@ -274,10 +274,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to buy and sell battle\\nunits for the 1P dock.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19706,
    "offset": 20310
@@ -293,10 +293,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to buy and sell battle\\nunits for the 2P dock.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19708,
    "offset": 20538
@@ -312,10 +312,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to leave the shop.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19710,
    "offset": 20766
@@ -331,10 +331,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to view the dock.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19712,
    "offset": 20913
@@ -350,10 +350,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to sell a battle unit.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19714,
    "offset": 21060
@@ -369,10 +369,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to buy a battle unit.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19716,
    "offset": 21207
@@ -388,10 +388,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to go back to choosing\\na dock.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19718,
    "offset": 21354
@@ -407,10 +407,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose a battle unit to view.\\n▲▼◀▶ Choose\\n× Exit",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19720,
    "offset": 21509
@@ -426,10 +426,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose a battle unit to sell.\\n▲▼◀▶ Choose\\n○ Confirm\\n× Exit",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19722,
    "offset": 21751
@@ -445,10 +445,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to sell this\\nbattle unit?\\n○ Sell\\n× Cancel",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19724,
    "offset": 21998
@@ -464,10 +464,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Selling this battle unit would\\nleave you with none, so it\\ncannot be sold.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19726,
    "offset": 22215
@@ -483,10 +483,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Tidying up the dock.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19728,
    "offset": 22499
@@ -502,10 +502,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose a battle unit to buy.\\n▲▼ Choose\\n○ Confirm\\n× Exit",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19730,
    "offset": 22597
@@ -521,10 +521,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to view the battle\\nunit's status.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19732,
    "offset": 22830
@@ -540,10 +540,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to view the battle\\nunit's features.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19734,
    "offset": 23049
@@ -559,10 +559,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to buy this battle unit.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19736,
    "offset": 23244
@@ -578,10 +578,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to cancel buying this\\nbattle unit.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19738,
    "offset": 23407
@@ -597,10 +597,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The dock cannot hold any more\\nbattle units.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19740,
    "offset": 23618
@@ -616,10 +616,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "You do not have enough money\\nto buy this battle unit.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19742,
    "offset": 23821
@@ -635,10 +635,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to buy this\\nbattle unit?\\n○ Buy\\n× Cancel",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19744,
    "offset": 24032
@@ -654,10 +654,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "You have bought the battle unit.\\n\\nEnter a name to register the\\nbattle unit.",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19746,
    "offset": 24241
@@ -673,10 +673,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "○× Close status",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19748,
    "offset": 24551
@@ -692,10 +692,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "○× Close features",
    "box": "SC12:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 19750,
    "offset": 24642
@@ -711,10 +711,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Hopebeck",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24709,
    "offset": 25011
@@ -730,10 +730,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Panhead",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24711,
    "offset": 25061
@@ -749,10 +749,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bullhound",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24713,
    "offset": 25103
@@ -768,10 +768,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Scolder",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24715,
    "offset": 25153
@@ -787,10 +787,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Strider",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24717,
    "offset": 25195
@@ -806,10 +806,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Hi-Hat",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24719,
    "offset": 25245
@@ -825,10 +825,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Yetminster Type A",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24721,
    "offset": 25287
@@ -844,10 +844,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Gigantes",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24723,
    "offset": 25401
@@ -863,10 +863,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Pinleg",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24725,
    "offset": 25443
@@ -882,10 +882,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Urban Yeti",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24727,
    "offset": 25485
@@ -901,10 +901,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Yan's Spider",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24729,
    "offset": 25551
@@ -920,10 +920,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Jagd Walker",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24731,
    "offset": 25617
@@ -939,10 +939,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Kashtanti",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24733,
    "offset": 25683
@@ -958,10 +958,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Magic Mouse",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24735,
    "offset": 25741
@@ -977,10 +977,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Eira",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24737,
    "offset": 25799
@@ -996,10 +996,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Fluge",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24739,
    "offset": 25825
@@ -1015,10 +1015,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Toon Beetle",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24741,
    "offset": 25867
@@ -1034,10 +1034,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Estra",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24743,
    "offset": 25933
@@ -1053,10 +1053,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Goliath",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24745,
    "offset": 25967
@@ -1072,10 +1072,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Stinger",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24747,
    "offset": 26001
@@ -1091,10 +1091,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Ness Hopper",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24749,
    "offset": 26051
@@ -1110,10 +1110,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Catfish",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24751,
    "offset": 26101
@@ -1129,10 +1129,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Toxic Cancer",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24753,
    "offset": 26175
@@ -1148,10 +1148,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Corsac",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24755,
    "offset": 26257
@@ -1167,10 +1167,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Sledgehammer",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24757,
    "offset": 26299
@@ -1186,10 +1186,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Crawfish",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24759,
    "offset": 26357
@@ -1205,10 +1205,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Leeds",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24761,
    "offset": 26423
@@ -1224,10 +1224,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Arachnes",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24763,
    "offset": 26449
@@ -1243,10 +1243,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Anteater",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24765,
    "offset": 26491
@@ -1262,10 +1262,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Worker",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24767,
    "offset": 26549
@@ -1281,10 +1281,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Raptor",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24769,
    "offset": 26583
@@ -1300,10 +1300,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Kurzi",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24771,
    "offset": 26617
@@ -1319,10 +1319,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Drum Walker",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24773,
    "offset": 26651
@@ -1338,10 +1338,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Duckman",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24775,
    "offset": 26717
@@ -1357,10 +1357,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Red Moth",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24777,
    "offset": 26759
@@ -1376,10 +1376,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Demoniac One",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24779,
    "offset": 26801
@@ -1395,10 +1395,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Dull Ox",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24781,
    "offset": 26875
@@ -1414,10 +1414,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Frankie",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24783,
    "offset": 26925
@@ -1433,10 +1433,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Spinner",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24785,
    "offset": 26967
@@ -1452,10 +1452,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Smiley",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24787,
    "offset": 27001
@@ -1471,10 +1471,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Zapper",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24789,
    "offset": 27043
@@ -1490,10 +1490,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Uncle Tom",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24791,
    "offset": 27077
@@ -1509,10 +1509,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Raijin",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24793,
    "offset": 27127
@@ -1528,10 +1528,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Fujin",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24795,
    "offset": 27161
@@ -1547,10 +1547,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Raccoon",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24797,
    "offset": 27195
@@ -1566,10 +1566,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Ainasta",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24799,
    "offset": 27229
@@ -1585,10 +1585,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Vespa",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24801,
    "offset": 27271
@@ -1604,10 +1604,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Lunchbox",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24803,
    "offset": 27297
@@ -1623,10 +1623,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bowling Walker",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24805,
    "offset": 27355
@@ -1642,10 +1642,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Basilisk",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24807,
    "offset": 27437
@@ -1661,10 +1661,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bay Keeper",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24809,
    "offset": 27479
@@ -1680,10 +1680,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Centaur",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24811,
    "offset": 27529
@@ -1699,10 +1699,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Speed Ax",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24813,
    "offset": 27571
@@ -1718,10 +1718,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Peewee",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24815,
    "offset": 27637
@@ -1737,10 +1737,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Brutus",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24817,
    "offset": 27679
@@ -1756,10 +1756,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Jagd Bear",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24819,
    "offset": 27721
@@ -1775,10 +1775,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Mattock Head",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24821,
    "offset": 27763
@@ -1794,10 +1794,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Martian",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24823,
    "offset": 27821
@@ -1813,10 +1813,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Dragonfly",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24825,
    "offset": 27863
@@ -1832,10 +1832,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Terror Ogre A",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24827,
    "offset": 27921
@@ -1851,10 +1851,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Terror Ogre B",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24829,
    "offset": 27979
@@ -1870,10 +1870,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Terror Ogre C",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24831,
    "offset": 28037
@@ -1889,10 +1889,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Uig",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24833,
    "offset": 28095
@@ -1908,10 +1908,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Tiny Walker",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24835,
    "offset": 28129
@@ -1927,10 +1927,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bioweapon Matter B7",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24837,
    "offset": 28203
@@ -1946,10 +1946,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Nevis",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24839,
    "offset": 28333
@@ -1965,10 +1965,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Laxey First",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24841,
    "offset": 28367
@@ -1984,10 +1984,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bowness",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24843,
    "offset": 28449
@@ -2003,10 +2003,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Black Goat",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24845,
    "offset": 28483
@@ -2022,10 +2022,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Oak",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24847,
    "offset": 28541
@@ -2041,10 +2041,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Totem Bird",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24849,
    "offset": 28567
@@ -2060,10 +2060,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Little Barney",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24851,
    "offset": 28625
@@ -2079,10 +2079,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Nyarlathotep",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24853,
    "offset": 28683
@@ -2098,10 +2098,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Sturm Walker",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24855,
    "offset": 28757
@@ -2117,10 +2117,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Kui",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24857,
    "offset": 28839
@@ -2136,10 +2136,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Penzance",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24859,
    "offset": 28857
@@ -2155,10 +2155,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Eggman",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24861,
    "offset": 28899
@@ -2174,10 +2174,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Pit Jumper",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24863,
    "offset": 28941
@@ -2193,10 +2193,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Hexham",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24865,
    "offset": 29007
@@ -2212,10 +2212,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Iris",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24867,
    "offset": 29041
@@ -2231,10 +2231,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Tayside",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24869,
    "offset": 29075
@@ -2250,10 +2250,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bannockburn",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24871,
    "offset": 29117
@@ -2269,10 +2269,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Ambleside",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24873,
    "offset": 29175
@@ -2288,10 +2288,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Owl Seeker",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24875,
    "offset": 29233
@@ -2307,10 +2307,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Axinos",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24877,
    "offset": 29291
@@ -2326,10 +2326,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Pilgrim",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24879,
    "offset": 29333
@@ -2345,10 +2345,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Painwheel",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24881,
    "offset": 29375
@@ -2364,10 +2364,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Stirling",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24883,
    "offset": 29433
@@ -2383,10 +2383,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Pitlochry",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24885,
    "offset": 29483
@@ -2402,10 +2402,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Orkney",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24887,
    "offset": 29541
@@ -2421,10 +2421,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Carlisle",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24889,
    "offset": 29583
@@ -2440,10 +2440,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Mallaig",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24891,
    "offset": 29625
@@ -2459,10 +2459,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Douglas Boy",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24893,
    "offset": 29659
@@ -2478,10 +2478,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Chianti",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24895,
    "offset": 29717
@@ -2497,10 +2497,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Soros",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24897,
    "offset": 29759
@@ -2516,10 +2516,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Walrus",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24899,
    "offset": 29785
@@ -2535,10 +2535,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Froggy",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24901,
    "offset": 29827
@@ -2554,10 +2554,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Lightning Javelin",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24903,
    "offset": 29869
@@ -2573,10 +2573,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bournemouth",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24905,
    "offset": 29959
@@ -2592,10 +2592,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Krishna",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24907,
    "offset": 30001
@@ -2611,10 +2611,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bioweapon Matter D9",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24909,
    "offset": 30043
@@ -2630,10 +2630,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Aberdeen",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24911,
    "offset": 30173
@@ -2649,10 +2649,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Exeter",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24913,
    "offset": 30223
@@ -2668,10 +2668,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Maxi",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24915,
    "offset": 30273
@@ -2687,10 +2687,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Galan",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24917,
    "offset": 30299
@@ -2706,10 +2706,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Graham",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24919,
    "offset": 30333
@@ -2725,10 +2725,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bangor",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24921,
    "offset": 30367
@@ -2744,10 +2744,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Lomond",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24923,
    "offset": 30409
@@ -2763,10 +2763,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Lomond 2",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24925,
    "offset": 30451
@@ -2782,10 +2782,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "High Gigantes",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24927,
    "offset": 30501
@@ -2801,10 +2801,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Duckman Prototype",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24929,
    "offset": 30567
@@ -2820,10 +2820,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Arachnes Easy",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24931,
    "offset": 30665
@@ -2839,10 +2839,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Laxey Second",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24933,
    "offset": 30747
@@ -2858,10 +2858,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Uig 2",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24935,
    "offset": 30821
@@ -2877,10 +2877,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bigfoot",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24937,
    "offset": 30863
@@ -2896,10 +2896,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Avon",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24939,
    "offset": 30913
@@ -2915,10 +2915,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Hebrides",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24941,
    "offset": 30947
@@ -2934,10 +2934,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Krishna Prototype",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24943,
    "offset": 31005
@@ -2953,10 +2953,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Pitlochry 2",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24945,
    "offset": 31103
@@ -2972,10 +2972,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Cornwall",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24947,
    "offset": 31169
@@ -2991,10 +2991,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Advanced Barney",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24949,
    "offset": 31227
@@ -3010,10 +3010,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Alligator",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24951,
    "offset": 31309
@@ -3029,10 +3029,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Manx Cat",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24953,
    "offset": 31359
@@ -3048,10 +3048,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bangor 2",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24955,
    "offset": 31425
@@ -3067,10 +3067,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Masker",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24957,
    "offset": 31475
@@ -3086,10 +3086,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Senzan",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24959,
    "offset": 31509
@@ -3105,10 +3105,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Loden",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24961,
    "offset": 31543
@@ -3124,10 +3124,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Quontino",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24963,
    "offset": 31577
@@ -3143,10 +3143,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bioweapon Matter J4",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24965,
    "offset": 31635
@@ -3162,10 +3162,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Unsui",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24967,
    "offset": 31765
@@ -3181,10 +3181,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Blind Walker",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24969,
    "offset": 31799
@@ -3200,10 +3200,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Yuzuruha",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24971,
    "offset": 31881
@@ -3219,10 +3219,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Leohound Gunner",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24973,
    "offset": 31915
@@ -3238,10 +3238,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Leohound Bomber",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24975,
    "offset": 32005
@@ -3257,10 +3257,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Hedgehog",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24977,
    "offset": 32087
@@ -3276,10 +3276,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Beehive",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24979,
    "offset": 32137
@@ -3295,10 +3295,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Woodpecker",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24981,
    "offset": 32179
@@ -3314,10 +3314,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Garm",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24983,
    "offset": 32237
@@ -3333,10 +3333,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Big Nose",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24985,
    "offset": 32263
@@ -3352,10 +3352,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Panhead Sniper",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24987,
    "offset": 32313
@@ -3371,10 +3371,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Cubicle",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24989,
    "offset": 32403
@@ -3390,10 +3390,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Bob's Box",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24991,
    "offset": 32453
@@ -3409,10 +3409,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Jagd Walker Plus",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24993,
    "offset": 32511
@@ -3428,10 +3428,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Yetminster Type B",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24995,
    "offset": 32609
@@ -3447,10 +3447,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Slane Pot",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24997,
    "offset": 32723
@@ -3466,10 +3466,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Spitter",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 24999,
    "offset": 32781
@@ -3485,10 +3485,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Cyclops",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25001,
    "offset": 32823
@@ -3504,10 +3504,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Terror Ogre F",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25003,
    "offset": 32873
@@ -3523,10 +3523,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The Omega",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25005,
    "offset": 32931
@@ -3542,10 +3542,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The Alpha",
    "box": "SC12:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25007,
    "offset": 32973

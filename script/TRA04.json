@@ -65,10 +65,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we explain which palettes to use, and how to combine\\nthem, to build logic that moves, attacks and changes its\\nactions depending on conditions.\\n{22}Press the SELECT button when you finish reading an\\nexplanation, and when you finish placing the specified\\npalettes.\\n\\n{20}Now, let's begin!",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5477,
    "offset": 5521
@@ -84,10 +84,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "Note: Some of the logic you build in this Training Center\\ncannot be used by wheeled and tracked units, because\\nthey move differently.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5479,
    "offset": 7143
@@ -115,10 +115,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{20}STEP 5: Find the distance to an enemy\\n\\n{17}In STEP 4 your unit could face the enemy and attack, but\\nthe enemy was too far away to hit. Here you will build logic\\nthat acts differently depending on the distance to the\\nenemy.\\n{22}Press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5481,
    "offset": 7675
@@ -236,10 +236,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}NE palette{17} from the {20}Search palette list{17} and\\nset it to {16}\"(1) = N: search for the Nth nearest enemy\"{17}.\\nNow {16}all kinds of data on the enemy you found{17} are in the\\n{16}search memory{17}.\\nThe direction to the enemy is in the memory called {16}\"S05\"{17},\\nand the distance to it is in {16}\"S07\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5483,
    "offset": 8619
@@ -291,10 +291,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,1){17} to {19}(0,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5485,
    "offset": 10014
@@ -358,10 +358,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}Rotate palette{17} from the {20}Action palette list{17}\\nand set its direction to {21}\"S05\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5487,
    "offset": 10475
@@ -413,10 +413,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,2){17} to {19}(1,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5489,
    "offset": 11265
@@ -510,10 +510,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Next, let's check whether the distance to the enemy\\n{16}(S07){17} is greater than {16}100{17}.\\nPut the cursor on {19}(1,1){17}.\\n{17}Choose the {21}BIG palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(S07) > (100)\"{17}. This checks whether S07 is greater\\nthan 100.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5491,
    "offset": 11726
@@ -589,10 +589,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}When {16}\"S07\"{17} is greater than {16}\"100\"{17}, the unit will go forward.\\n{17}Set a {19}red arrow{17} from {19}(1,1){17} to {19}(2,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5493,
    "offset": 12863
@@ -662,10 +662,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(2,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5495,
    "offset": 13582
@@ -717,10 +717,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(2,1){17} to {19}(3,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5497,
    "offset": 14364
@@ -778,10 +778,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(3,1){17}.\\n{17}Choose the {21}GO START palette{17} from the {20}Main palette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5499,
    "offset": 14825
@@ -857,10 +857,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}When {16}\"S07\"{17} is not greater than {16}\"100\"{17}, the enemy is close\\nenough, so the unit will attack.\\n{17}Set a {20}blue arrow{17} from {19}(1,1){17} to {19}(1,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5501,
    "offset": 15512
@@ -918,10 +918,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Ready Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5503,
    "offset": 16351
@@ -973,10 +973,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(1,2){17} to {19}(2,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5505,
    "offset": 17021
@@ -1034,10 +1034,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(2,2){17}.\\n{17}Choose the {21}Fire Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5507,
    "offset": 17482
@@ -1089,10 +1089,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(2,2){17} to {19}(3,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5509,
    "offset": 18152
@@ -1150,10 +1150,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(3,2){17}.\\n{17}Choose the {21}Stow Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5511,
    "offset": 18613
@@ -1205,10 +1205,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(3,2){17} to {19}(4,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5513,
    "offset": 19283
@@ -1266,10 +1266,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(4,2){17}.\\n{17}Choose the {21}GO START palette{17} from the {20}Main palette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5515,
    "offset": 19744
@@ -1369,10 +1369,10 @@
      17
     ]
    ],
-   "en": "",
+   "en": "{20}Your logic is now complete.\\n\\n{17}From the {21}BIG palette{17}, the path splits in two: a {19}red arrow{17}\\nand a {20}blue arrow{17}. The logic now branches on a condition: it\\nfollows the {19}red arrow for \"yes\"{17} and the {20}blue arrow for\\n\"no\"{17}.\\n{16}Condition palettes have a red frame, so there is always a\\nbranch from a palette with a red frame.\\n\\n{20}That completes this logic. {22}Name the logic and save it to a\\nmemory card.\\n{17}The unit will approach the enemy and attack once it is\\nclose enough.",
    "box": "TRA04:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5517,
    "offset": 20431

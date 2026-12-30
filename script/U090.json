@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Carlisle, Unmanned Light Armored Car\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}Small ATM [Chili Pepper]\\n{19}    Fixed aim\\n{16}Gears: {21}3  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range attack vehicle.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3570,
    "offset": 3574
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Mallaig, Self-Propelled Gun Platform\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}90mm Low-Recoil Tank Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★---\\n{22}Mid-range attack vehicle built for firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3569,
    "offset": 3573
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Douglas Boy, Mobile Weapon\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}20mm Machine Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Vehicle for hit-and-run attacks and skirmish.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3580,
    "offset": 3584
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Chianti, Self-Propelled Light Missile Platform\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}Small ATM [Hummingbird II]\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★---\\n{22}Mid-range attack unit.\\nLow machine performance.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3586,
    "offset": 3590
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Soros, Mobile Weapon\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Skirmish vehicle.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3576,
    "offset": 3580
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Walrus, Self-Propelled Tank\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Aim: sectors -12 to 0\\n{16}Weapon 2: {19}12.5mm Machine Gun\\n{19}    Aim: sectors 0 to 12\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range support unit built for defense.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3570,
    "offset": 3574
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Froggy, Gliding Gun Mount\\n\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}For hit-and-run attacks.\\nCheap but underpowered.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3570,
    "offset": 3574
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Lightning Javelin, Gliding Shock Platform\\n\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}High-Voltage Stun Needle\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Close-range assault unit.\\nExcels at moving quickly.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3576,
    "offset": 3580
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Bournemouth, Self-Propelled Tank\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}Electric Field-Guided Linear Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★----\\n{22}For long-range attacks.\\nA tank unit built for firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3570,
    "offset": 3574
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Krishna, Gliding Weapon\\n\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: sectors -12 to 0\\n{16}Weapon 2: {19}Laser Pile Gun\\n{19}    Aim: sectors 0 to 12\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range attack unit built for speed.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3590,
    "offset": 3594

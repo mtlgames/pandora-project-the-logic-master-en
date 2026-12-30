@@ -33,14 +33,18 @@
 | `STR/MOVIE000.STR` | 1 | 1,720 frames, 114.7 s instrumental music + SFX (no voiceover). All UI/titles/signs are English; 6 staff cards already print English roles & romanized names right beneath stylized kanji. Keep untouched. |
 
 ## Tile/texture-drawn Japanese elements (survey table)
-Because almost all UI graphics in *Pandora Project* were originally drawn in English, **zero** menus, banners, title logos, or battle HUD graphics require English redrawing. The only Japanese tile assets on the disc are the font sheets and the optional kana input tabs of the name-entry screen:
+Because almost all UI graphics in *Pandora Project* were originally drawn in English, **zero** menus, banners, title logos, or battle HUD graphics require English redrawing. The only Japanese tile assets on the disc are the font sheets, and on the name-entry screen the kana input tabs and two punctuation keys:
 
 | # | Screen / Use | Asset | Size / fmt | Japanese content | Plan / Status |
 |---|---|---|---|---|---|
 | 1 | Global text font 1 | `BIN/B01.NXT[1]` | 256×256 4bpp | Hiragana, katakana, ASCII, symbols, icons, small 8×8 & 4×8 fonts (`y=208..255` free) | **Font edit (Phase 5):** add proportional English glyphs (using free space or `B01[3]`) while preserving existing cells |
 | 2 | Global text font 2 | `BIN/B01.NXT[3]` | 256×256 4bpp | 441 kanji cells (12×12) | **Font edit (Phase 5):** free canvas for English glyphs once JP text is replaced |
-| 3 | Name entry — Hiragana keyboard | `BIN/B00.NXT[13]` | 176×112 4bpp | Hiragana input grid (optional tab beside existing `A-Z` `[11]`, `a-z` `[12]`, `0-9` `[17]`) | **Keep Japanese input tab** (or disable/default to `A-Z` in `SC06.DAT`; confirm in Phase 5/6) |
-| 4 | Name entry — Katakana keyboard | `BIN/B00.NXT[14]` | 176×112 4bpp | Katakana input grid (optional tab beside `A-Z`/`a-z`/`0-9`) | **Keep Japanese input tab** (same as #3) |
-| 5 | Name entry — Tab bar | `BIN/B00.NXT[16]` | 48×152 4bpp | Tab icons `A`, `a`, `ア`, `あ`, `0`, `♥`, `OK` | **Keep** (`ア`/`あ` select tabs #3/#4); verify default tab is `A` in `SC06.DAT` |
+| 3 | Name entry, hiragana keyboard | `BIN/B00.NXT[13]` | 176×112 4bpp | Hiragana input grid | **Removed from the screen** (D10): `tools/name_entry.py` drops the tab that opens it. The asset stays on the disc and is never drawn |
+| 4 | Name entry, katakana keyboard | `BIN/B00.NXT[14]` | 176×112 4bpp | Katakana input grid | **Removed from the screen**, as #3 |
+| 5 | Name entry, tab bar | `BIN/B00.NXT[16]` | 48×140 4bpp | Tabs `ア` and `あ` beside `A`, `a`, `0`, `♥`, `OK` | **Removed from the screen**: the menu has five tabs, A, a, 0, ♥ and OK |
+| 6 | Name entry, symbol keys | `BIN/B00.NXT[15]` | 176×64 4bpp | Keys `、` and `。` | **Redrawn** as `,` and `'` (`name_entry.patch_keys`) |
+
+Proof of rows 3 to 6: `python -X utf8 tools/name_entry.py` builds a test disc and shoots the menu, all four
+keyboards and both ends of the cursor from a cold boot (`work/qa/name_entry/`).
 
 > Note: Confirm during the Phase 5 marker-build tour across all screens (reached via the Phase 2 debug tool) that no other Japanese graphic appears at runtime.

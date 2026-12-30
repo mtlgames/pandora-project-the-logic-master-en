@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Hopebeck, Multi-Leg Weapon\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}20mm Assault Vulcan\\n{19}    Fixed aim\\n{16}Weapon 2: {19}20mm Assault Vulcan\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★----\\n{22}For mid-range support. Excels at moving\\nsideways and rotating quickly.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3619,
    "offset": 3623
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Panhead, Walking Weapon\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}20mm AP Assault Vulcan\\n{19}    Aim: sectors -3 to 2\\n{16}Weapon 2: {19}20mm AP Assault Vulcan\\n{19}    Aim: sectors -2 to 3\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}For mid-range support.\\nExcels at moving sideways and backward.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3562,
    "offset": 3566
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Bullhound, Gliding Gun Platform\\n\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}90mm Rapid-Fire Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}90mm Rapid-Fire Gun\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}For mid-range attack and skirmish. High speed.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3631,
    "offset": 3635
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Scolder, Light Missile Tank\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}Small ATM [Chili Pepper]\\n{19}    Aim: sectors -12 to 0\\n{16}Weapon 2: {19}Small ATM [Chili Pepper]\\n{19}    Aim: sectors 0 to 12\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range attack unit.\\nUnderpowered but cheap.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3562,
    "offset": 3566
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Strider, Unmanned Armored Car\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}30mm Forced-Cooling Minigun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range skirmish and hit-and-run unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3673,
    "offset": 3677
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Hi-Hat, Multi-Leg Laser Platform\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}Pluto Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}For mid-range support.\\nExcels at rotating its weapon quickly.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3618,
    "offset": 3622
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Yetminster Type A, Gliding Tank\\n{22}Gliding hover: weapons always usable\\n{16}Weapon 1: {19}20mm Assault Vulcan\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}120mm Tank Gun\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range attack unit.\\nExcels at moving quickly.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3589,
    "offset": 3593
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Gigantes, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Grenade Launcher\\n{19}    Aim: sectors -4 to 2\\n{16}Weapon 2: {19}Grenade Launcher\\n{19}    Aim: sectors -2 to 4\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range attack and assault unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3638,
    "offset": 3642
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Pinleg, Multi-Leg Gun Mount\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}20mm Forced-Cooling Minigun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Mid-range support unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3610,
    "offset": 3614
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Urban Yeti, Walking Weapon\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}20mm AP Assault Vulcan\\n{19}    Aim: sectors -5 to 2\\n{16}Weapon 2: {19}Small ATM [Maxwell]\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range attack unit.\\nA very well-balanced machine.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3649,
    "offset": 3653

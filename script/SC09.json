@@ -68,10 +68,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Choose the battle logic.\\n▲▼ Choose\\n○ Confirm\\n× Cancel",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9105,
    "offset": 9151
@@ -87,10 +87,10 @@
      17
     ]
    ],
-   "en": "",
+   "en": "-START-",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9107,
    "offset": 9386
@@ -106,10 +106,10 @@
      17
     ]
    ],
-   "en": "",
+   "en": "--END--",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9109,
    "offset": 9444
@@ -125,10 +125,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Accessing the memory card.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9111,
    "offset": 9502
@@ -144,10 +144,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "This memory card has no\\nbattle logic.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9113,
    "offset": 9657
@@ -163,10 +163,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "There is a problem with the\\nmemory card.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9115,
    "offset": 9860
@@ -182,10 +182,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No memory card is inserted.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9117,
    "offset": 9999
@@ -201,10 +201,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The inserted memory card is\\nnot formatted.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9119,
    "offset": 10162
@@ -220,10 +220,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card has no\\nfree blocks.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9121,
    "offset": 10406
@@ -239,10 +239,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card could not\\nbe opened.\\n\\nThis is super dangerous!!",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9123,
    "offset": 10593
@@ -258,10 +258,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card could not be\\nwritten to.\\n\\nThis is super dangerous!!",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9125,
    "offset": 10862
@@ -277,10 +277,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Writing the battle logic to the\\nmemory card.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9127,
    "offset": 11131
@@ -296,10 +296,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Loading the battle logic from\\nthe memory card.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9129,
    "offset": 11334
@@ -315,10 +315,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to delete this\\nbattle logic?\\n○ Delete\\n× Cancel",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9131,
    "offset": 11545
@@ -334,10 +334,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Deleting the battle logic.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9133,
    "offset": 11778
@@ -353,10 +353,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The same battle logic already\\nexists, so it cannot be written.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9135,
    "offset": 11901
@@ -372,10 +372,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card could not\\nbe read.\\n\\nThis is super dangerous!!",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9137,
    "offset": 12120
@@ -391,10 +391,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The same battle logic is already\\nhere, so it cannot be loaded.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9139,
    "offset": 12397
@@ -410,10 +410,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The battle logic names are\\ndifferent. Do you want to\\noverwrite the saved one?\\n○ Overwrite\\n× Cancel",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9141,
    "offset": 12584
@@ -429,10 +429,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "This memory card is not\\nformatted. Do you want to\\nformat it?\\n\\n○ Format\\n× Do not format",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9143,
    "offset": 12865
@@ -448,10 +448,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Formatting the memory card.\\n\\nDo not remove the memory card.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9145,
    "offset": 13260
@@ -467,10 +467,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The memory card could not\\nbe formatted.",
    "box": "SC09:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 9147,
    "offset": 13570

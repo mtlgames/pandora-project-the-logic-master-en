@@ -65,10 +65,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we explain which palettes to use, and how to combine\\nthem, to build logic that moves, attacks and changes its\\nactions depending on conditions.\\n{22}Press the SELECT button when you finish reading an\\nexplanation, and when you finish placing the specified\\npalettes.\\n\\n{20}Now, let's begin!",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5188,
    "offset": 5220
@@ -84,10 +84,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "Note: Some of the logic you build in this Training Center\\ncannot be used by wheeled and tracked units, because\\nthey move differently.\\n\\nPress the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5190,
    "offset": 6826
@@ -133,10 +133,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{20}STEP 1: Walk (Move palette)\\n\\n{17}Let us look at the {21}Move palette{17}. The {21}Move palette{17} moves\\nthe unit toward the sector you set.\\n\\n{22}Press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5192,
    "offset": 7488
@@ -242,10 +242,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}First, put the cursor on {19}(0,0){17} and choose the {21}START\\npalette{17} from the {20}Main palette list{17}.\\n{17}The {21}START palette{17} marks where the logic begins, and\\n{16}every page must have one{17}.\\nThe {21}START palette{17} on {16}page A{17} is also where the logic itself\\nstarts running.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5194,
    "offset": 8160
@@ -297,10 +297,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,0){17} to {19}(0,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5196,
    "offset": 9514
@@ -370,10 +370,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5198,
    "offset": 9975
@@ -425,10 +425,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,1){17} to {19}(0,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5200,
    "offset": 10757
@@ -498,10 +498,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 18{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5202,
    "offset": 11218
@@ -553,10 +553,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,2){17} to {19}(1,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5204,
    "offset": 12008
@@ -626,10 +626,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 6{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5206,
    "offset": 12469
@@ -681,10 +681,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(1,2){17} to {19}(0,3){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5208,
    "offset": 13251
@@ -754,10 +754,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,3){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 12{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5210,
    "offset": 13704
@@ -809,10 +809,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Set a {19}red arrow{17} from {19}(0,3){17} to {19}(0,4){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5212,
    "offset": 14494
@@ -894,10 +894,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{17}Put the cursor on {19}(0,4){17}.\\n{17}Choose the {21}GO START palette{17} from the {20}Main palette list{17}.\\n{17}The {21}GO START palette{17} means {16}\"the logic jumps to the\\nSTART palette\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5214,
    "offset": 14955
@@ -973,10 +973,10 @@
      17
     ]
    ],
-   "en": "",
+   "en": "{20}Your logic is now complete.\\n{22}Name the logic and save it to a memory card. Then assign\\nit to a unit and watch how it moves.\\n{17}The unit will repeat these actions: {16}go forward{17}, {16}move left{17},\\n{16}move right{17}, {16}go backward{17}.",
    "box": "TRA00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 5216,
    "offset": 16038

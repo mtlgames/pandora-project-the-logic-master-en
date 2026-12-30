@@ -127,10 +127,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}Set palette\\n\\n{16}Stores a value in a memory.\\n\\n{22}1: Value or memory to copy from\\n2: Memory to store it in\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4236,
    "offset": 4306
@@ -170,10 +170,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}EQ palette\\n\\n{16}Checks if two values are\\nthe same.\\n\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\n1 and 2 are the same.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4238,
    "offset": 4780
@@ -213,10 +213,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}NOT palette\\n\\n{16}Checks if two values\\nare different.\\n\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\n1 and 2 are different.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4240,
    "offset": 5424
@@ -256,10 +256,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}BIG palette\\n\\n{16}Checks if a value is greater.\\n\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\n1 is greater than 2.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4242,
    "offset": 6076
@@ -299,10 +299,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}SML palette\\n\\n{16}Checks if a value is smaller.\\n\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\n1 is smaller than 2.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4244,
    "offset": 6737
@@ -342,10 +342,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}BEQ palette\\n\\n{16}Checks if a value is greater\\nthan or equal to another.\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\n1 is greater than or equal to 2.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4246,
    "offset": 7398
@@ -385,10 +385,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}SEQ palette\\n\\n{16}Checks if a value is smaller than\\nor equal to another.\\n{22}1: Value or memory to check\\n2: Value or memory to check\\n\\n{16}Branches along the red arrow if\\n1 is smaller than or equal to 2.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4248,
    "offset": 8123
@@ -416,10 +416,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}NOP palette\\n\\n{16}Does nothing.\\n\\n{20}CPU cost: 8",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4250,
    "offset": 8840
@@ -447,10 +447,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}START palette\\n\\n{16}The start label of a page.\\n\\nThe start label of page A is\\nalso where the battle logic\\nitself starts.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4252,
    "offset": 9070
@@ -478,10 +478,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}GO START palette\\n\\n{16}Jumps to the start label.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4254,
    "offset": 9632
@@ -509,10 +509,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}A palette\\n\\n{16}Calls page A.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4256,
    "offset": 9968
@@ -540,10 +540,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}B palette\\n\\n{16}Calls page B.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4258,
    "offset": 10222
@@ -571,10 +571,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}C palette\\n\\n{16}Calls page C.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4260,
    "offset": 10476
@@ -602,10 +602,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}D palette\\n\\n{16}Calls page D.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4262,
    "offset": 10730
@@ -633,10 +633,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}EXIT palette\\n\\n{16}Ends the current page and\\nreturns to the page that\\ncalled it.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4264,
    "offset": 10984
@@ -664,10 +664,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}1 palette\\n\\n{16}This is jump label 1.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4266,
    "offset": 11392
@@ -695,10 +695,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}2 palette\\n\\n{16}This is jump label 2.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4268,
    "offset": 11638
@@ -726,10 +726,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}3 palette\\n\\n{16}This is jump label 3.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4270,
    "offset": 11884
@@ -757,10 +757,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}4 palette\\n\\n{16}This is jump label 4.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4272,
    "offset": 12130
@@ -788,10 +788,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}5 palette\\n\\n{16}This is jump label 5.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4274,
    "offset": 12376
@@ -819,10 +819,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}6 palette\\n\\n{16}This is jump label 6.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4276,
    "offset": 12622
@@ -850,10 +850,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}7 palette\\n\\n{16}This is jump label 7.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4278,
    "offset": 12868
@@ -881,10 +881,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}8 palette\\n\\n{16}This is jump label 8.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4280,
    "offset": 13114
@@ -912,10 +912,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}GO 1 palette\\n\\n{16}Jumps to label 1.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4282,
    "offset": 13360
@@ -943,10 +943,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}GO 2 palette\\n\\n{16}Jumps to label 2.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4284,
    "offset": 13664
@@ -974,10 +974,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}GO 3 palette\\n\\n{16}Jumps to label 3.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4286,
    "offset": 13968
@@ -1005,10 +1005,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}GO 4 palette\\n\\n{16}Jumps to label 4.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4288,
    "offset": 14272
@@ -1036,10 +1036,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}GO 5 palette\\n\\n{16}Jumps to label 5.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4290,
    "offset": 14576
@@ -1067,10 +1067,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}GO 6 palette\\n\\n{16}Jumps to label 6.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4292,
    "offset": 14880
@@ -1098,10 +1098,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}GO 7 palette\\n\\n{16}Jumps to label 7.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4294,
    "offset": 15184
@@ -1129,10 +1129,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}GO 8 palette\\n\\n{16}Jumps to label 8.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4296,
    "offset": 15488
@@ -1166,10 +1166,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}Index GO palette\\n\\n{16}Jumps to the label whose\\nnumber is stored in a memory.\\n\\n{22}1: Label number to jump to, or\\nthe memory holding it\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4298,
    "offset": 15792
@@ -1203,10 +1203,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}EQW palette\\n\\n{16}Waits until the two are equal.\\n\\n{22}1: Memory to wait on\\n2: Value or memory to wait for\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4300,
    "offset": 16386
@@ -1240,10 +1240,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}NOW palette\\n\\n{16}Waits until the two are no\\nlonger equal.\\n\\n{22}1: Memory to wait on\\n2: Value or memory to compare\\n\\n{20}CPU cost: 1",
    "box": "SC20:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 4302,
    "offset": 16803
@@ -1283,10 +1283,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}+ palette\\n\\n{16}Adds.\\n\\n{22}1: Value or memory to add to\\n2: Memory for the result\\n3: Value or memory to add\\n\\n{16}Adds value 3 to value 1 and\\nstores the result in memory 2.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 17237,
    "offset": 17255
@@ -1326,10 +1326,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}- palette\\n\\n{16}Subtracts.\\n\\n{22}1: Value or memory to reduce\\n2: Memory for the result\\n3: Value or memory to subtract\\n\\n{16}Subtracts value 3 from value 1\\nand stores the result in\\nmemory 2.\\n{20}CPU cost: 1",
    "box": "SC20:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 17239,
    "offset": 17908
@@ -1369,10 +1369,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}X palette\\n\\n{16}Multiplies.\\n\\n{22}1: Value or memory to multiply\\n2: Memory for the result\\n3: Value or memory to\\nmultiply by\\n\\n{16}Multiplies value 1 by value 3 and\\nstores the result in memory 2.\\n{20}CPU cost: 1",
    "box": "SC20:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 17241,
    "offset": 18553
@@ -1412,10 +1412,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}/ palette\\n\\n{16}Divides.\\n\\n{22}1: Value or memory to divide\\n2: Memory for the result\\n3: Value or memory to divide by\\n\\n{16}Divides value 1 by value 3 and\\nstores the result in memory 2.\\n{20}CPU cost: 1",
    "box": "SC20:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 17243,
    "offset": 19206
@@ -1455,10 +1455,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}Remainder palette\\n\\n{16}Finds the remainder.\\n{22}1: Value or memory to divide\\n2: Memory for the result\\n3: Value or memory to divide by\\n\\n{16}Divides value 1 by value 3 and\\nstores the remainder in\\nmemory 2.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 17245,
    "offset": 19843
@@ -1486,10 +1486,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}+1 palette\\n\\n{16}Adds 1 to the chosen memory.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 17247,
    "offset": 20496
@@ -1517,10 +1517,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}-1 palette\\n\\n{16}Subtracts 1 from the\\nchosen memory.\\n\\n{20}CPU cost: 1",
    "box": "SC20:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 17249,
    "offset": 20758
@@ -1560,10 +1560,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}Percent palette\\n\\n{16}Finds a percentage.\\n\\n{22}1: Base value or memory\\n2: Memory for the result\\n3: Percentage or memory\\n\\n{16}Stores value 3 percent of value\\n1 in memory 2.\\n{20}CPU cost: 1",
    "box": "SC20:t1",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 17251,
    "offset": 21028
@@ -1597,10 +1597,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}NE (enemy) search palette\\n\\n{16}Stores data on the Nth\\nnearest enemy unit in the\\nsearch memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21785,
    "offset": 21815
@@ -1634,10 +1634,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}FA (enemy) search palette\\n\\n{16}Stores data on the Nth\\nfarthest enemy unit in the\\nsearch memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21787,
    "offset": 22345
@@ -1671,10 +1671,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}HP (enemy) search palette\\n\\n{16}Stores data on the enemy unit\\nwith the Nth most hit points in\\nthe search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21789,
    "offset": 22875
@@ -1708,10 +1708,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}HP (enemy) search palette\\n\\n{16}Stores data on the enemy unit\\nwith the Nth fewest hit points in\\nthe search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21791,
    "offset": 23470
@@ -1745,10 +1745,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}SEC (enemy) search palette\\n\\n{16}Stores data on the nearest\\nenemy unit in the chosen sector\\nin the search memory.\\n\\n{22}1: Sector, or the memory\\nholding it\\n\\n{20}CPU cost: 4",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21793,
    "offset": 24073
@@ -1776,10 +1776,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}MY search palette\\n\\n{16}Stores data on the unit itself in\\nthe search memory.\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21795,
    "offset": 24700
@@ -1807,10 +1807,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}BD search palette\\n\\n{16}Takes the squad number and\\nunit number in the search\\nmemory and stores that unit's\\ndata in the search memory.\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21797,
    "offset": 25027
@@ -1844,10 +1844,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}NE (ally) search palette\\n\\n{16}Stores data on the Nth nearest\\nallied unit in the search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21799,
    "offset": 25564
@@ -1881,10 +1881,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}FA (ally) search palette\\n\\n{16}Stores data on the Nth farthest\\nallied unit in the search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21801,
    "offset": 26102
@@ -1918,10 +1918,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}HP (ally) search palette\\n\\n{16}Stores data on the allied unit\\nwith the Nth most hit points in\\nthe search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21803,
    "offset": 26640
@@ -1955,10 +1955,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}HP (ally) search palette\\n\\n{16}Stores data on the allied unit\\nwith the Nth fewest hit points in\\nthe search memory.\\n\\n{22}1: The rank N, or the memory\\nholding it\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21805,
    "offset": 27251
@@ -1992,10 +1992,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}SEC (ally) search palette\\n\\n{16}Stores data on the nearest\\nallied unit in the chosen sector\\nin the search memory.\\n\\n{22}1: Sector, or the memory\\nholding it\\n\\n{20}CPU cost: 4",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21807,
    "offset": 27862
@@ -2023,10 +2023,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}W1 search palette\\n\\n{16}Takes the squad number and\\nunit number in the search\\nmemory and stores data on\\nthat unit's weapon 1 in the\\nsearch memory.\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21809,
    "offset": 28505
@@ -2054,10 +2054,10 @@
      20
     ]
    ],
-   "en": "",
+   "en": "{21}W2 search palette\\n\\n{16}Takes the squad number and\\nunit number in the search\\nmemory and stores data on\\nthat unit's weapon 2 in the\\nsearch memory.\\n\\n{20}CPU cost: 2",
    "box": "SC20:t2",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 21811,
    "offset": 29074
@@ -2079,10 +2079,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}Ready Weapon palette\\n\\n{16}Readies the weapon to fire.",
    "box": "SC20:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29643,
    "offset": 29663
@@ -2104,10 +2104,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}Fire Weapon palette\\n\\n{16}Fires the weapon.",
    "box": "SC20:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29645,
    "offset": 29851
@@ -2129,10 +2129,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}Stow Weapon palette\\n\\n{16}Stows the weapon.",
    "box": "SC20:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29647,
    "offset": 30015
@@ -2160,10 +2160,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{21}Move palette\\n\\n{16}Moves the battle unit.\\n\\n{22}1: Direction sector, or the\\nmemory holding it",
    "box": "SC20:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29649,
    "offset": 30187
@@ -2191,10 +2191,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{21}Rotate palette\\n\\n{16}Rotates the battle unit or\\nits weapon.\\n\\n{22}1: Direction sector, or the\\nmemory holding it",
    "box": "SC20:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29651,
    "offset": 30530
@@ -2222,10 +2222,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{21}Forward Turn palette\\n\\n{16}Turns the battle unit as it\\ngoes forward.\\n\\n{22}1: Direction sector, or the\\nmemory holding it",
    "box": "SC20:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29653,
    "offset": 30914
@@ -2253,10 +2253,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{21}Reverse Turn palette\\n\\n{16}Turns the battle unit as it\\ngoes backward.\\n\\n{22}1: Direction sector, or the\\nmemory holding it",
    "box": "SC20:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29655,
    "offset": 31274
@@ -2284,10 +2284,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{21}Gear palette\\n\\n{16}Sets the gear.\\n\\n{22}1: Gear number, or the memory\\nholding it",
    "box": "SC20:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29657,
    "offset": 31642
@@ -2309,10 +2309,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}Self-Destruct palette\\n\\n{16}Makes the unit self-destruct.",
    "box": "SC20:t3",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 29659,
    "offset": 31953
@@ -2334,10 +2334,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}YES arrow\\n\\n{16}Goes left when the answer\\nis yes.",
    "box": "SC20:t4",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32133,
    "offset": 32143
@@ -2359,10 +2359,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}YES arrow\\n\\n{16}Goes right when the answer\\nis yes.",
    "box": "SC20:t4",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32135,
    "offset": 32340
@@ -2384,10 +2384,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}NO arrow\\n\\n{16}Goes left when the answer is no.",
    "box": "SC20:t4",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32137,
    "offset": 32537
@@ -2409,10 +2409,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}NO arrow\\n\\n{16}Goes right when the answer\\nis no.",
    "box": "SC20:t4",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32139,
    "offset": 32742
@@ -2434,10 +2434,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}YES arrow\\n\\n{16}Goes up when the answer is yes.",
    "box": "SC20:t5",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32947,
    "offset": 32957
@@ -2459,10 +2459,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}YES arrow\\n\\n{16}Goes down when the answer\\nis yes.",
    "box": "SC20:t5",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32949,
    "offset": 33154
@@ -2484,10 +2484,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}NO arrow\\n\\n{16}Goes up when the answer is no.",
    "box": "SC20:t5",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32951,
    "offset": 33351
@@ -2509,10 +2509,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}NO arrow\\n\\n{16}Goes down when the answer\\nis no.",
    "box": "SC20:t5",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 32953,
    "offset": 33548
@@ -2534,10 +2534,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}YES arrow\\n\\n{16}Goes down and to the left when\\nthe answer is yes.",
    "box": "SC20:t6",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33753,
    "offset": 33771
@@ -2559,10 +2559,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}YES arrow\\n\\n{16}Goes up and to the right when\\nthe answer is yes.",
    "box": "SC20:t6",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33755,
    "offset": 33992
@@ -2584,10 +2584,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}YES arrow\\n\\n{16}Goes up and to the left when\\nthe answer is yes.",
    "box": "SC20:t6",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33757,
    "offset": 34213
@@ -2609,10 +2609,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}YES arrow\\n\\n{16}Goes down and to the right when\\nthe answer is yes.",
    "box": "SC20:t6",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33759,
    "offset": 34434
@@ -2634,10 +2634,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}NO arrow\\n\\n{16}Goes down and to the left when\\nthe answer is no.",
    "box": "SC20:t6",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33761,
    "offset": 34655
@@ -2659,10 +2659,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}NO arrow\\n\\n{16}Goes up and to the right when\\nthe answer is no.",
    "box": "SC20:t6",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33763,
    "offset": 34884
@@ -2684,10 +2684,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}NO arrow\\n\\n{16}Goes up and to the left when\\nthe answer is no.",
    "box": "SC20:t6",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33765,
    "offset": 35113
@@ -2709,10 +2709,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "{21}NO arrow\\n\\n{16}Goes down and to the right when\\nthe answer is no.",
    "box": "SC20:t6",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 33767,
    "offset": 35342

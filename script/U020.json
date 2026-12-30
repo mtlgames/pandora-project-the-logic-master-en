@@ -203,10 +203,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Ness Hopper, Multi-Leg Gun Mount\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}20mm Assault Vulcan\\n{19}    Aim: sectors -3 to 1\\n{16}Weapon 2: {19}20mm Assault Vulcan\\n{19}    Aim: sectors -1 to 3\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}For mid-range support.\\nExcels at moving backward.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3619,
    "offset": 3623
@@ -282,10 +282,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Catfish, Unmanned Laser Armored Car\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}Pluto Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★--\\n{22}For mid-range support.\\nBuilt for weapon rotation speed.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3566,
    "offset": 3570
@@ -361,10 +361,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Toxic Cancer, Multi-Leg Walker\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}12.5mm Machine Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}Small ATM [Hummingbird]\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}For mid-range support.\\nExcels at moving sideways.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3623,
    "offset": 3627
@@ -440,10 +440,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Corsac, Self-Propelled Assault Tank\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}200mm Low-Recoil Assault Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}30mm Short-Barrel Vulcan\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}For assault.\\nImmense defense and attack power.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3562,
    "offset": 3566
@@ -519,10 +519,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Sledgehammer, Mobile Weapon\\n\\n{22}Wheeled: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: sectors -6 to 0\\n{16}Weapon 2: {19}Laser Pile Gun\\n{19}    Aim: sectors 0 to 6\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}For mid-range skirmish. Built for movement.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3620,
    "offset": 3624
@@ -598,10 +598,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Crawfish, Self-Propelled Tank\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Fixed aim\\n{16}Weapon 2: {19}Medium ATM [Punisher]\\n{19}    Aim: all directions\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}For mid-range attacks. Built for firepower.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3565,
    "offset": 3569
@@ -677,10 +677,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Leeds, Walking Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Laser Pile Gun\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}2  {16}Logic difficulty: {21}★★★★-\\n{22}Mid-range support unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3616,
    "offset": 3620
@@ -756,10 +756,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Arachnes, Multi-Leg Laser Platform\\n\\n{22}Multi-leg: weapons always usable\\n{16}Weapon 1: {19}Laser Cannon\\n{19}    Aim: all directions\\n{16}Weapon 2: {19}None\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★---\\n{22}Long-range skirmish unit with\\nwell-balanced armament.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3598,
    "offset": 3602
@@ -835,10 +835,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Anteater, Melee Weapon\\n\\n{22}Biped: weapons must be readied\\n{16}Weapon 1: {19}Bear Arm for melee\\n{19}    Fixed aim\\n{16}Weapon 2: {19}Bear Arm for melee\\n{19}    Fixed aim\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★★★\\n{22}For point-blank melee. Immense attack power.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3680,
    "offset": 3684
@@ -914,10 +914,10 @@
      22
     ]
    ],
-   "en": "",
+   "en": "{16}Worker, Converted Heavy Machinery\\n\\n{22}Tracked: weapons always usable\\n{16}Weapon 1: {19}20mm Short-Barrel Vulcan\\n{19}    Aim: sectors -12 to 0\\n{16}Weapon 2: {19}20mm Short-Barrel Vulcan\\n{19}    Aim: sectors 0 to 12\\n{16}Gears: {21}1  {16}Logic difficulty: {21}★★★--\\n{22}Mid-range support and defense unit.",
    "box": "unit_info",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 3561,
    "offset": 3565

@@ -26,10 +26,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Still under developmeeent!",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25047,
    "offset": 25107
@@ -45,10 +45,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to change the\\nsystem settings.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25049,
    "offset": 25197
@@ -64,10 +64,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to develop battle logic.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25051,
    "offset": 25368
@@ -83,10 +83,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to fight an Event Battle.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25053,
    "offset": 25555
@@ -102,10 +102,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to fight a Match Battle.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25055,
    "offset": 25702
@@ -121,10 +121,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to go to the battle\\nunit shop.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25057,
    "offset": 25841
@@ -140,10 +140,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to view your record.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25059,
    "offset": 26020
@@ -159,10 +159,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to quit the game.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25061,
    "offset": 26134
@@ -178,10 +178,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to start a battle.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25063,
    "offset": 26273
@@ -197,10 +197,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to open Dock Control.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25065,
    "offset": 26387
@@ -216,10 +216,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to leave Event Battle.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25067,
    "offset": 26558
@@ -235,10 +235,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to start a battle.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25069,
    "offset": 26721
@@ -254,10 +254,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to open Dock Control\\nfor 1P.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25071,
    "offset": 26835
@@ -273,10 +273,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to open Dock Control\\nfor 2P.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25073,
    "offset": 27030
@@ -292,10 +292,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to change the Match\\nBattle options.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25075,
    "offset": 27225
@@ -311,10 +311,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to leave Match Battle.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25077,
    "offset": 27436
@@ -330,10 +330,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No dock is registered for 1P.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25079,
    "offset": 27583
@@ -349,10 +349,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "No dock is registered for 2P.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25081,
    "offset": 27738
@@ -368,10 +368,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The 1P dock has no deployed\\nunits registered.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25083,
    "offset": 27893
@@ -387,10 +387,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The 2P dock has no deployed\\nunits registered.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25085,
    "offset": 28080
@@ -406,10 +406,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to edit battle logic.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25087,
    "offset": 28267
@@ -425,10 +425,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to start a Test Fight.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25089,
    "offset": 28438
@@ -444,10 +444,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to open Dock Control.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25091,
    "offset": 28577
@@ -463,10 +463,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Press to stop developing\\nbattle logic.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25093,
    "offset": 28748
@@ -482,10 +482,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "Do you want to quit the game?\\n\\n○ Quit\\n× Keep playing",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25095,
    "offset": 28935
@@ -501,10 +501,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "You have not chosen an event.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25097,
    "offset": 29129
@@ -520,10 +520,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "You have not chosen a Test\\nFight opponent.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25099,
    "offset": 29276
@@ -539,10 +539,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The 1P dock has more than 3\\ndeployed units.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25101,
    "offset": 29439
@@ -558,10 +558,10 @@
      16
     ]
    ],
-   "en": "",
+   "en": "The 2P dock has more than 3\\ndeployed units.",
    "box": "SC00:t0",
    "max": 0,
-   "status": "source",
+   "status": "done",
    "notes": "",
    "ptr": 25103,
    "offset": 29675
