@@ -1,0 +1,59 @@
+# Pandora Project: The Logic Master (SLPS-00347) — Phase 2 debug warp scene list
+# Format: scene<TAB>ram_addr=byte_val<TAB>frames
+# Regenerate all savestates + proof shots:
+#   python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/Pandora Project - The Logic Master (Japan).cue" --warp tools/debug/warp.lua --out work/states --jobs 3
+
+# Boot & title flow
+title	0x801DEE28=0x79	1100
+game_select	0x801DEE28=0x59	1800
+main_hub	0x801DEE28=0x65	1800
+
+# Main Hub direct menus (SC16, SC12, SC11, SC29)
+sys_dock_util	0x801DEE28=0x82	2000
+unit_shop	0x801DEE28=0xCF	2300
+record_card	0x801DEE28=0x75	2200
+debug_menu	0x801DEE28=0xB9	2000
+
+# Name Entry (SC06 in bank 4)
+name_entry	0x801D8293=0x80	2550
+
+# LOGIC submenu & screens (SC00, SC08+SC07, SC20, SC09, SC19, SC03)
+logic_menu	0x801DEE28=0x15	2000
+logic_edit	0x801D66BF=0x01	2400
+logic_help	0x801D6788=0x01	2850
+logic_load	0x801D828F=0x80	2500
+test_fight	0x801DEE28=0x8B	2100
+dock_control_1p	0x801DEE28=0x16	2100
+
+# Training Center (all 9 tutorials TRA00..TRA08 in bank 6; bank2 reg[8] @ 0x801D7300)
+train_00	0x801D7300=0x00	2600
+train_01	0x801D7300=0x01	2600
+train_02	0x801D7300=0x02	2600
+train_03	0x801D7300=0x03	2600
+train_04	0x801D7300=0x04	2600
+train_05	0x801D7300=0x05	2600
+train_06	0x801D7300=0x06	2600
+train_07	0x801D7300=0x07	2600
+train_08	0x801D7300=0x08	2700
+
+# EVENT BATTLE submenu & all 4 tiers + Mission briefing (SC17; Dock+0x462 @ 0x801D87C2)
+event_menu	0x801DEE28=0x9D	2000
+event_local	0x801D87C2=0x00	2200
+event_domestic	0x801D87C2=0x01	2200
+event_world	0x801D87C2=0x02	2200
+event_mission	0x801D87C2=0x03	2200
+event_mission_brief	0x801D87C2=0x03	2400
+
+# MATCH BATTLE submenu & screens (SC00, SC03 2P, SC18)
+match_menu	0x801DEE28=0xF4	2000
+dock_control_2p	0x801DEE28=0x30	2100
+match_options	0x801DEE28=0x6C	2300
+
+# Battle (SC01+SC13), Result (SC15), Unit Exchange (SC04), and all 4 Endings + Credits (SC21..SC24)
+battle_live	0x801DEE28=0xB1	3100
+battle_result	0x801D82F7=0x80	3400
+unit_exchange	0x801D2256=0x01	3700
+ending_local	0x801D225E=0x01	3900
+ending_domestic	0x801D225E=0x02	3900
+ending_world	0x801D225E=0x03	3900
+ending_mission	0x801D225E=0x04	3900
