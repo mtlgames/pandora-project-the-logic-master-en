@@ -190,8 +190,31 @@ def staged(clean=False):
         yield stage
 
 
+def write_exports(out):
+    """Write strings.tsv (id<TAB>hex id for textcover.py) and text.tsv (id<TAB>group<TAB>jp<TAB>en for qa_gate/boxes)."""
+    import insert
+    import windows
+
+    out.mkdir(exist_ok=True)
+    strings_lines = ["# id\taddr"]
+    text_lines = ["id\tgroup\tjp\ten"]
+    idx = 0
+    for doc in insert.script_docs():
+        for e in doc["entries"]:
+            if windows.is_data(e):
+                continue
+            idx += 1
+            strings_lines.append(f"{e['id']}\t{idx:06X}")
+            jp = e["jp"].replace("\n", "\\n").replace("\t", " ")
+            en = (e.get("en") or "").replace("\n", "\\n").replace("\t", " ")
+            for alias, grp in windows.assignments(e):
+                text_lines.append(f"{alias}\t{grp}\t{jp}\t{en}")
+    (out / "strings.tsv").write_text("\n".join(strings_lines) + "\n", encoding="utf8", newline="\n")
+    (out / "text.tsv").write_text("\n".join(text_lines) + "\n", encoding="utf8", newline="\n")
+
+
 def build_english(out):
-    """Write pandora_en.cue + .bin into out and return the image's path."""
+    """Write pandora_en.cue + .bin (plus strings.tsv and text.tsv) into out and return the image's path."""
     import insert  # insert imports this module
     with staged() as stage:
         insert.insert(stage / "tree")
@@ -199,6 +222,7 @@ def build_english(out):
         out.mkdir(exist_ok=True)
         for path in (image, image.with_suffix(".cue")):
             path.replace(out / path.name)
+    write_exports(out)
     return out / image.name
 
 

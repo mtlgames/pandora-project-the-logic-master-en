@@ -65,7 +65,7 @@
      20
     ]
    ],
-   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we explain which palettes to use, and how to combine\\nthem, to build logic that moves, attacks and changes its\\nactions depending on conditions.\\n{22}Press the SELECT button when you finish reading an\\nexplanation, and when you finish placing the specified\\npalettes.\\n\\n{20}Now, let's begin!",
+   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we explain which palettes to use, and how to\\ncombine them, to build logic that moves, attacks and\\nchanges its actions depending on conditions.\\n{22}Press the SELECT button when you finish reading\\nan explanation, and when you finish placing the\\nspecified palettes.\\n\\n{20}Now, let's begin!",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",
@@ -115,7 +115,7 @@
      22
     ]
    ],
-   "en": "{20}STEP 5: Find the distance to an enemy\\n\\n{17}In STEP 4 your unit could face the enemy and attack, but\\nthe enemy was too far away to hit. Here you will build logic\\nthat acts differently depending on the distance to the\\nenemy.\\n{22}Press the SELECT button.",
+   "en": "{20}STEP 5: Find the distance to an enemy\\n\\n{17}In STEP 4 your unit could face the enemy and attack,\\nbut the enemy was too far away to hit. Here you will\\nbuild logic that acts differently depending on the\\ndistance to the enemy.\\n{22}Press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",
@@ -236,7 +236,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}NE palette{17} from the {20}Search palette list{17} and\\nset it to {16}\"(1) = N: search for the Nth nearest enemy\"{17}.\\nNow {16}all kinds of data on the enemy you found{17} are in the\\n{16}search memory{17}.\\nThe direction to the enemy is in the memory called {16}\"S05\"{17},\\nand the distance to it is in {16}\"S07\"{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}NE palette{17} from the {20}Search palette list{17} and\\nset it to {16}\"(1) = N: search for the Nth nearest enemy\"{17}.\\nNow {16}all kinds of data on the enemy you found{17} are in the\\n{16}search memory{17}.\\nThe direction to the enemy is in the memory called\\n{16}\"S05\"{17}, and the distance to it is in {16}\"S07\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",
@@ -510,7 +510,7 @@
      22
     ]
    ],
-   "en": "{17}Next, let's check whether the distance to the enemy\\n{16}(S07){17} is greater than {16}100{17}.\\nPut the cursor on {19}(1,1){17}.\\n{17}Choose the {21}BIG palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(S07) > (100)\"{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Next, let's check whether the distance to the enemy\\n{16}(S07){17} is greater than {16}100{17}.\\nPut the cursor on {19}(1,1){17}.\\n{17}Choose the {21}BIG palette{17} from the {20}Main palette list{17} and\\nset it to {16}\"(S07) > (100)\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",
@@ -589,7 +589,7 @@
      22
     ]
    ],
-   "en": "{17}When {16}\"S07\"{17} is greater than {16}\"100\"{17}, the unit will go forward.\\n{17}Set a {19}red arrow{17} from {19}(1,1){17} to {19}(2,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
+   "en": "{17}When {16}\"S07\"{17} is greater than {16}\"100\"{17}, the unit will\\ngo forward.\\n{17}Set a {19}red arrow{17} from {19}(1,1){17} to {19}(2,1){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",
@@ -662,7 +662,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(2,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(2,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17}\\nand set its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",
@@ -857,7 +857,7 @@
      22
     ]
    ],
-   "en": "{17}When {16}\"S07\"{17} is not greater than {16}\"100\"{17}, the enemy is close\\nenough, so the unit will attack.\\n{17}Set a {20}blue arrow{17} from {19}(1,1){17} to {19}(1,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
+   "en": "{17}When {16}\"S07\"{17} is not greater than {16}\"100\"{17}, the enemy is\\nclose enough, so the unit will attack.\\n{17}Set a {20}blue arrow{17} from {19}(1,1){17} to {19}(1,2){17}.\\n{22}When the arrow is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",
@@ -918,7 +918,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Ready Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Ready Weapon palette{17} from the {20}Action\\npalette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",
@@ -1034,7 +1034,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(2,2){17}.\\n{17}Choose the {21}Fire Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(2,2){17}.\\n{17}Choose the {21}Fire Weapon palette{17} from the {20}Action\\npalette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",
@@ -1150,7 +1150,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(3,2){17}.\\n{17}Choose the {21}Stow Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(3,2){17}.\\n{17}Choose the {21}Stow Weapon palette{17} from the {20}Action\\npalette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",
@@ -1369,7 +1369,7 @@
      17
     ]
    ],
-   "en": "{20}Your logic is now complete.\\n\\n{17}From the {21}BIG palette{17}, the path splits in two: a {19}red arrow{17}\\nand a {20}blue arrow{17}. The logic now branches on a condition: it\\nfollows the {19}red arrow for \"yes\"{17} and the {20}blue arrow for\\n\"no\"{17}.\\n{16}Condition palettes have a red frame, so there is always a\\nbranch from a palette with a red frame.\\n\\n{22}Now name the logic and save it to a memory card.\\n{17}The unit will approach the enemy and attack once it is\\nclose enough.",
+   "en": "{20}Your logic is now complete.\\n\\n{17}From the {21}BIG palette{17}, the path splits in two: a {19}red arrow{17}\\nand a {20}blue arrow{17}. The logic now branches on a condition:\\nit follows the {19}red arrow for \"yes\"{17} and the {20}blue arrow\\nfor \"no\"{17}.\\n{16}Condition palettes have a red frame, so there is always\\na branch from a palette with a red frame.\\n\\n{22}Now name the logic and save it to a memory card.\\n{17}The unit will approach the enemy and attack once it is\\nclose enough.",
    "box": "TRA04:t0",
    "max": 0,
    "status": "done",

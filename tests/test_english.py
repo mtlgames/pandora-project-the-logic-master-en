@@ -69,7 +69,7 @@ def test_omitted_register_patch_is_refused(english):
 
 
 @pytest.mark.parametrize("path, offset", [
-    ("DAT/SC03.DAT", 0x3944),  # the word of the packet command that stays
+    ("DAT/SC03.DAT", 0x3948),  # the third word of the packet command that stays
     ("EVE/RANK00/EVE00.DAT", 0x2D),  # the tail of a name slot, after its NUL
     (build.EXE, 0x47158),  # the mode of the first CD record
     (build.EXE, 0x1000),

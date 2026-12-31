@@ -2988,7 +2988,7 @@
      16
     ]
    ],
-   "en": "F( 0)",
+   "en": "Front( 0)",
    "box": "SC07:t8",
    "max": 0,
    "status": "done",
@@ -3007,7 +3007,7 @@
      16
     ]
    ],
-   "en": "B(12)",
+   "en": "Back (12)",
    "box": "SC07:t8",
    "max": 0,
    "status": "done",
@@ -3026,7 +3026,7 @@
      16
     ]
    ],
-   "en": "L(18)",
+   "en": "Left (18)",
    "box": "SC07:t8",
    "max": 0,
    "status": "done",
@@ -3045,7 +3045,7 @@
      16
     ]
    ],
-   "en": "R( 6)",
+   "en": "Right( 6)",
    "box": "SC07:t8",
    "max": 0,
    "status": "done",

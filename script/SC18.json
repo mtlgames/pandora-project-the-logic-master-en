@@ -567,10 +567,10 @@
      16
     ]
    ],
-   "en": "-----START-----",
+   "en": "",
    "box": "SC18:t2",
    "max": 0,
-   "status": "done",
+   "status": "",
    "notes": "",
    "ptr": 8466,
    "offset": 8484
@@ -586,10 +586,10 @@
      16
     ]
    ],
-   "en": "----- END -----",
+   "en": "",
    "box": "SC18:t2",
    "max": 0,
-   "status": "done",
+   "status": "",
    "notes": "",
    "ptr": 8468,
    "offset": 8614

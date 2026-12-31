@@ -69,8 +69,9 @@ STRING_SHIFTS = {
     0x8015D2C8: 0x00108303, 0x8015D34C: 0x00021303, 0x8015D378: 0x00021303, 0x8015D578: 0x00052B03,
     0x8015DD48: 0x00052B03, 0x8015DE04: 0x00029303, 0x8015E09C: 0x00042100, 0x8015E1C8: 0x0002A900,
 }
-# VM 05 packet arrays: marker.PACKETS, plus the logic editor, where the training page and the editor draw together.
-PACKETS = {**marker.PACKETS, "SC08": [(0x3453, 1000, 1400)]}
+# VM 05 packet arrays: marker.PACKETS, plus the logic editor (training + editor draw together) and SC03/SC12
+# raised to 800 so a full 20-unit dock + longest unit description (ANM133, 243 sprites) never truncates.
+PACKETS = {**marker.PACKETS, "SC03": [(0x3943, 250, 800)], "SC08": [(0x3453, 1000, 1400)], "SC12": [(0x2a27, 200, 800)]}
 # The name alphabet's fullwidth punctuation, drawn with the English font. The inverse of textfmt.NAME_CODES, plus ：
 NAME_GLYPHS = {**{code: char for char, code in textfmt.NAME_CODES.items()}, "：": ":"}
 
@@ -79,13 +80,35 @@ def script_docs():
     return [json.loads(p.read_text(encoding="utf8")) for p in sorted((ROOT / "script").glob("*.json"))]
 
 
+# SC11 Record Card layout: move the 9 left-hand labels 6px left (x=52 -> 46) so full glossary
+# labels ("Event Battle wins, losses" / "Match Battle wins, losses") clear 4-digit counts, keep
+# the suffix columns at their original screen X (+6), and centre the "Record" title at x=165.
+SC11_LAYOUT = (
+    (0x1601, 0x0034, 0x002E),  # parent origin x: 52 -> 46
+    (0x1649, 0x00C4, 0x00CA), (0x1651, 0x0080, 0x0086), (0x1659, 0x00C4, 0x00CA),
+    (0x1661, 0x00C4, 0x00CA), (0x1669, 0x00C4, 0x00CA), (0x1671, 0x0080, 0x0086),
+    (0x1679, 0x00C4, 0x00CA), (0x1681, 0x00C4, 0x00CA), (0x1689, 0x00C4, 0x00CA),
+    (0x1691, 0x0080, 0x0086), (0x1699, 0x00C4, 0x00CA), (0x16A1, 0x00C4, 0x00CA),
+    (0x16A9, 0x0068, 0x0077),  # "Record" title dx: 104 -> 119 (x=165, centred in box)
+)
+
+
+def patch_sc11_layout(data):
+    out = bytearray(data)
+    for off, old, new in SC11_LAYOUT:
+        if struct.unpack_from("<H", out, off)[0] != old:
+            raise ValueError(f"SC11: unexpected layout word at {off:#x}")
+        struct.pack_into("<H", out, off, new)
+    return bytes(out)
+
+
 def expand_packets(stem, data):
     out = bytearray(data)
     for offset, before, after in PACKETS[stem]:
         if out[offset] != 5 or struct.unpack_from("<H", out, offset + 3)[0] != before:
             raise ValueError(f"{stem}: unexpected VM 05 at {offset:#x}")
         struct.pack_into("<H", out, offset + 3, after)
-        if stem in ("SC11", "SC17", "SC19"):
+        if stem in ("SC03", "SC11", "SC12", "SC17", "SC19"):
             struct.pack_into("<H", out, offset + 1, after)
     return bytes(out)
 
@@ -269,11 +292,15 @@ def plan(read):
             out.translated += 1
         out.files[path] = bytes(data)
 
+    sc11 = "DAT/SC11.DAT"
+    out.files[sc11] = patch_sc11_layout(out.data(sc11))
+    out.spans[sc11] += [(off, 2, "record card layout") for off, _, _ in SC11_LAYOUT]
+
     for stem, packets in PACKETS.items():
         path = f"DAT/{stem}.DAT"
         out.files[path] = expand_packets(stem, out.data(path))
         for off, _, _ in packets:
-            if stem in ("SC11", "SC17", "SC19"):
+            if stem in ("SC03", "SC11", "SC12", "SC17", "SC19"):
                 out.spans[path].append((off + 1, 4, "packet counts"))
             else:
                 out.spans[path].append((off + 3, 2, "packet count"))

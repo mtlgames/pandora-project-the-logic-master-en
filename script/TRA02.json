@@ -65,7 +65,7 @@
      20
     ]
    ],
-   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we explain which palettes to use, and how to combine\\nthem, to build logic that moves, attacks and changes its\\nactions depending on conditions.\\n{22}Press the SELECT button when you finish reading an\\nexplanation, and when you finish placing the specified\\npalettes.\\n{20}Now, let's begin!",
+   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we explain which palettes to use, and how to\\ncombine them, to build logic that moves, attacks and\\nchanges its actions depending on conditions.\\n{22}Press the SELECT button when you finish reading\\nan explanation, and when you finish placing the\\nspecified palettes.\\n\\n{20}Now, let's begin!",
    "box": "TRA02:t0",
    "max": 0,
    "status": "done",
@@ -169,7 +169,7 @@
      22
     ]
    ],
-   "en": "{20}STEP 3: Attack (weapon palettes)\\n\\n{17}Let us look at the {16}weapon palettes{17}. There are three: the\\n{21}Ready Weapon palette{17}, the {21}Fire Weapon palette{17} and the\\n{21}Stow Weapon palette{17}.\\n{22}Press the SELECT button.",
+   "en": "{20}STEP 3: Attack (weapon palettes)\\n\\n{17}Let us look at the {16}weapon palettes{17}. There are three:\\nthe {21}Ready Weapon palette{17}, the {21}Fire Weapon palette{17} and\\nthe {21}Stow Weapon palette{17}.\\n{22}Press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
    "status": "done",
@@ -278,7 +278,7 @@
      22
     ]
    ],
-   "en": "{17}First, put the cursor on {19}(0,0){17} and choose the {21}START\\npalette{17} from the {20}Main palette list{17}.\\n{17}The {21}START palette{17} marks where the logic begins, and\\n{16}every page must have one{17}.\\nThe {21}START palette{17} on {16}page A{17} is also where the logic itself\\nstarts running.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}First, put the cursor on {19}(0,0){17} and choose the {21}START\\npalette{17} from the {20}Main palette list{17}.\\n{17}The {21}START palette{17} marks where the logic begins, and\\n{16}every page must have one{17}.\\nThe {21}START palette{17} on {16}page A{17} is also where the logic\\nitself starts running.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
    "status": "done",
@@ -406,7 +406,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17}\\nand set its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
    "status": "done",
@@ -522,7 +522,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}Ready Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}Ready Weapon palette{17} from the {20}Action\\npalette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
    "status": "done",
@@ -638,7 +638,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Fire Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Fire Weapon palette{17} from the {20}Action\\npalette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
    "status": "done",
@@ -754,7 +754,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(2,2){17}.\\n{17}Choose the {21}Stow Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(2,2){17}.\\n{17}Choose the {21}Stow Weapon palette{17} from the {20}Action\\npalette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA02:t0",
    "max": 0,
    "status": "done",
@@ -973,7 +973,7 @@
      17
     ]
    ],
-   "en": "{20}Your logic is now complete. {22}Name the logic and save it to\\na memory card. Then assign it to a unit and watch how it\\nmoves. {17}The unit will repeat these actions: {16}go forward{17},\\n{16}ready its weapon{17}, {16}fire its weapon{17}, {16}stow its weapon{17}.",
+   "en": "{20}Your logic is now complete. {22}Name the logic and save\\nit to a memory card. Then assign it to a unit and\\nwatch how it moves. {17}The unit will repeat these actions:\\n{16}go forward{17}, {16}ready its weapon{17}, {16}fire its weapon{17}, {16}stow\\nits weapon{17}.",
    "box": "TRA02:t0",
    "max": 0,
    "status": "done",

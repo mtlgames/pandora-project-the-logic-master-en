@@ -236,10 +236,10 @@
      16
     ]
    ],
-   "en": "------START------",
+   "en": "",
    "box": "SC12:t0",
    "max": 0,
-   "status": "done",
+   "status": "",
    "notes": "",
    "ptr": 19702,
    "offset": 20064
@@ -255,10 +255,10 @@
      16
     ]
    ],
-   "en": "------ END ------",
+   "en": "",
    "box": "SC12:t0",
    "max": 0,
-   "status": "done",
+   "status": "",
    "notes": "",
    "ptr": 19704,
    "offset": 20194

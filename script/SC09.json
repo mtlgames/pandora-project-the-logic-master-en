@@ -87,10 +87,10 @@
      17
     ]
    ],
-   "en": "-START-",
+   "en": "",
    "box": "SC09:t0",
    "max": 0,
-   "status": "done",
+   "status": "",
    "notes": "",
    "ptr": 9107,
    "offset": 9386
@@ -106,10 +106,10 @@
      17
     ]
    ],
-   "en": "--END--",
+   "en": "",
    "box": "SC09:t0",
    "max": 0,
-   "status": "done",
+   "status": "",
    "notes": "",
    "ptr": 9109,
    "offset": 9444

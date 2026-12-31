@@ -7,6 +7,7 @@
 
 Reports go to work/review/<chunk>.report.md and work/qa/story/reports/<chapter>.md. Up to 4 reviewers run at once.
 """
+import os
 import re
 import subprocess
 import sys
@@ -16,7 +17,7 @@ from pathlib import Path
 from skill import SCRIPTS
 
 ROOT = Path(__file__).resolve().parents[1]
-AGENT = "codex"
+AGENT = os.environ.get("REVIEW_AGENT", "codex")
 PAIRS = ROOT / "work/review"
 CHAPTERS = ROOT / "work/qa/story/chapters"
 CHUNKS = {"logic": r"SC(07|08|13|20)", "event": r"SC17|RANK", "training": r"TRA", "units": r"U\d", "menus": r"SC"}

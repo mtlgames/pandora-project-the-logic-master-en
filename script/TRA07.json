@@ -89,7 +89,7 @@
      20
     ]
    ],
-   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we show another way to use {21}Search commands{17}. With\\nthe {21}MY palette{17} you will look up the range of your unit's\\nweapon 1, then build logic that attacks if an enemy is in\\nrange and approaches the enemy if not.\\n{22}Press the SELECT button.\\n\\n{20}Now, let's begin!",
+   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we show another way to use {21}Search commands{17}.\\nWith the {21}MY palette{17} you will look up the range of your\\nunit's weapon 1, then build logic that attacks if an\\nenemy is in range and approaches the enemy if not.\\n{22}Press the SELECT button.\\n\\n{20}Now, let's begin!",
    "box": "TRA07:t0",
    "max": 0,
    "status": "done",
@@ -205,7 +205,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}MY palette{17} from the {20}Search palette list{17}.\\nNow {16}all kinds of data on your own unit{17} are in the {16}search\\nmemory{17}. The range of weapon 1 is in the memory called\\n{16}\"S09\"{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}MY palette{17} from the {20}Search palette list{17}.\\nNow {16}all kinds of data on your own unit{17} are in the {16}search\\nmemory{17}. The range of weapon 1 is in the memory\\ncalled {16}\"S09\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA07:t0",
    "max": 0,
    "status": "done",
@@ -369,7 +369,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Set palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(S09) into (P00): store the value\"{17}.\\n{17}Here it copies the range of weapon 1 from {16}S09{17} into {16}P00{17},\\nso the next search won't overwrite it. {22}When the palette is\\nset, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Set palette{17} from the {20}Main palette list{17} and\\nset it to {16}\"(S09) into (P00): store the value\"{17}.\\n{17}Here it copies the range of weapon 1 from {16}S09{17} into {16}P00{17},\\nso the next search won't overwrite it. {22}When the palette\\nis set, press the SELECT button.",
    "box": "TRA07:t0",
    "max": 0,
    "status": "done",
@@ -771,7 +771,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(4,2){17}.\\n{17}Choose the {21}BIG palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(P00) > (S07)\"{17}. This checks whether the range of\\nweapon 1 is greater than the distance to the enemy.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(4,2){17}.\\n{17}Choose the {21}BIG palette{17} from the {20}Main palette list{17} and\\nset it to {16}\"(P00) > (S07)\"{17}. This checks whether the range\\nof weapon 1 is greater than the distance to the enemy.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA07:t0",
    "max": 0,
    "status": "done",
@@ -899,7 +899,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(4,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(4,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17}\\nand set its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA07:t0",
    "max": 0,
    "status": "done",
@@ -1198,7 +1198,7 @@
      17
     ]
    ],
-   "en": "{20}That completes this logic. {22}Name the logic and save it to a\\nmemory card. Then assign it to a unit and watch how it\\nmoves. {17}The unit will {16}go toward the enemy{17}. While the enemy\\nis out of range, the unit will {16}keep going forward{17}, and once\\nthe enemy is in range, your unit will {16}attack{17}.",
+   "en": "{20}That completes this logic. {22}Name the logic and save it to\\na memory card. Then assign it to a unit and watch how\\nit moves. {17}The unit will {16}go toward the enemy{17}. While the\\nenemy is out of range, the unit will {16}keep going forward{17},\\nand once the enemy is in range, your unit will {16}attack{17}.",
    "box": "TRA07:t0",
    "max": 0,
    "status": "done",

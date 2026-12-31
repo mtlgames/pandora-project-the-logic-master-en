@@ -65,7 +65,7 @@
      20
     ]
    ],
-   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here you will use the label jump palettes to make your\\nlogic easier to read.\\n{22}Press the SELECT button when you finish reading an\\nexplanation, and when you finish placing the specified\\npalettes.\\n\\n{20}Now, let's begin!",
+   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here you will use the label jump palettes to make your\\nlogic easier to read.\\n{22}Press the SELECT button when you finish reading\\nan explanation, and when you finish placing the\\nspecified palettes.\\n\\n{20}Now, let's begin!",
    "box": "TRA05:t0",
    "max": 0,
    "status": "done",
@@ -205,7 +205,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}NE palette{17} from the {20}Search palette list{17} and\\nset it to {16}\"(1) = N: search for the Nth nearest enemy\"{17}.\\nNow {16}all kinds of data on the enemy you found{17} are in the\\n{16}search memory{17}.\\nThe direction to the enemy is in the memory called {16}\"S05\"{17},\\nand the distance to it is in {16}\"S07\"{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}NE palette{17} from the {20}Search palette list{17} and\\nset it to {16}\"(1) = N: search for the Nth nearest enemy\"{17}.\\nNow {16}all kinds of data on the enemy you found{17} are in the\\n{16}search memory{17}.\\nThe direction to the enemy is in the memory called\\n{16}\"S05\"{17}, and the distance to it is in {16}\"S07\"{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
    "status": "done",
@@ -455,7 +455,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(1,1){17}.\\n{17}Choose the {21}BIG palette{17} from the {20}Main palette list{17} and set\\nit to {16}\"(S07) > (100)\"{17}. This checks whether S07 is greater\\nthan 100.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(1,1){17}.\\n{17}Choose the {21}BIG palette{17} from the {20}Main palette list{17} and\\nset it to {16}\"(S07) > (100)\"{17}. This checks whether S07 is\\ngreater than 100.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
    "status": "done",
@@ -583,7 +583,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(2,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(2,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17}\\nand set its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
    "status": "done",
@@ -1016,7 +1016,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(1,4){17}.\\n{17}Choose the {21}Ready Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(1,4){17}.\\n{17}Choose the {21}Ready Weapon palette{17} from the {20}Action\\npalette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
    "status": "done",
@@ -1132,7 +1132,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(2,4){17}.\\n{17}Choose the {21}Fire Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(2,4){17}.\\n{17}Choose the {21}Fire Weapon palette{17} from the {20}Action\\npalette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
    "status": "done",
@@ -1248,7 +1248,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(3,4){17}.\\n{17}Choose the {21}Stow Weapon palette{17} from the {20}Action palette\\nlist{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(3,4){17}.\\n{17}Choose the {21}Stow Weapon palette{17} from the {20}Action\\npalette list{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA05:t0",
    "max": 0,
    "status": "done",
@@ -1413,7 +1413,7 @@
      20
     ]
    ],
-   "en": "{20}Your logic is now complete. {17}When your logic has one main\\nflow, {16}using label jump palettes to branch off from it{17}\\nmakes the logic easier to read. {22}Name the logic and save it\\nto a memory card. Then assign it to a unit and watch how\\nit moves.\\n{20}It works exactly like the logic you built in STEP 5.",
+   "en": "{20}Your logic is now complete. {17}When your logic has one main\\nflow, {16}using label jump palettes to branch off from it{17}\\nmakes the logic easier to read. {22}Name the logic and save\\nit to a memory card. Then assign it to a unit and watch\\nhow it moves.\\n{20}It works exactly like the logic you built in STEP 5.",
    "box": "TRA05:t0",
    "max": 0,
    "status": "done",

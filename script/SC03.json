@@ -425,10 +425,10 @@
      17
     ]
    ],
-   "en": "-START-",
+   "en": "",
    "box": "SC03:t0",
    "max": 0,
-   "status": "done",
+   "status": "",
    "notes": "",
    "ptr": 33069,
    "offset": 34136
@@ -444,10 +444,10 @@
      17
     ]
    ],
-   "en": "--END--",
+   "en": "",
    "box": "SC03:t0",
    "max": 0,
-   "status": "done",
+   "status": "",
    "notes": "",
    "ptr": 33071,
    "offset": 34194

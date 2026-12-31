@@ -65,7 +65,7 @@
      20
     ]
    ],
-   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we explain which palettes to use, and how to combine\\nthem, to build logic that moves, attacks and changes its\\nactions depending on conditions.\\n{22}Press the SELECT button when you finish reading an\\nexplanation, and when you finish placing the specified\\npalettes.\\n\\n{20}Now, let's begin!",
+   "en": "{21}Welcome to the Training Center\\n\\n{20}In Pandora Project, you build logic with the \"Palette\\nProgramming\" system and give it to each unit.\\n{17}Here we explain which palettes to use, and how to\\ncombine them, to build logic that moves, attacks and\\nchanges its actions depending on conditions.\\n{22}Press the SELECT button when you finish reading\\nan explanation, and when you finish placing the\\nspecified palettes.\\n\\n{20}Now, let's begin!",
    "box": "TRA00:t0",
    "max": 0,
    "status": "done",
@@ -133,7 +133,7 @@
      22
     ]
    ],
-   "en": "{20}STEP 1: Walk (Move palette)\\n\\n{17}Let us look at the {21}Move palette{17}. The {21}Move palette{17} moves\\nthe unit toward the sector you set.\\n\\n{22}Press the SELECT button.",
+   "en": "{20}STEP 1: Walk (Move palette)\\n\\n{17}Let us look at the {21}Move palette{17}. The {21}Move palette{17}\\nmoves the unit toward the sector you set.\\n\\n{22}Press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
    "status": "done",
@@ -242,7 +242,7 @@
      22
     ]
    ],
-   "en": "{17}First, put the cursor on {19}(0,0){17} and choose the {21}START\\npalette{17} from the {20}Main palette list{17}.\\n{17}The {21}START palette{17} marks where the logic begins, and\\n{16}every page must have one{17}.\\nThe {21}START palette{17} on {16}page A{17} is also where the logic itself\\nstarts running.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}First, put the cursor on {19}(0,0){17} and choose the {21}START\\npalette{17} from the {20}Main palette list{17}.\\n{17}The {21}START palette{17} marks where the logic begins, and\\n{16}every page must have one{17}.\\nThe {21}START palette{17} on {16}page A{17} is also where the logic\\nitself starts running.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
    "status": "done",
@@ -370,7 +370,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(0,1){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17}\\nand set its direction to {16}sector 0{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
    "status": "done",
@@ -498,7 +498,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 18{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(0,2){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17}\\nand set its direction to {16}sector 18{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
    "status": "done",
@@ -626,7 +626,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 6{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(1,2){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17}\\nand set its direction to {16}sector 6{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
    "status": "done",
@@ -754,7 +754,7 @@
      22
     ]
    ],
-   "en": "{17}Put the cursor on {19}(0,3){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17} and\\nset its direction to {16}sector 12{17}.\\n{22}When the palette is set, press the SELECT button.",
+   "en": "{17}Put the cursor on {19}(0,3){17}.\\n{17}Choose the {21}Move palette{17} from the {20}Action palette list{17}\\nand set its direction to {16}sector 12{17}.\\n{22}When the palette is set, press the SELECT button.",
    "box": "TRA00:t0",
    "max": 0,
    "status": "done",
@@ -973,7 +973,7 @@
      17
     ]
    ],
-   "en": "{20}Your logic is now complete.\\n{22}Name the logic and save it to a memory card. Then assign\\nit to a unit and watch how it moves.\\n{17}The unit will repeat these actions: {16}go forward{17}, {16}move left{17},\\n{16}move right{17}, {16}go backward{17}.",
+   "en": "{20}Your logic is now complete.\\n{22}Name the logic and save it to a memory card. Then\\nassign it to a unit and watch how it moves.\\n{17}The unit will repeat these actions: {16}go forward{17}, {16}move\\nleft{17}, {16}move right{17}, {16}go backward{17}.",
    "box": "TRA00:t0",
    "max": 0,
    "status": "done",

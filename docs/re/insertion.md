@@ -27,6 +27,8 @@ EXE file offset = address - 0x80139800.
 | `0x80159CA4` | `ori $a0, $zero, 0x2a30` (300 sprites) | `0x3f48` (450) | long pages need more than 300 glyphs (`textfmt.MAX_SPRITES`) |
 | `0x80159D70` | `0x360` (24 sprites) | `40*36` | Pool 3 labels |
 | `SC08` bank 2 at `0x3453` | packet counts 450 1000 50 5 5 5 | second count to 1400 | the training page and the editor draw together |
+| `SC03` (`0x3943`), `SC12` (`0x2a27`) | first/second packet counts 250/250, 400/200 | both counts to 800 | full 20-unit dock + longest unit description (`ANM133`, 243 sprites) overflowed array 0 at 250 |
+| `DAT/SC11.DAT` (`0x1601`, `0x1649`..`0x16A9`) | label origin x=52, title dx=104 | label origin x=46, suffixes +6, title dx=119 (x=165) | full glossary labels (`Event Battle wins, losses`, `Match Battle wins, losses`) clear 4-digit counts (`4999`) and `Record` centres dead-even (`121/121`) |
 | `DAT/SC06.DAT`, `BIN/B00.NXT` | kana tabs, `、` `。` keys | `name_entry.patch_script`, `name_entry.patch_keys` | D10 |
 | 36 `lui`/`addiu` pairs and 36 shifts (`insert.STRING_BASES`, `STRING_SHIFTS`) | 48 string registers of 16 bytes at `0x801D6EF0` | 32 bytes each at `0x80139A00` (`sll` 4 to 5, `sra` 12 to 11) | a 19-byte name and its NUL fit one register |
 | `0x801647E0` (heap block map init) | clears blocks 0 to 0x253F | marks blocks 0x2534 to 0x253F used | reserves `0x80139A00`–`0x80139FFF` for the registers |

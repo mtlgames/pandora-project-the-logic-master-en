@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator is next. `build/pandora_en.cue` holds the whole English script and boots.
+- **Phase:** 9. Release is next. Phase 8 emulator QA passed across all 76 visual-QA sheets, 1,953/1,953 strings covered, stress saves, graphics and `inkbox.py`.
 - **Done:**
   - Phase 0: repo wired, tools fetched, emulator self-check passed, `tools/routes/boot.txt` boots to Game Select.
   - Phase 1: full verified recon in `docs/re/` (`overview.md`, `exe-cd.md`, `text.md`, `graphics.md`). Prior work: none.
@@ -61,19 +61,30 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (`tools/required.py`) and rejects Japanese cells; `check.py` now builds and verifies the English disc
     (`tests/test_english.py`). Re-run: check and `build.py --check` pass (56 tests), all 22 English routes pass,
     BIN SHA-1 `c1d5d25ed80c56621dd27d341c146af3e30aaa22`. Savestates of older English builds are stale.
-- **Next (phase 8):**
-  1. Tour every changed screen with the debug tool (the 22 routes are a start: they show one box per group, not
-     every string), sheets to read-only visual-QA reviewers (codex, `vqa.py`), `qa_gate.py check` on
-     `work/qa/manifest.tsv`. Then `inkbox.py`, stress saves and `textcover.py` (SKILL.md phase 8).
-  2. Look closely at: the palette help's long parameter lines (right edge of the SC20 window), the Training Center
-     pages, long names (16 to 19 characters), the name entry on the English disc, the logic-chip screens.
-  - Also a minor review note left open: `SC17:t0:s2` reads “no deployed units registered” (waived in
-    `docs/polish.md`; a fix needs a new story verdict).
-  - A script edit now needs a new story verdict (`batches.py chapters`, `qa_gate.py init`,
-    `tools/review.py story CHAPTER`, `qa_gate.py verdict`), or `lint` and the pre-commit hook fail.
-    Don't rerun `work/tl/gen.py`: it would write the phase 6 text back.
+  - Phase 8: built `tools/tour.py` (backed by `pool.py`), `tools/debug/cover.lua`, `tools/debug/nameview.lua`,
+    `tools/debug/stress_tour.lua`, `docs/visual-qa-brief.md`, and 3 verified stress saves (`work/saves/stress_widest.mcd`,
+    `stress_min.mcd`, `stress_mission.mcd`); added `build/strings.tsv` and `build/text.tsv` exports to `tools/build.py`.
+    Independent visual QA (`vqa.py claude:claude-sonnet-5-6` paired with JP twins in `work/qa/sheets_jp/`) caught and
+    we fixed: (1) `ANM133` truncated at 241 sprites on a full 20-unit dock (raised both `SC03` and `SC12` VM `05` packet
+    counts to 800); (2) chevron-shaped `,` and `;` glyphs in `tools/vwf.py`; (3) `SC11` Record Card 4-digit overlap and
+    off-centre title (shifted label origin `x=52 -> 46`, suffixes `+6`, title `x=165` -> `inkbox.py` exact `121/121` while
+    keeping full glossary labels); (4) `SC20` palette help right-edge overflow & header centring (all lines `<=160px`,
+    titles centred); (5) `TRA00..08` right-edge margins (`<=290px`), `TRA02` missing blank line, `TRA06` SELECT line break,
+    and all 27 1-word orphan lines; (6) `SC07` direction spacing (`Front( 0)`..`Right( 6)`); (7) restored native 12×12
+    English headers (`EDIT`/`COPY`/`PASTE`/`CUT`, `-START-`/`--END--` bars in `SC03`/`SC08`/`SC09`/`SC12`/`SC18`, 1,414
+    translated entries total). Re-reviewed affected story chapters (`claude:claude-sonnet-5-6`, all 5 `ok`).
+    Final gates: `qa_gate.py check` **76/76 sheets ok** (0 issues, 0 stale, 0 polish unticked), `textcover.py`
+    **1,953/1,953 strings shown** (0 waived, 0 failing), `inkbox.py` `121/121`, `ocr_jp.py` 0 real Japanese,
+    `tools/check.py` (56 tests) and `tools/build.py --check` + smoke pass. BIN SHA-1
+    `5f4c360ec08a798b1d29fd276aff31e0570eb399`.
+- **Next (phase 9):**
+  1. Write `tools/release.py` (from `$SKILL/assets/release.py`: build, tests, smoke, `jp_left.py`, every QA manifest incl.
+     story pass, 4 committed page screenshots in `docs/screenshots/`, `textcover.py`, `boxes.py`, `docs/polish.md`,
+     README placeholders + base ROM hashes, debug tool off, xdelta3 patch re-applied & compared, `patchaudit.py`, release zip).
+  2. Run agent playtesters across every chapter on the release candidate (`play.py`, `assets/playtester-brief.md`),
+     record/fix any findings in `docs/bugs.md`, and run `tools/release.py --version 1.0`.
+  3. Never run `gh release create` or change repo visibility (D9).
 - **Open bugs:** none.
-- **Not checked:** most strings have not been seen on screen. Also open: GUI keyboard input, full string
-  coverage, and most screens with a 16 to 19 character name (exchange, versus and battle were run).
+- **Not checked:** chapter-by-chapter agent playtest on the release candidate (phase 9) and GUI keyboard input.
 - **Waiting on the user:** nothing blocks. Two defaults the owner may want to overrule: the name entry lost its
   hiragana and katakana keyboards (D10), and Latin abbreviations of the original such as ATM and AP stay (D11).
