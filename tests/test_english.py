@@ -57,6 +57,11 @@ def test_omitted_name_entry_patch_is_refused(english):
     refused(english, path, reverted(english, path, name_entry.spans(english["original"][path])), "required patch")
 
 
+def test_reverted_default_unit_name_is_refused(english):
+    for path, off in (("MDL/U000/ANM000.DAT", insert.ANM_DEFAULT_OP + 3), ("DAT/SC16.DAT", 0x09FD)):
+        refused(english, path, reverted(english, path, [(off, 2)]), "differing bytes|wrote|default|starter")
+
+
 def test_omitted_packet_counts_are_refused(english):
     path = "DAT/SC11.DAT"
     spans = [(off + 1, 4) for off, _, _ in insert.PACKETS["SC11"]]

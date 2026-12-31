@@ -23,7 +23,35 @@ CODE = {
     0x80158268: (0x316200FF, 0x34020004),  # opcode 01 advances 4px, not the previous sprite's width
     0x80159CA4: (0x34042A30, 0x34040000 | textfmt.MAX_SPRITES * 36),  # Pool 2, per string
     0x80159D70: (0x34040360, 0x34040000 | textfmt.MAX_DIAGNOSTIC * 36),  # Pool 3 labels
+    # 02:0e (name renderer): when called by bank 4 (SC06 Name Entry), store exact rendered pixel width
+    # ($s1, or 0 if empty) into unused bank-4 VM register 0x2b (0x801D7446) so the underline cursor tracks VWF.
+    0x80159214: (0x00000000, 0x00008821),  # move $s1, $zero (in load-delay slot before empty-string exits)
+    0x80159218: (0x1040007C, 0x10400079),  # beqz $v0, 0x80159400
+    0x80159234: (0x10400075, 0x10400072),  # beqz $v0, 0x80159400
+    0x80159310: (0x1040003E, 0x1040003B),  # beqz $v0, 0x80159400
+    0x801593F0: (0x25620001, 0x256B0001),  # addiu $t3, $t3, 1
+    0x801593F4: (0x00405821, 0x29620018),  # slti $v0, $t3, 0x18
+    0x801593F8: (0x00021400, 0x1440FFC0),  # bnez $v0, 0x801592FC
+    0x801593FC: (0x00021403, 0x254A0024),  # addiu $t2, $t2, 0x24
+    0x80159400: (0x28420018, 0x92420016),  # lbu $v0, 0x16($s2) (task bank)
+    0x80159404: (0x1440FFBD, 0x8E430058),  # lw $v1, 0x58($s2) (VM PC)
+    0x80159408: (0x254A0024, 0x2442FFFC),  # addiu $v0, $v0, -4
+    0x8015940C: (0x8E420058, 0x14400002),  # bnez $v0, 0x80159418
+    0x80159410: (0x00000000, 0x3C01801D),  # lui $at, 0x801d
+    0x80159414: (0x2442000D, 0xA4317446),  # sh $s1, 0x7446($at) -> breg(4, 0x2b)
+    0x80159418: (0xAE420058, 0x2463000D),  # addiu $v1, $v1, 0x0d
+    0x8015941C: (0x00001021, 0xAE430058),  # sw $v1, 0x58($s2)
+    0x80159444: (0x00000000, 0x00001021),  # move $v0, $zero (in jr $ra delay slot)
 }
+
+# 02:19 starter unit default names in DAT/SC16.DAT (Dock Make): (op_offset, orig_ptr, SC12 unit id)
+SC16_STARTERS = (
+    (0x09FA, 0x0A31, "SC12:t1:s0"),   # Hopebeck
+    (0x0A0C, 0x0A38, "SC12:t1:s5"),   # Hi-Hat
+    (0x0A1E, 0x0A3E, "SC12:t1:s45"),  # Ainasta
+)
+ANM_DEFAULT_OP = 0x0154   # 02 19 15 58 0d in every MDL/U*/ANM*.DAT
+ANM_DEFAULT_PTR = 0x0D58
 
 # The VM's 48 string registers. The game spaces them 16 bytes apart at 0x801D6EF0 and copies 20-byte name slots into
 # them. They move to the top 12 blocks of the game's 128-byte-block heap, 32 bytes each (docs/re/insertion.md).
@@ -189,6 +217,14 @@ def name_bytes(en):
     return NAMES.encode("".join(textfmt.NAME_CODES.get(c, c) for c in en) + "{end}")
 
 
+def default_name_bytes(en):
+    """Opcode 02:19 adds +1 to each non-NUL byte when copying into a string register (0-based SC14)."""
+    raw = name_bytes(en)
+    if len(raw) > 20 or 0 in raw[:-1] or raw[-1] != 0:
+        raise ValueError(f"default unit name {en!r} does not fit 02:19 encoding")
+    return bytes(b - 1 for b in raw[:-1]) + b"\x00"
+
+
 def script_index():
     """Tables and opponent names by disc path, and every other entry by id."""
     tables, names, entries = defaultdict(list), defaultdict(list), {}
@@ -278,6 +314,38 @@ def plan(read):
             region = (first, length)
         out.spans[path] += [(ref["ptr"], 2, "table pointer") for t in file_tables for ref in t["refs"]]
         out.spans[path].append((*region, "string tables"))
+
+        # Relocate 02:19 default unit names (0-based SC14) to EOF for all 150 ANM*.DAT and SC16 starter units.
+        if stem.startswith("ANM"):
+            unit_idx = int(stem[3:])
+            en_name = entries[f"SC12:t1:s{unit_idx}"]["en"]
+            raw_def = default_name_bytes(en_name)
+            buf = bytearray(out.files[path])
+            if buf[ANM_DEFAULT_OP:ANM_DEFAULT_OP + 5] != bytes((2, 0x19, 0x15)) + struct.pack("<H", ANM_DEFAULT_PTR):
+                raise ValueError(f"{path}: unexpected 02:19 default name opcode at {ANM_DEFAULT_OP:#x}")
+            pos = len(buf)
+            if pos >= 0x8000:
+                raise ValueError(f"{path}: 02:19 target {pos:#x} exceeds signed 16-bit offset")
+            struct.pack_into("<H", buf, ANM_DEFAULT_OP + 3, pos)
+            buf.extend(raw_def)
+            out.files[path] = bytes(buf)
+            out.spans[path].append((ANM_DEFAULT_OP + 3, 2, "default unit name pointer"))
+            out.spans[path].append((pos, len(raw_def), "default unit name"))
+        elif path == "DAT/SC16.DAT":
+            buf = bytearray(out.files[path])
+            tail_start = len(buf)
+            for op_off, orig_ptr, unit_id in SC16_STARTERS:
+                if buf[op_off:op_off + 5] != bytes((2, 0x19, 0)) + struct.pack("<H", orig_ptr):
+                    raise ValueError(f"{path}: unexpected 02:19 starter opcode at {op_off:#x}")
+                pos = len(buf)
+                if pos >= 0x8000:
+                    raise ValueError(f"{path}: 02:19 target {pos:#x} exceeds signed 16-bit offset")
+                raw_def = default_name_bytes(entries[unit_id]["en"])
+                struct.pack_into("<H", buf, op_off + 3, pos)
+                buf.extend(raw_def)
+                out.spans[path].append((op_off + 3, 2, "starter unit name pointer"))
+            out.files[path] = bytes(buf)
+            out.spans[path].append((tail_start, len(buf) - tail_start, "starter unit names"))
 
     for path, rows in names.items():
         data = bytearray(out.data(path))

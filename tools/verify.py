@@ -180,7 +180,23 @@ def check_script(path, old, new, tables, entries):
                 require(record == insert.keep_spaces(before[i]), f"{entry['id']}: untranslated record changed")
             if not is_data(entry):  # blanks and the unused index-zero sentinels are never drawn
                 check_cells(entry["id"], record)
-    if not stem.startswith("ANM"):
+    if stem.startswith("ANM"):
+        unit_idx = int(stem[3:])
+        ptr = struct.unpack_from("<H", new, insert.ANM_DEFAULT_OP + 3)[0]
+        want = insert.default_name_bytes(entries[f"SC12:t1:s{unit_idx}"]["en"])
+        require(ptr < 0x8000 and new[ptr:ptr + len(want)] == want, f"{path}: wrong 02:19 default unit name")
+        check_name(f"{path}:02:19", bytes(b + 1 for b in want[:-1]) + b"\x00")
+    elif path == "DAT/SC16.DAT":
+        tail = end
+        for op_off, _, unit_id in insert.SC16_STARTERS:
+            ptr = struct.unpack_from("<H", new, op_off + 3)[0]
+            want = insert.default_name_bytes(entries[unit_id]["en"])
+            require(ptr == tail and ptr < 0x8000 and new[ptr:ptr + len(want)] == want,
+                    f"{path}: wrong 02:19 starter unit name for {unit_id}")
+            check_name(f"{path}:02:19:{unit_id}", bytes(b + 1 for b in want[:-1]) + b"\x00")
+            tail += len(want)
+        require(tail == len(new), f"{path}: unexplained bytes after starter unit names")
+    else:
         require(end == len(new), f"{path}: unexplained bytes after the last table")
     return found
 

@@ -22,6 +22,7 @@ EDITS = [  # offset in SC06.DAT, original, new
     (0x97, "a3 00 b2 00 c1 00 c6 00 d5 00 da 00", "c1 00 c6 00 d5 00 da 00 da 00 da 00"),  # slot -> keyboard
     (0x13C2, "40 2f 07 00", "40 2f 09 00"),  # slot -> help text
     (0x14C8, "45 3f 06 00 41 00 00", "45 3f 04 00 41 00 00"),  # the cursor stops at slot 4
+    (0x1523, "3f 3d 0c 00 44 3e 01", "44 3e 2b 10 2f 15 00"),  # underline cursor x = reg[0x2b] (pixel width from 02:0e)
     (0x1591, "16 e9 15 00", "10 99 15 00"),  # don't draw slots 5 and 6
     (0x168E, "09 28 26 28 43 28 60 28 7d 28 9a 28 b7 28", "43 28 60 28 7d 28 9a 28 b7 28 b7 28 b7 28"),  # slot -> grid
 ]
