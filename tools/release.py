@@ -141,8 +141,8 @@ def tour(scripts):
             return f"qa_gate.py check fails on {os.path.relpath(m, ROOT)}"
         if rec.exists():
             sc = subprocess.run(PY + [f"{scripts}/qa_gate.py", "scope", m], cwd=ROOT, capture_output=True, text=True)
-            if sc.returncode or "0 scenes to re-tour" not in sc.stdout:
-                return f"qa_gate.py scope still lists scenes on {os.path.relpath(m, ROOT)}: {sc.stdout.strip()}"
+            if sc.returncode or sc.stdout.strip():
+                return f"qa_gate.py scope still lists scenes on {os.path.relpath(m, ROOT)}: {(sc.stdout + sc.stderr).strip()}"
 
 
 def pages(scripts):

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release is next. Phase 8 emulator QA passed across all 76 visual-QA sheets, 1,953/1,953 strings covered, stress saves, graphics and `inkbox.py`.
+- **Phase:** 9. Release complete — `release/Pandora_Project_EN_v1.0.zip` built and verified (not published, per D9).
 - **Done:**
   - Phase 0: repo wired, tools fetched, emulator self-check passed, `tools/routes/boot.txt` boots to Game Select.
   - Phase 1: full verified recon in `docs/re/` (`overview.md`, `exe-cd.md`, `text.md`, `graphics.md`). Prior work: none.
@@ -77,14 +77,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     **1,953/1,953 strings shown** (0 waived, 0 failing), `inkbox.py` `121/121`, `ocr_jp.py` 0 real Japanese,
     `tools/check.py` (56 tests) and `tools/build.py --check` + smoke pass. BIN SHA-1
     `5f4c360ec08a798b1d29fd276aff31e0570eb399`.
-- **Next (phase 9):**
-  1. Write `tools/release.py` (from `$SKILL/assets/release.py`: build, tests, smoke, `jp_left.py`, every QA manifest incl.
-     story pass, 4 committed page screenshots in `docs/screenshots/`, `textcover.py`, `boxes.py`, `docs/polish.md`,
-     README placeholders + base ROM hashes, debug tool off, xdelta3 patch re-applied & compared, `patchaudit.py`, release zip).
-  2. Run agent playtesters across every chapter on the release candidate (`play.py`, `assets/playtester-brief.md`),
-     record/fix any findings in `docs/bugs.md`, and run `tools/release.py --version 1.0`.
-  3. Never run `gh release create` or change repo visibility (D9).
+  - Phase 9:
+    - Agent playtested all 5 chapters on the release candidate (`docs/playtester-brief.md`, `work/playtest/ch1_menus`..`ch5_units` + `ch4_ending`; reports exported to `docs/bugs.md`). Playtesting caught two real bugs and two original-behavior non-bugs:
+      1. **Fixed:** all 153 `02:19` 0-based `SC14` default unit names (all 150 `MDL/U*/ANM000..149.DAT` Shop purchase defaults + all 3 `DAT/SC16.DAT` Dock Make starter units) were still Japanese katakana; swept the entire disc for `02:19` / 0-based `SC14` runs, relocated all 153 to English at EOF (`< 0x8000`) in `tools/insert.py`, verified in `tools/verify.py` and `tests/test_english.py`, and visually confirmed under `--debugger`.
+      2. **Fixed:** `SC06` Name Entry underline cursor drifted right at a fixed 12px step over proportional English letters; patched `02:0e` (`0x80159214..0x80159444`, verified zero warnings with `armips -erroronwarning`) to store exact rendered pixel width `$s1` (or `0` when empty) into unused bank-4 `reg[0x2b]` (`0x801D7446`) and patched `SC06@0x1523` to read it (`tools/name_entry.py`, `tools/required.py`). Visually confirmed under `--debugger`.
+      3. **Waived (original game behavior):** `SAVE: New / Old / No Save` (pre-rendered English buttons in `BIN/B00.NXT`, D11) and `SC13` Battle Control 1P unit selector `UNIT1` at `x=0` (confirmed identical on unmodified JP disc).
+    - Full re-tour on final build `8ea015f7cf1edea1ca5cfd7a54248154d821de24` (42 scenes, 3 stress saves, 15 coverage blocks): 74/78 sheets carried pixel-identical; 2-pass visual QA (`vqa.py claude:claude-sonnet-5-6 --passes 2`) passed 4/4 updated sheets with 0 issues -> `qa_gate.py check` **78/78 ok**, `qa_gate.py scope` **0 scenes to re-tour**, `textcover.py` **1,953/1,953 shown**.
+    - Committed 4 final-build page screenshots (`docs/screenshots/01-title.png`..`04-menu.png`), filled `README.md` + `docs/release/README.md`, and wrote `tools/release.py` (patches Redump Track 01 only so players keep their original `.cue` and Tracks 02–14 untouched).
+    - `python -X utf8 tools/release.py --version 1.0 --force` passed every gate: `tools/check.py` (57 tests), `build.py --check`, smoke, `jp_left.py --sjis` (0 runs), both QA manifests (78/78 + 5/5 story), 4 page screenshots, `textcover.py` (1,953/1,953), `boxes.py` (0 problems), `polish.md` + `bugs.md` all ticked, README placeholders, `debug_off`, Track 01 extraction (`57,555,792` B, CRC32 `B1745B0A`, SHA-1 `f71e31f2c145adbdd364a2bac1fd8dc109b029e2`), xdelta3 (`307,477` B, SHA-1 `eea5c9a21f993b76861291c5c2f52430ab71b2dc`), byte-exact re-apply, `patchaudit.py` (`0.7 MB` carried, 0 original bytes), and `release/Pandora_Project_EN_v1.0.zip` (`311,981` B, SHA-1 `a251936fcc5b1159a13677a2bb56217e42ce58d3`). Also verified cold-boot smoke on a clean Redump multi-track folder with only Track 01 patched.
+- **Next:** Ready for owner review and (when the owner chooses) publishing v1.0. Never run `gh release create` or change repo visibility without the user (D9).
 - **Open bugs:** none.
-- **Not checked:** chapter-by-chapter agent playtest on the release candidate (phase 9) and GUI keyboard input.
+- **Not checked:** GUI keyboard input (headless PCSX-Redux only) and real PS1 hardware.
 - **Waiting on the user:** nothing blocks. Two defaults the owner may want to overrule: the name entry lost its
   hiragana and katakana keyboards (D10), and Latin abbreviations of the original such as ATM and AP stay (D11).
