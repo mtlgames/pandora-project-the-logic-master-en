@@ -67,7 +67,7 @@ Needs Python 3.12+, `mkpsxiso` v2.30 (fetch with `python -X utf8 tools/skill.py 
 own Redump dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/pandora-project-the-logic-master-en
+git clone https://github.com/mtlgames/pandora-project-the-logic-master-en
 cd pandora-project-the-logic-master-en
 # copy all 14 .bin tracks and .cue to rom/
 #   Track 01: 57,155,952 bytes, SHA-1 ee3c714e20acec32ba5eb8ece03c7e3929c920c3 (see rom.sha1)

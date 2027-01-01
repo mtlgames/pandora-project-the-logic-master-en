@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release complete — `release/Pandora_Project_EN_v1.0.zip` built and verified (not published, per D9).
+- **Phase:** 9. Done: v1.0 published 2027-01-01 (D12), https://github.com/mtlgames/pandora-project-the-logic-master-en/releases/tag/v1.0
 - **Done:**
   - Phase 0: repo wired, tools fetched, emulator self-check passed, `tools/routes/boot.txt` boots to Game Select.
   - Phase 1: full verified recon in `docs/re/` (`overview.md`, `exe-cd.md`, `text.md`, `graphics.md`). Prior work: none.
@@ -84,8 +84,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
       3. **Waived (original game behavior):** `SAVE: New / Old / No Save` (pre-rendered English buttons in `BIN/B00.NXT`, D11) and `SC13` Battle Control 1P unit selector `UNIT1` at `x=0` (confirmed identical on unmodified JP disc).
     - Full re-tour on final build `8ea015f7cf1edea1ca5cfd7a54248154d821de24` (42 scenes, 3 stress saves, 15 coverage blocks): 74/78 sheets carried pixel-identical; 2-pass visual QA (`vqa.py claude:claude-sonnet-5-6 --passes 2`) passed 4/4 updated sheets with 0 issues -> `qa_gate.py check` **78/78 ok**, `qa_gate.py scope` **0 scenes to re-tour**, `textcover.py` **1,953/1,953 shown**.
     - Committed 4 final-build page screenshots (`docs/screenshots/01-title.png`..`04-menu.png`), filled `README.md` + `docs/release/README.md`, and wrote `tools/release.py` (patches Redump Track 01 only so players keep their original `.cue` and Tracks 02–14 untouched).
-    - `python -X utf8 tools/release.py --version 1.0 --force` passed every gate: `tools/check.py` (57 tests), `build.py --check`, smoke, `jp_left.py --sjis` (0 runs), both QA manifests (78/78 + 5/5 story), 4 page screenshots, `textcover.py` (1,953/1,953), `boxes.py` (0 problems), `polish.md` + `bugs.md` all ticked, README placeholders, `debug_off`, Track 01 extraction (`57,555,792` B, CRC32 `B1745B0A`, SHA-1 `f71e31f2c145adbdd364a2bac1fd8dc109b029e2`), xdelta3 (`307,477` B, SHA-1 `eea5c9a21f993b76861291c5c2f52430ab71b2dc`), byte-exact re-apply, `patchaudit.py` (`0.7 MB` carried, 0 original bytes), and `release/Pandora_Project_EN_v1.0.zip` (`311,981` B, SHA-1 `a251936fcc5b1159a13677a2bb56217e42ce58d3`). Also verified cold-boot smoke on a clean Redump multi-track folder with only Track 01 patched.
-- **Next:** Ready for owner review and (when the owner chooses) publishing v1.0. Never run `gh release create` or change repo visibility without the user (D9).
+    - `python -X utf8 tools/release.py --version 1.0 --force` passed every gate: `tools/check.py` (57 tests), `build.py --check`, smoke, `jp_left.py --sjis` (0 runs), both QA manifests (78/78 + 5/5 story), 4 page screenshots, `textcover.py` (1,953/1,953), `boxes.py` (0 problems), `polish.md` + `bugs.md` all ticked, README placeholders, `debug_off`, Track 01 extraction (`57,555,792` B, CRC32 `B1745B0A`, SHA-1 `f71e31f2c145adbdd364a2bac1fd8dc109b029e2`), xdelta3 (`307,477` B, SHA-1 `eea5c9a21f993b76861291c5c2f52430ab71b2dc`), byte-exact re-apply, `patchaudit.py` (`0.7 MB` carried, 0 original bytes), and `release/Pandora_Project_EN_v1.0.zip` (`311,981` B, the published copy is SHA-1 `4787bc9e8e35513c32a42a88a4071954c9dc5aea`; zip timestamps change it on every run, the patch's does not). Also verified cold-boot smoke on a clean Redump multi-track folder with only Track 01 patched.
+- **Next:** Player bug reports (GitHub issues). The disk was cleaned with the skill's `clean.py` after publishing: fetch the tools and rebuild before further work. Never publish another release without the user (D9).
 - **Open bugs:** none.
 - **Not checked:** GUI keyboard input (headless PCSX-Redux only) and real PS1 hardware.
 - **Waiting on the user:** nothing blocks. Two defaults the owner may want to overrule: the name entry lost its
